@@ -35,7 +35,7 @@ let cosmic_history = [];
 const squares = [];
 const cosmic_layer = document.createElement('div');
 cosmic_layer.className = 'cosmic_board_layer';
-cosmic_layer.setAttribute('aria-label', 'Destinos e peças fora do tabuleiro visível');
+cosmic_layer.setAttribute('aria-label', 'Destinations and pieces outside the visible board');
 document.body.append(cosmic_layer);
 
 function cancel_opponent() { opponent_request++; opponent_worker?.terminate(); opponent_worker = null; clearTimeout(cosmic_opponent_timer); cosmic_opponent_timer = null; board.removeAttribute('aria-busy'); }
@@ -143,6 +143,8 @@ function render_cosmic_layer() {
   cosmic_layer.replaceChildren();
   const board_rect = board.getBoundingClientRect();
   const cell = board_rect.width / 8;
+  cosmic_layer.style.width = "0px";
+  cosmic_layer.style.height = "0px";
   cosmic_layer.style.width = `${Math.max(document.documentElement.clientWidth, document.documentElement.scrollWidth, document.body.scrollWidth)}px`;
   cosmic_layer.style.height = `${Math.max(document.documentElement.clientHeight, document.documentElement.scrollHeight, document.body.scrollHeight)}px`;
   const selected_moves = selected_square ? legal_moves : [];
