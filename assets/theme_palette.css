@@ -29,3 +29,22 @@ body{background:var(--bg);color:var(--ink)}h1,h2,h3,.brand{color:var(--ink)}h1 s
 @media(max-width:800px){.hero_heading{padding-right:20px}.hero_heading .art_corner{right:0}}
 
 .social_links a,.legal a,.support_panel a{color:var(--link_text)}.social_links a:hover,.legal a:hover,.support_panel a:hover{color:var(--ink)}.eyebrow{color:var(--muted)}.status{color:var(--ink)!important}dialog{background:var(--surface);border-color:var(--line)}dialog::backdrop{background:color-mix(in srgb,var(--obsidian) 80%,transparent)}.close{color:var(--ink);border-color:var(--nebula_blue)}.secondary:hover,.nav_cta:hover{color:var(--link_text)}
+/* Brand wallpaper tone (2026-11-29): colors sampled from logo/uniganko-wallpaper */
+:root{--cosmic_black:#070B13;--near_black_blue:#0D1124;--deep_blue:#1C2142;--nebula_mid_blue:#2E3878;--luminous_blue:#6C7BD8;--violet:#7A5BC4;--stellar_lilac:#B4A8F0;--surface:color-mix(in srgb,#0D1124 78%,transparent);--violet_glow:color-mix(in srgb,#7A5BC4 30%,transparent)}
+body{background:radial-gradient(ellipse 60% 40% at 85% 12%,#414e9d33,transparent 70%),radial-gradient(ellipse 55% 35% at 10% 55%,#5057a226,transparent 70%),radial-gradient(ellipse 45% 30% at 70% 85%,#7a5bc41f,transparent 70%),linear-gradient(#070b13d9,#070b13f2),url('bg_universe.jpg?v=2') center top/cover fixed,#070B13}
+.hero_art::before{opacity:.85;mask-image:radial-gradient(ellipse at 50% 60%,#000 35%,transparent 78%)}
+.featured,.play,.cosmic_chess,.project .cover,.legal section{backdrop-filter:blur(2px)}
+.featured{background:var(--surface);border-color:color-mix(in srgb,#414E9D 45%,transparent);box-shadow:0 0 60px #414e9d1f}
+.play{background:color-mix(in srgb,#0D1124 70%,transparent);border-color:color-mix(in srgb,#414E9D 45%,transparent);box-shadow:0 0 60px #414e9d1f}
+.primary,.nav_play{box-shadow:0 0 24px #6c7bd840}
+.ticker b,.eyebrow{color:var(--stellar_lilac)}
+@media(max-width:800px){body{background-attachment:scroll}}
+/* Hero: checkered floor fading into the galaxy, shadow and glow under the knight */
+.hero_art .cosmic_board{background-image:conic-gradient(color-mix(in srgb,var(--luminous_blue) 34%,transparent) 25%,transparent 0 50%,color-mix(in srgb,var(--luminous_blue) 34%,transparent) 0 75%,transparent 0),linear-gradient(var(--board_line) 1px,transparent 1px),linear-gradient(90deg,var(--board_line) 1px,transparent 1px);background-size:25% 50%,12.5% 25%,12.5% 25%;-webkit-mask-image:radial-gradient(ellipse 70% 100% at 50% 100%,#000 45%,transparent 85%);mask-image:radial-gradient(ellipse 70% 100% at 50% 100%,#000 45%,transparent 85%)}
+.knight_shadow{position:absolute;left:51%;top:66%;width:30%;height:7%;border-radius:50%;background:radial-gradient(closest-side,#000000b3,#07071a66 60%,transparent);filter:blur(5px);transform:translateX(calc(-50% + var(--pointer_x)*15px)) scale(calc(1 - var(--pointer_y)*.15));transition:transform .22s ease-out;pointer-events:none;z-index:1}
+.cosmic_halo{background:radial-gradient(ellipse 38% 34% at 51% 40%,color-mix(in srgb,var(--violet) 42%,transparent),transparent 70%),radial-gradient(ellipse 30% 9% at 51% 68%,color-mix(in srgb,var(--stellar_lilac) 30%,transparent),transparent 75%)}
+@media(prefers-reduced-motion:reduce){.knight_shadow{transform:translateX(-50%);transition:none}}
+.hero_art::before{-webkit-mask-image:radial-gradient(ellipse 55% 55% at 50% 55%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 55% 55% at 50% 55%,#000 30%,transparent 75%)}
+.hero_art .cosmic_board{background-image:conic-gradient(color-mix(in srgb,var(--luminous_blue) 22%,transparent) 25%,transparent 0 50%,color-mix(in srgb,var(--luminous_blue) 22%,transparent) 0 75%,transparent 0),linear-gradient(color-mix(in srgb,var(--luminous_blue) 35%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--luminous_blue) 35%,transparent) 1px,transparent 1px);-webkit-mask-image:radial-gradient(ellipse 55% 95% at 50% 100%,#000 25%,transparent 80%);mask-image:radial-gradient(ellipse 55% 95% at 50% 100%,#000 25%,transparent 80%)}
+.knight_shadow{top:64%;width:34%;height:8%;background:radial-gradient(closest-side,#02030acc,#02030a80 55%,color-mix(in srgb,var(--stellar_lilac) 22%,transparent) 80%,transparent);filter:blur(3px)}
+html{background:#070B13}body{min-height:100vh}.support_panel a.primary{color:var(--obsidian);margin-top:6px}
