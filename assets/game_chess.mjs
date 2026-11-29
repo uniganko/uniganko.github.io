@@ -238,13 +238,12 @@ function perform_cosmic_move(from, to, promotion = 'q') {
   if (!piece || !move) return;
   cosmic_history.push({pieces: [...cosmic_pieces].map(([square, item]) => ({square, ...item})), turn: cosmic_turn});
   if (cosmic_history.length > 100) cosmic_history.shift();
-  const captured = cosmic_pieces.has(to);
   cosmic_pieces.delete(from);
   cosmic_pieces.delete(to);
   if (needs_promotion(piece, to)) piece.type = promotion;
   cosmic_pieces.set(to, piece);
   cosmic_turn = piece.color === 'w' ? 'b' : 'w';
-  play_wood_move(captured);
+  play_wood_move();
   focus_square = is_visible_square(to) ? to : focus_square;
   clear_selection();
   save_game();
@@ -253,8 +252,8 @@ function perform_cosmic_move(from, to, promotion = 'q') {
 }
 function complete_move(move, focus_player = true) {
   try {
-    const played = game.move(move);
-    play_wood_move(Boolean(played?.captured));
+    game.move(move);
+    play_wood_move();
     focus_square = move.to;
     clear_selection();
     save_game();
@@ -311,7 +310,7 @@ function request_opponent() {
       if (event.data.request_id !== opponent_request || event.data.fen !== game.fen() || game.turn() !== 'b' || cosmic_mode) return;
       const result = event.data; cancel_opponent();
       if (result.error || !result.move) { opponent_fallback(); return; }
-      try { const played = game.move(result.move); play_wood_move(Boolean(played?.captured)); clear_selection(); save_game(); render_board(); } catch { opponent_fallback(); }
+      try { game.move(result.move); play_wood_move(); clear_selection(); save_game(); render_board(); } catch { opponent_fallback(); }
     });
     opponent_worker.addEventListener('error', () => { if (request_id !== opponent_request) return; cancel_opponent(); opponent_fallback(); });
     opponent_worker.postMessage({request_id, fen});
