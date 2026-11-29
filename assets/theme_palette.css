@@ -48,3 +48,12 @@ body{background:radial-gradient(ellipse 60% 40% at 85% 12%,#414e9d33,transparent
 .hero_art .cosmic_board{background-image:conic-gradient(color-mix(in srgb,var(--luminous_blue) 22%,transparent) 25%,transparent 0 50%,color-mix(in srgb,var(--luminous_blue) 22%,transparent) 0 75%,transparent 0),linear-gradient(color-mix(in srgb,var(--luminous_blue) 35%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--luminous_blue) 35%,transparent) 1px,transparent 1px);-webkit-mask-image:radial-gradient(ellipse 55% 95% at 50% 100%,#000 25%,transparent 80%);mask-image:radial-gradient(ellipse 55% 95% at 50% 100%,#000 25%,transparent 80%)}
 .knight_shadow{top:64%;width:34%;height:8%;background:radial-gradient(closest-side,#02030acc,#02030a80 55%,color-mix(in srgb,var(--stellar_lilac) 22%,transparent) 80%,transparent);filter:blur(3px)}
 html{background:#070B13}body{min-height:100vh}.support_panel a.primary{color:var(--obsidian);margin-top:6px}
+/* Section navigation arrows */
+.section_nav{position:fixed;right:20px;bottom:20px;z-index:50;display:flex;flex-direction:column;gap:8px;transition:opacity .25s}
+.section_nav.is_empty{display:none}
+.section_nav button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid color-mix(in srgb,#6C7BD8 55%,transparent);background:color-mix(in srgb,#0D1124 82%,transparent);color:#D9D4FF;font-size:18px;line-height:1;cursor:pointer;backdrop-filter:blur(6px);box-shadow:0 0 18px #414e9d33}
+.section_nav button:hover{background:color-mix(in srgb,#2E3878 85%,transparent);border-color:#B4A8F0}
+.section_nav button:focus-visible{outline:3px solid var(--stellar_lilac);outline-offset:3px}
+.section_nav button[hidden]{display:none}
+@media(hover:none){.section_nav{opacity:0;pointer-events:none;right:10px;bottom:14px}.section_nav.is_visible{opacity:.92;pointer-events:auto}.section_nav button{width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){.section_nav{transition:none}}
