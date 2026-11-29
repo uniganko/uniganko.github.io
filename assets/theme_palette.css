@@ -1,0 +1,31 @@
+:root{color-scheme:dark;--cosmic_black:#050710;--near_black_blue:#0A1020;--deep_blue:#101D39;--nebula_mid_blue:#244A91;--luminous_blue:#5685DB;--violet:#7154AC;--stellar_lilac:#A69BDA;--white:#FFFFFF;--obsidian:var(--cosmic_black);--deep_space:var(--near_black_blue);--cosmic_slate:var(--deep_blue);--nebula_blue:var(--luminous_blue);--nebula_violet:var(--violet);--ivory:var(--white);--bg:var(--obsidian);--ink:var(--ivory);--muted:color-mix(in srgb,var(--ivory) 68%,var(--cosmic_slate));--lime:var(--nebula_blue);--line:var(--cosmic_slate);--surface:var(--deep_space);--blue:var(--nebula_blue);--star:var(--stellar_lilac);--link_text:color-mix(in srgb,var(--nebula_blue) 85%,var(--ivory));--blue_faint:color-mix(in srgb,var(--nebula_mid_blue) 40%,transparent);--blue_soft:color-mix(in srgb,var(--nebula_mid_blue) 70%,transparent);--blue_selection:color-mix(in srgb,var(--nebula_blue) 26%,transparent);--violet_glow:color-mix(in srgb,var(--nebula_violet) 18%,transparent);--lilac_glow:color-mix(in srgb,var(--stellar_lilac) 14%,transparent)}
+body{background:var(--bg);color:var(--ink)}h1,h2,h3,.brand{color:var(--ink)}h1 span{color:var(--ink)}
+.eyebrow,.ticker b{color:var(--lime)}.ticker,.about p,dialog p{color:var(--muted)}
+.about{row-gap:18px}.about>.eyebrow{grid-column:1/-1}.about>h2{margin:0;align-self:end}.about>p{align-self:end}
+.primary{background:var(--lime);border:1px solid transparent;color:var(--obsidian)}.primary:hover{background:color-mix(in srgb,var(--nebula_blue) 85%,var(--ivory));border-color:var(--ivory)}
+.secondary{border-color:var(--nebula_blue)}.nav_cta{border-color:var(--cosmic_slate)}.dot{background:var(--lime);box-shadow:0 0 12px var(--violet_glow)}
+.hero_art{--pointer_x:0;--pointer_y:0;overflow:hidden;isolation:isolate;align-self:stretch;aspect-ratio:auto;margin-bottom:-65px}
+.hero_art::before{content:'';position:absolute;inset:0;background:url('bg_universe.png?v=76435030d64c') center bottom/contain no-repeat;opacity:.55;mask-image:radial-gradient(ellipse at 50% 65%,#000 25%,transparent 72%);transform:translate(calc(var(--pointer_x)*-5px),calc(var(--pointer_y)*-4px));transition:transform .25s ease-out;pointer-events:none;z-index:-1}
+@media(max-width:800px){.hero_art{aspect-ratio:1.05;align-self:auto;margin-bottom:-48px}}
+.cosmic_halo{background:radial-gradient(ellipse at 50% 65%,var(--violet_glow),transparent 68%);pointer-events:none}
+.cosmic_knight{width:40%;height:62%;left:31%;top:6%;transform:translate(calc(var(--pointer_x)*17px),calc(var(--pointer_y)*12px - 5px));filter:drop-shadow(0 10px 18px color-mix(in srgb,var(--obsidian) 60%,transparent)) drop-shadow(0 0 18px var(--lilac_glow));transition:transform .22s ease-out;pointer-events:none;z-index:2}
+.cosmic_board{--board_line:color-mix(in srgb,var(--luminous_blue) 65%,transparent);width:100%;height:48%;left:0;bottom:5%;background-color:transparent;background-image:linear-gradient(var(--board_line) 1px,transparent 1px),linear-gradient(90deg,var(--board_line) 1px,transparent 1px);background-size:12.5% 25%;border:0;box-shadow:none;transform:perspective(520px) rotateX(55deg) translate(calc(var(--pointer_x)*-5px),calc(var(--pointer_y)*-3px));mask-image:radial-gradient(ellipse at 51% 38%,#000 0%,#000d 20%,#0006 43%,transparent 70%);transition:transform .25s ease-out;pointer-events:none}
+.orbit{display:none}.cosmic_star{color:var(--star);pointer-events:none}.star_one{font-size:16px}.star_two{font-size:24px}.star_three{font-size:12px}
+.art_label{background:var(--surface);border-color:var(--line);color:var(--muted);transform:none}
+.badge{background:var(--bg);border-color:var(--line);color:var(--ink)}.world_cover{background:radial-gradient(circle at 50% 45%,var(--cosmic_slate),var(--deep_space) 68%)}.world_symbol{color:var(--ink)}.world_ring{border-color:var(--blue_soft)}
+.arcade_cover{background:var(--deep_space)}.arcade_stars{color:var(--ink)}.play{background:var(--deep_space);border-color:var(--cosmic_slate)}
+.tile{background:var(--surface);border-color:var(--line);color:var(--ink)}.tile:hover{background:var(--cosmic_slate)}.tile.found{background:var(--lime);border-color:var(--nebula_blue);color:var(--obsidian)}
+.status{color:var(--lime)!important}.about strong{color:var(--ink)}.support_search{background:var(--surface);border-color:var(--line);color:var(--ink)}.support_panel p,.support_panel li,details p,.legal p{color:var(--muted)}.social_links a:hover,nav a:hover{color:var(--lime)}
+@media(prefers-reduced-motion:reduce){.cosmic_knight{transform:translateY(-5px)}.cosmic_board{transform:perspective(520px) rotateX(55deg)}.hero_art::before{transform:none}.cosmic_knight,.cosmic_board,.hero_art::before{transition:none}}
+
+.site_header .nav_cta{display:inline-flex;align-items:center;min-height:44px}.site_header nav>a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:560px){.site_header{height:auto;min-height:85px;flex-wrap:wrap;padding:18px 0;gap:10px}.site_header nav{width:100%;justify-content:space-between;gap:16px}.site_header .nav_cta{padding:8px 14px}}
+
+.brand_dot{color:var(--lime);font:inherit;line-height:inherit;flex:none}
+.brand{max-width:100%;min-height:44px;flex-shrink:0}.brand_logo{display:block;width:190px;max-width:100%;height:auto}
+@media(max-width:560px){.brand_logo{width:160px}header:not(.site_header){height:auto;min-height:85px;flex-wrap:wrap;padding:18px 0;gap:10px}header:not(.site_header) nav{width:100%;justify-content:space-between;gap:16px}}
+
+.hero{--hero_gap:22px;gap:var(--hero_gap)}.hero_heading{position:relative;margin:24px 0}.hero_heading h1{margin:0}.hero_heading .art_corner{top:0;right:calc(-100% - var(--hero_gap));white-space:nowrap}
+@media(max-width:800px){.hero_heading{padding-right:20px}.hero_heading .art_corner{right:0}}
+
+.social_links a,.legal a,.support_panel a{color:var(--link_text)}.social_links a:hover,.legal a:hover,.support_panel a:hover{color:var(--ink)}.eyebrow{color:var(--muted)}.status{color:var(--ink)!important}dialog{background:var(--surface);border-color:var(--line)}dialog::backdrop{background:color-mix(in srgb,var(--obsidian) 80%,transparent)}.close{color:var(--ink);border-color:var(--nebula_blue)}.secondary:hover,.nav_cta:hover{color:var(--link_text)}
