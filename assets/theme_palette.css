@@ -57,3 +57,4 @@ html{background:#070B13}body{min-height:100vh}.support_panel a.primary{color:var
 .section_nav button[hidden]{display:none}
 @media(hover:none){.section_nav{opacity:0;pointer-events:none;right:10px;bottom:14px}.section_nav.is_visible{opacity:.92;pointer-events:auto}.section_nav button{width:40px;height:40px}}
 @media(prefers-reduced-motion:reduce){.section_nav{transition:none}}
+.license_text{white-space:pre-wrap;font:12px/1.6 "Space Mono",monospace;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;overflow-x:auto}
