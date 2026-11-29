@@ -25,3 +25,9 @@
 .cosmic_piece_target{border:0;background:transparent}
 .cosmic_piece_target .chess_coordinate{display:none}
 .chess_square.in_check,.cosmic_piece_target.in_check{outline:2px solid #ff748d;outline-offset:-3px;background:#76283e66;box-shadow:0 0 18px #ff547a88}
+/* Piece style A (2026-11-29): wallpaper palette, ivory glow, obsidian outline */
+.chess_square.dark_square{background:color-mix(in srgb,#414E9D 22%,transparent)}
+.ivory_piece{color:#F4F2FF;filter:drop-shadow(0 0 6px #b4a8f099) drop-shadow(0 2px 2px #0008)}
+.obsidian_piece{color:#141834;filter:drop-shadow(0 0 1px #8f9cf0) drop-shadow(0 0 1px #8f9cf0) drop-shadow(0 0 7px #6c7bd8aa)}
+.unicorn_piece.ivory_piece,.unicorn_piece.obsidian_piece{mask:none;-webkit-mask:none;background:url("img_uniganko_uni.svg") 24.651815350922224% center/auto 83.33333333333334% no-repeat}
+.unicorn_piece.obsidian_piece{filter:brightness(.1) sepia(1) hue-rotate(195deg) saturate(4) drop-shadow(0 0 1px #8f9cf0) drop-shadow(0 0 1px #8f9cf0) drop-shadow(0 0 7px #6c7bd8aa)}
