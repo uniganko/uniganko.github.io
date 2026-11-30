@@ -1,7 +1,14 @@
 // Cosmic Chess victory wall: "Last human victory" + the winner's short message.
 // Backend: Firebase Firestore (doc wall/latest). Until FIREBASE_CONFIG is filled, add ?mock to the URL to test with local data.
 
-const FIREBASE_CONFIG = null; // paste the firebaseConfig object from Firebase here
+const FIREBASE_CONFIG = {
+  apiKey: 'AIzaSyBGMXl-1bxCAWWYDGKCdgWH5fDNREzXHSQ',
+  authDomain: 'uniganko-site.firebaseapp.com',
+  projectId: 'uniganko-site',
+  storageBucket: 'uniganko-site.firebasestorage.app',
+  messagingSenderId: '986092391724',
+  appId: '1:986092391724:web:990a4757492aa9f755b089'
+}; // public web config (not a secret); access is controlled by the Firestore rules
 const MAX_LENGTH = 30;
 
 // Every visible string lives here so the site translation can replace them.
@@ -56,14 +63,16 @@ function time_ago(date) {
   return TEXT.just_now;
 }
 
-async function backend() {
-  if (!FIREBASE_CONFIG) {
+async function mock_backend() {
+  {
     const key = 'cosmic_wall_mock';
     return {
       async read() { try { const d = JSON.parse(localStorage.getItem(key)); return d ? {message: d.message, at: new Date(d.at)} : {message: 'Obsidian blinked first.', at: new Date(Date.now() - 3 * 86400000)}; } catch { return {message: 'Obsidian blinked first.', at: new Date(Date.now() - 3 * 86400000)}; } },
       async write(message) { try { localStorage.setItem(key, JSON.stringify({message, at: Date.now()})); } catch {} }
     };
   }
+}
+async function backend() {
   const base = 'https://www.gstatic.com/firebasejs/10.14.1/';
   const {initializeApp} = await import(base + 'firebase-app.js');
   const {getFirestore, doc, getDoc, setDoc, serverTimestamp} = await import(base + 'firebase-firestore.js');
@@ -75,7 +84,7 @@ async function backend() {
 }
 
 async function start() {
-  const store = await backend();
+  const store = mock ? await mock_backend() : await backend();
   wall.hidden = false;
   wall.innerHTML = `<p class="victory_line"><span class="victory_label"></span> <span class="victory_when"></span></p><p class="victory_message" hidden></p>
 <form class="victory_form" hidden><label class="victory_prompt" for="victory_input"></label><div class="victory_row"><input id="victory_input" maxlength="${MAX_LENGTH}" autocomplete="off" spellcheck="false"><button class="primary" type="submit"></button></div><p class="victory_feedback" aria-live="polite"></p></form>`;
