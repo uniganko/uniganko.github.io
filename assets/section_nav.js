@@ -27,24 +27,22 @@
     return element.getBoundingClientRect().top + window.scrollY;
   }
 
-  // The current block is the last section whose top is above the upper third of the viewport.
-  function current_index() {
-    const line = window.scrollY + window.innerHeight / 3;
-    let index = 0;
-    targets.forEach((element, i) => { if (top_of(element) <= line) index = i; });
-    return index;
+  // Where the page ends up when a section is chosen: its top (minus the margin), capped by how far the page can scroll.
+  function position_of(element) {
+    if (element === targets[0]) return 0;
+    const max_scroll = document.documentElement.scrollHeight - window.innerHeight;
+    return Math.max(0, Math.min(top_of(element) - margin, max_scroll));
   }
 
+  // Previous and next are decided by scroll position alone, so short sections that share the screen still count.
   function previous_target() {
-    const index = current_index();
-    const current = targets[index];
-    // Past the start of the current block: go back to its start first.
-    if (top_of(current) < window.scrollY - margin * 2) return current;
-    return index > 0 ? targets[index - 1] : null;
+    let found = null;
+    targets.forEach((element) => { if (position_of(element) < window.scrollY - 4) found = element; });
+    return found;
   }
 
   function next_target() {
-    return targets[current_index() + 1] || null;
+    return targets.find((element) => position_of(element) > window.scrollY + 4) || null;
   }
 
   function at_bottom() {
@@ -74,11 +72,11 @@
     if (button.dataset.go === 'top') scroll_to(0);
     if (button.dataset.go === 'prev') {
       const target = previous_target();
-      if (target) scroll_to(target === targets[0] ? 0 : top_of(target) - margin);
+      if (target) scroll_to(position_of(target));
     }
     if (button.dataset.go === 'next') {
       const target = next_target();
-      if (target) scroll_to(target === targets[0] ? 0 : top_of(target) - margin);
+      if (target) scroll_to(position_of(target));
     }
   });
 
