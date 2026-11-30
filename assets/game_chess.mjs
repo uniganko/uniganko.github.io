@@ -418,6 +418,12 @@ window.addEventListener('pagehide', cancel_opponent);
 window.addEventListener('pageshow', request_opponent);
 const resize_observer = new ResizeObserver(render_cosmic_layer);
 resize_observer.observe(board);
+// Anything that changes the page layout (victory wall, fonts, translations, images) can move the board,
+// so pieces and routes outside the visible board are redrawn whenever the page or the chess block changes size.
+resize_observer.observe(document.body);
+resize_observer.observe(board.closest('.play') || board.parentElement);
+document.fonts?.ready.then(render_cosmic_layer).catch(() => {});
+window.addEventListener('load', render_cosmic_layer);
 window.addEventListener('resize', render_cosmic_layer, {passive: true});
 window.addEventListener('scroll', render_cosmic_layer, {passive: true});
 render_board();
