@@ -216,6 +216,12 @@ function render_cosmic_layer() {
   }
 }
 let human_win_sent = false;
+// What the victory card needs: the visible pieces, how many moves Ivory made, and the piece drawings.
+function win_snapshot() {
+  const pieces = squares.map(button => button.dataset.square).map(square => ({square, piece: cosmic_mode ? cosmic_pieces.get(square) : game.get(square)})).filter(item => item.piece);
+  const plies = game.history().length + (cosmic_mode ? cosmic_history.length : 0);
+  return {pieces, moves: Math.ceil(plies / 2), shapes: piece_shapes};
+}
 function render_board() {
   const cosmic_state = cosmic_mode ? cosmic_position_state() : null;
   cosmic_check_king_square = cosmic_state?.in_check ? find_king_square(cosmic_pieces, cosmic_turn) : null;
@@ -256,7 +262,7 @@ function render_board() {
     else if (game.isCheck()) message += ' Check!';
   }
   status.textContent = message;
-  if (/Ivory wins/.test(message) !== human_win_sent) { human_win_sent = !human_win_sent; if (human_win_sent) document.dispatchEvent(new Event('cosmic:human_win')); }
+  if (/Ivory wins/.test(message) !== human_win_sent) { human_win_sent = !human_win_sent; window.cosmic_last_win = human_win_sent ? win_snapshot() : null; if (human_win_sent) document.dispatchEvent(new CustomEvent('cosmic:human_win', {detail: window.cosmic_last_win})); }
   render_cosmic_layer();
 }
 function clear_selection() { selected_square = null; legal_moves = []; }
