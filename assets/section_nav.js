@@ -4,13 +4,14 @@
     .filter(Boolean);
   if (targets.length < 2) return;
 
+  const t = (text) => window.uni_t ? window.uni_t(text) : text;
   const nav = document.createElement('nav');
   nav.className = 'section_nav';
-  nav.setAttribute('aria-label', 'Jump between sections');
+  nav.setAttribute('aria-label', t('Jump between sections'));
   nav.innerHTML =
-    '<button type="button" data-go="top" aria-label="Back to top">⤒</button>' +
-    '<button type="button" data-go="prev" aria-label="Previous section">↑</button>' +
-    '<button type="button" data-go="next" aria-label="Next section">↓</button>';
+    '<button type="button" data-go="top" aria-label="' + t('Back to top') + '">⤒</button>' +
+    '<button type="button" data-go="prev" aria-label="' + t('Previous section') + '">↑</button>' +
+    '<button type="button" data-go="next" aria-label="' + t('Next section') + '">↓</button>';
   document.body.appendChild(nav);
 
   const buttons = {

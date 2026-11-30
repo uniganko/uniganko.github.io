@@ -1,0 +1,324 @@
+0|Um estúdio indie de jogos minúsculo. Cat Curator está no Android. Cosmic Chess está aqui mesmo, por algum motivo.
+1|UNIGANKO — Jogando além do tabuleiro
+2|Um estúdio indie de jogos minúsculo. Criando mundinhos que ninguém pediu, mas que, com sorte, alguém vai amar.
+3|UNIGANKO, início
+5|Navegação principal
+6|Jogar Cosmic Chess
+7|Suporte ↗
+8|Jogando além<br>do tabuleiro<span>.</span>
+9|Sobre mim, Carolina Nishiguti
+11|<span>Criando mundinhos que ninguém pediu,</span><br><span>mas que, com sorte, alguém vai amar.</span>
+12|Um estúdio indie de uma pessoa só. O tabuleiro aí embaixo é jogável.
+13|Jogar agora <span>↓</span>
+14|Conhecer os jogos
+15|Um cavalo de xadrez unicórnio branco surgindo sobre um tabuleiro cósmico
+16|Jogos <b>indie</b>
+17|Zero <b>hype</b>
+18|Feito de <b>curiosidade</b>
+19|01 / Jogar agora
+21|Você joga com Marfim. Obsidiana tem vontade própria.
+22|Novo jogo ↻
+23|Desfazer jogada
+24|Som ligado
+25|Tabuleiro cósmico, Marfim contra Obsidiana
+26|02 / Jogos
+27|<span class="eyebrow">Último lançamento</span><span>Saído do forno. Quase sem bugs.</span>
+28|Baixe Cat Curator no Google Play
+29|DISPONÍVEL AGORA
+30|Cat Curator: Museu das 7 Diferenças
+32|Museu das 7 Diferenças · Grátis no Android
+33|<strong>Prove que você tem as qualificações altamente questionáveis exigidas para virar Cat Curator certificado. Não precisa de diploma em artes. Gatos não sabem ler diplomas mesmo.</strong>
+34|Disponível no Google Play
+35|Cat Curator rodando num celular: uma Mona Lisa gata em duas versões
+36|Galeria do Cat Curator: pinturas desbloqueadas e estrelas das fases
+37|Fase do Cat Curator: um lago impressionista em duas versões
+38|Tela de vitória do Cat Curator: Pawtastic, com estrelas e o gato curador comemorando
+39|Tela de conquistas do Cat Curator: nove medalhas numa moldura dourada
+40|Jogar Cosmic Chess nesta página
+41|SUA VEZ. BOA SORTE.
+43|Roda no navegador. Sem download.
+44|PRÓXIMO MUNDINHO
+45|Sem título
+46|Em andamento. Provavelmente.
+47|03 / O estúdio
+48|<span>Um estúdio minúsculo.</span><br><span>Uma imaginação teimosa.</span>
+49|<strong>UNIGANKO: unicórnio, universo e ganko, “teimoso” em japonês. Uma ideia em forma de cavalo que se recusou a ficar no tabuleiro.</strong>
+50|04 / Sobre mim
+51|<span>Uma pessoa.</span><br><span>Vários empregos.</span>
+52|<strong>Sou Carolina Nishiguti, a única pessoa deste estúdio de uma pessoa só.</strong>
+53|Sou designer gráfica, baiana, morando em Salvador. De dia, faço design para os outros. No resto do tempo, faço jogos: arte, design, código, som e bugs. O código tem uma ajudinha de IA. Os bugs são todos&nbsp;meus.
+54|Jogos são o motivo. Alguns fizeram mundos parecerem lugares onde as pessoas pertenciam, e eu nunca superei isso. A UNIGANKO sou eu fazendo mundinhos, um jogo pequeno de cada&nbsp;vez.
+55|Faço jogos pequenos e meio esquisitos que eu mesma jogaria. Alguns até ficam prontos.
+56|Cat Curator é o primeiro. Outros estão sendo feitos, devagar, pela única funcionária.
+57|Precisa de ajuda com um jogo? <a href="support/" style="color:var(--link_text)">Ir para o suporte ↗</a>
+58|UNIGANKO pela internet
+66|Termos de uso
+67|Política de privacidade
+68|Press kit
+69|Suporte
+70|Créditos
+71|Sobre mim
+72|Escolha uma promoção.
+73|Seu peão tem compromissos.
+74|Dama
+75|Torre
+76|Bispo
+77|Cavalo unicórnio
+78|Sobre mim — UNIGANKO
+79|Carolina Nishiguti, a única pessoa por trás da UNIGANKO.
+80|Início ↗
+81|UNIGANKO / SOBRE MIM
+82|Sobre mim.
+83|Cat Curator é o primeiro. <a href="https://play.google.com/store/apps/details?id=com.uniganko.catcurator">Está no Android ↗</a>. Outros estão sendo feitos, devagar, pela única&nbsp;funcionária.
+85|Créditos — UNIGANKO
+86|Créditos da UNIGANKO e do Cosmic Chess.
+87|UNIGANKO / CRÉDITOS
+88|As regras do Cosmic Chess vêm do <a href="https://github.com/jhlywa/chess.js">chess.js</a>, de Jeff Hlywa. Cada jogada legal, cada xeque e cada humilhação silenciosa de Obsidiana rodam em cima desse trabalho. O unicórnio, a galáxia e as más decisões são meus.
+89|Obrigada, Jeff. Sério.
+90|Licença do chess.js
+91|Press kit — UNIGANKO
+92|Press kit da UNIGANKO: informações do estúdio, descrição do Cat Curator, capturas de tela e logos.
+93|Jogos
+94|Voltar ao início ↗
+95|UNIGANKO / PRESS KIT
+96|Press kit.
+97|Tudo o que você precisa para escrever sobre a UNIGANKO e o Cat Curator: informações, descrições, capturas de tela e logos. Uso livre em matérias sobre jogos da UNIGANKO.
+98|Capturas &amp; logos ↓
+100|Fichas técnicas
+101|O estúdio
+102|A UNIGANKO é um estúdio indie de jogos de uma pessoa só, comandado por Carolina Nishiguti. Ela faz jogos pequenos e meio esquisitos que ela mesma jogaria.
+103|Fundadora
+105|Fundação
+106|Slogan
+107|Jogando além do tabuleiro
+108|Site
+110|Contato para imprensa
+111|Redes sociais
+118|O jogo
+119|Torne-se Cat Curator certificado encontrando as diferenças escondidas em 30 cenas feitas com carinho. Examine cada detalhe, descubra o que mudou e prove que você tem as qualificações altamente questionáveis exigidas para virar Cat Curator.
+120|Título completo
+121|Gênero
+122|Quebra-cabeça, jogo dos 7 erros
+123|Plataforma
+125|Preço
+126|Grátis, com remoção de anúncios opcional
+127|Onde baixar
+129|30 fases
+130|Jogabilidade relaxante de observação
+131|Gatos fofos, detalhes suspeitos e zero diplomas de verdade
+132|Jogue no seu ritmo
+133|Não precisa de diploma em artes. Gatos não sabem ler diplomas mesmo.
+134|01 / Capturas de tela
+135|Cat Curator em ação.
+136|Capturadas do jogo em 1080 × 1920. Clique em qualquer imagem para abrir o arquivo em tamanho original.
+137|Uma Mona Lisa gata: encontre as diferenças entre as duas pinturas
+138|Captura 1 · <a href="/assets/press/img_cat_curator_screenshot_01.jpg" download>Baixar JPG ↓</a>
+139|Um lago impressionista com patos, carpas e sapos, em duas versões levemente diferentes
+140|Captura 2 · <a href="/assets/press/img_cat_curator_screenshot_02.jpg" download>Baixar JPG ↓</a>
+141|Bichos cor-de-rosa dançando em roda, em duas versões levemente diferentes
+142|Captura 3 · <a href="/assets/press/img_cat_curator_screenshot_03.jpg" download>Baixar JPG ↓</a>
+143|Uma festa impressionista no jardim com bichos de chapéu, em duas versões levemente diferentes
+144|Captura 4 · <a href="/assets/press/img_cat_curator_screenshot_04.jpg" download>Baixar JPG ↓</a>
+145|Banner promocional do Cat Curator com o logo do jogo e um celular mostrando uma fase
+146|02 / Arte principal
+147|Banner promocional.
+148|Banner quadrado de 1080 × 1080, pronto para posts e matérias.
+149|Baixar PNG ↓
+150|03 / Logos
+151|Logos &amp; ícones.
+152|Por favor, mantenha os logos como estão: sem trocar cores, redesenhar ou esticar, e deixe um respiro em volta.
+153|Logo UNIGANKO, branco
+154|Para fundos escuros. <a href="/assets/press/logo_uniganko_white.svg" download>SVG</a> · <a href="/assets/press/logo_uniganko_white.png" download>PNG</a>
+155|Logo UNIGANKO, preto
+156|Para fundos claros. <a href="/assets/press/logo_uniganko_black.svg" download>SVG</a> · <a href="/assets/press/logo_uniganko_black.png" download>PNG</a>
+157|Ícone G da UNIGANKO, branco
+158|Ícone UNIGANKO
+159|O símbolo G. <a href="/assets/press/icon_uniganko_white.svg" download>SVG branco</a> · <a href="/assets/press/icon_uniganko_black.svg" download>SVG preto</a>
+160|Logo do Cat Curator
+161|Fundo transparente. <a href="/assets/press/logo_cat_curator.png" download>PNG</a>
+162|Contato
+163|Vai escrever sobre a UNIGANKO?
+164|Para entrevistas, pedidos de review ou qualquer coisa que não esteja nesta página, escreva para <a href="mailto:contact@uniganko.com">contact@uniganko.com</a>. É um estúdio de uma pessoa só, então todo e-mail é lido por quem fez o jogo.
+165|Voltar para a UNIGANKO ↗
+166|Suporte — UNIGANKO
+167|Ajuda com os jogos da UNIGANKO. Encontre respostas e prepare um relato de bug útil.
+168|UNIGANKO / SUPORTE
+169|Como posso ajudar?
+170|Pesquisar artigos de ajuda
+171|Tente “anúncios”, “progresso” ou “privacidade”
+172|Artigos de ajuda
+173|Respostas rápidas
+174|Cat Curator: onde eu baixo?
+175|No Android, pelo <a style="color:var(--link_text)" href="https://play.google.com/store/apps/details?id=com.uniganko.catcurator">Google Play ↗</a>. Outras plataformas são boato, por enquanto.
+176|Cat Curator: paguei para remover os anúncios. Cadê?
+177|Em lugar nenhum. A compra pertence à sua conta Google, não ao seu celular. Abra o jogo conectado à mesma conta Google e ela volta sozinha. Se os anúncios insistirem, feche o jogo completamente e abra de novo.
+178|Cat Curator: meu progresso sumiu.
+179|O progresso fica só no seu aparelho. Desinstalar o jogo, apagar os dados dele ou trocar de celular faz você começar do zero. Ainda não há salvamento na nuvem. Eu sei que isso forma o caráter.
+180|Cat Curator: travei numa fase.
+181|Toque na patinha com o ponto de interrogação. Depois de um anúncio curto, ela aponta uma diferença que você deixou passar. Se você removeu os anúncios, ela pula a parte do anúncio.
+182|Como mudo minhas escolhas de privacidade?
+183|No Espaço Econômico Europeu e no Reino Unido, abra as configurações do jogo e toque em Opções de privacidade. Em qualquer lugar, você pode redefinir seu ID de publicidade ou desativar a personalização de anúncios nas configurações do Android, em Google &gt; Anúncios.
+184|Como apago meus dados?
+185|Você mesmo pode fazer isso, sem formulário. Desinstalar o jogo apaga seu progresso e suas configurações, e a <a style="color:var(--link_text)" href="/privacy-policy#deleting">política de privacidade</a> explica o resto.
+186|O que incluir num relato de bug?
+187|O jogo e a versão, o modelo do celular, a versão do Android, o que você esperava, o que aconteceu no lugar e como fazer acontecer de novo. Um print ajuda. Senhas e números de cartão não ajudam, então nunca mande.
+188|Onde estão a política de privacidade e os termos?
+189|Política de privacidade ↗
+190|Termos de uso ↗
+191|Falar com o suporte
+192|Faça um bom relato.
+193|Algo quebrou e as respostas não ajudaram. Justo. O botão abaixo abre um e-mail com as perguntas já escritas, aí é só preencher.
+194|Jogo e versão
+195|Modelo do celular e versão do Android
+196|O que você esperava e o que aconteceu
+197|Passos para fazer acontecer de novo
+198|Um print, se tiver
+199|Enviar relato de bug por e-mail
+200|Ou escreva para <a style="color:var(--link_text)" href="mailto:contact@uniganko.com">contact@uniganko.com</a>. Costumo responder em poucos dias úteis. Costumo.
+201|Política de Privacidade — UNIGANKO
+202|Como a UNIGANKO trata dados nos jogos e no site: anúncios, análises, consentimento, seus direitos e como apagar seus dados você mesmo.
+203|UNIGANKO / JURÍDICO
+204|Política de Privacidade
+205|A UNIGANKO respeita sua privacidade. Esta política explica quais informações são coletadas quando você visita www.uniganko.com ou joga jogos da UNIGANKO, incluindo Cat Curator: Museu das 7 Diferenças, por que são coletadas e o que você pode fazer a respeito.
+206|A UNIGANKO é um estúdio independente de jogos comandado por Carolina Nishiguti no Brasil. A UNIGANKO é a controladora dos dados pessoais descritos aqui (nesta política, “nós” significa a UNIGANKO), nos termos da Lei Geral de Proteção de Dados (LGPD) e, quando aplicável, do Regulamento Geral sobre a Proteção de Dados da UE e do Reino Unido (GDPR).
+207|Resumo
+208|Não pedimos seu nome, e-mail nem conta UNIGANKO. Alguns jogos conectam você ao Google Play Games automaticamente, para as conquistas.
+209|Seu progresso e suas configurações ficam no seu aparelho. Só as conquistas são salvas no seu perfil do Google Play Games.
+210|Alguns jogos mostram anúncios do Google AdMob e usam o Google Analytics para Firebase. O Google coleta dados técnicos para isso, como explicado abaixo.
+211|No Espaço Econômico Europeu e no Reino Unido, anúncios personalizados e análises só funcionam se você concordar.
+212|Não guardamos dados de jogadores em servidores próprios. Você pode apagar ou redefinir tudo sozinho, como explicado abaixo.
+213|O que fica no seu aparelho
+214|Progresso, estrelas, configurações, idioma, preferências de som e o nome que você digita no certificado do Cat Curator ficam guardados só no seu aparelho. Nós não recebemos nada disso. Desinstalar o jogo apaga tudo. As imagens do certificado que você decide salvar ficam na galeria do aparelho até você apagá-las, e as que você decide compartilhar vão só para onde você mandar.
+215|No nosso site, o Cosmic Chess salva a partida atual e a preferência de som no armazenamento local do seu navegador. Isso nunca sai do seu navegador, e você pode apagar nas configurações dele.
+216|Google Play Games
+217|Alguns jogos da UNIGANKO, incluindo Cat Curator, usam os serviços do Google Play Games para conquistas. Quando o jogo abre, ele conecta você ao Google Play Games automaticamente, usando a conta Google do aparelho. Se você não tiver um perfil do Play Games ou recusar, o jogo funciona do mesmo jeito, sem conquistas sincronizadas.
+218|Pelo Play Games, o jogo recebe seu ID de jogador, nome de exibição e avatar do Play Games. Suas conquistas são salvas no seu perfil do Play Games, na sua conta Google. O jogo não salva seu progresso na nuvem, e nunca recebemos seu e-mail, seus contatos ou outros dados da sua conta Google.
+219|Usamos esses dados só para mostrar e desbloquear conquistas no jogo. Não usamos para publicidade, não vendemos e não compartilhamos com mais ninguém. O Google trata esses dados segundo a Política de Privacidade do Google e as configurações do Play Games da sua conta, onde você pode ver seu perfil e suas conquistas, mudar quem pode vê-los ou apagar seus dados do Play Games.
+220|Publicidade
+221|Alguns jogos da UNIGANKO, incluindo Cat Curator, mostram anúncios veiculados pelo Google AdMob. Para mostrar, medir e limitar anúncios, e para evitar fraudes, o Google pode coletar o ID de publicidade do aparelho, informações do aparelho e do app, localização aproximada derivada do seu endereço IP, interações com anúncios e dados de diagnóstico.
+222|No Espaço Econômico Europeu e no Reino Unido, o jogo mostra uma mensagem de consentimento do Google ao iniciar. Anúncios personalizados só aparecem se você concordar. Se não concordar, você ainda pode ver anúncios não personalizados, que mantêm o jogo gratuito. Você pode mudar sua escolha depois nas configurações do jogo, em Opções de privacidade. Em qualquer lugar, você pode redefinir seu ID de publicidade ou desativar a personalização de anúncios nas configurações do Android.
+223|Se você comprar a opção “remover anúncios”, o jogo para de pedir anúncios.
+224|Análises
+225|Alguns jogos da UNIGANKO, incluindo Cat Curator, usam o Google Analytics para Firebase para entender como o jogo é jogado, por exemplo quando uma fase é iniciada ou concluída, para podermos corrigir problemas e melhorá-lo. Isso inclui eventos no jogo, um ID de instância do app, modelo do aparelho, sistema operacional, versão do app e país aproximado. Esses dados não são ligados ao seu nome nem aos seus contatos, e não os usamos para publicidade.
+226|No Espaço Econômico Europeu e no Reino Unido, as análises só funcionam se você concordar na mensagem de consentimento mostrada quando o jogo inicia, e você pode mudar sua escolha depois nas configurações do jogo.
+227|Compras
+228|Alguns jogos oferecem compras opcionais no app, como remover anúncios. As compras são processadas pelo Google Play (ou pela loja onde você baixou o jogo). Recebemos só a confirmação da compra necessária para liberar o que você comprou. Nunca vemos nem guardamos os dados do seu cartão. Sua compra fica ligada à sua conta da loja, então ela é restaurada quando você reinstala o jogo com a mesma conta.
+229|Quando você fala com a gente
+230|Se você nos mandar um e-mail, usamos seu endereço e sua mensagem só para responder e ajudar. Guardamos a conversa só pelo tempo necessário e apagamos quando você pedir.
+231|Nosso site
+232|O www.uniganko.com não tem contas, formulários, publicidade nem análises, e não usa cookies. Ele é hospedado pelo GitHub Pages, que pode registrar seu endereço IP por segurança. As fontes são carregadas do Google Fonts, então seu navegador se conecta ao Google para baixá-las.
+233|Bases legais
+234|Usamos seu consentimento para anúncios personalizados e, quando o consentimento é exigido, para análises. Usamos nosso legítimo interesse para mostrar anúncios não personalizados que mantêm nossos jogos gratuitos, para manter nossos jogos seguros e funcionando e para responder suas mensagens. Usamos obrigações legais quando a lei exige que guardemos ou divulguemos informações.
+235|Quem recebe dados
+236|Não vendemos seus dados pessoais. Os dados são tratados pelos prestadores de serviço citados acima: Google (AdMob, Firebase, Google Play, Google Play Games e Google Fonts) e GitHub. Essas empresas podem tratar dados nos Estados Unidos e em outros países, com salvaguardas como cláusulas contratuais padrão, conforme descrito em suas próprias políticas de privacidade: <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> e <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Declaração de Privacidade do GitHub</a>.
+237|Por quanto tempo guardamos dados
+238|Os dados guardados no seu aparelho ficam lá até você apagá-los ou desinstalar o jogo. E-mails são guardados só pelo tempo necessário para ajudar você. O Google guarda dados de publicidade e análises por tempo limitado, segundo as próprias regras de retenção, e depois os apaga automaticamente.
+239|Seus direitos
+240|Pela LGPD e pelo GDPR, você tem direito de confirmar se seus dados são tratados, acessá-los, corrigi-los ou apagá-los, receber uma cópia, saber com quem são compartilhados, revogar seu consentimento e se opor ao uso deles. Como a UNIGANKO não tem contas próprias e não guarda dados de jogadores em servidores próprios, a maioria desses direitos é exercida diretamente no seu aparelho, como descrito na próxima seção. Os dados de análises e publicidade não são ligados ao seu nome, então não conseguimos localizá-los por pessoa.
+241|Para qualquer outra dúvida sobre privacidade, escreva para <a href="mailto:contact@uniganko.com">contact@uniganko.com</a>. Você também pode registrar uma reclamação na Autoridade Nacional de Proteção de Dados (ANPD) ou na autoridade de proteção de dados de onde você mora.
+242|Como apagar seus dados
+243|Você pode apagar ou redefinir seus dados sozinho, a qualquer momento:
+244|<strong>Progresso e configurações:</strong> desinstale o jogo ou vá em Configurações do Android &gt; Apps &gt; o jogo &gt; Armazenamento &gt; Limpar dados.
+245|<strong>Play Games e conquistas:</strong> abra o app Google Play Games ou as configurações da sua conta Google para remover o acesso do jogo ou apagar seu perfil e suas conquistas do Play Games.
+246|<strong>Análises:</strong> desinstalar o jogo remove o ID de instância do app, então os dados novos deixam de ser ligados aos antigos.
+247|<strong>ID de publicidade:</strong> em Configurações do Android &gt; Google &gt; Anúncios (ou Configurações &gt; Privacidade &gt; Anúncios), redefina ou apague seu ID de publicidade e desative a personalização de anúncios.
+248|<strong>Escolhas de consentimento:</strong> no Espaço Econômico Europeu e no Reino Unido, mude nas configurações do jogo, em Opções de privacidade.
+249|<strong>Dados guardados pelo Google:</strong> revise e apague em <a href="https://myaccount.google.com/data-and-privacy">Dados e privacidade do Google</a>.
+250|<strong>E-mails que você nos mandou:</strong> apague a conversa do seu lado e peça, na mesma conversa, que apaguemos a nossa.
+251|Crianças
+252|Cada jogo da UNIGANKO tem seu próprio público e classificação etária, mostrados na página da loja. Alguns dos nossos jogos podem ser adequados para crianças. Outros podem conter linguagem adulta e não são destinados a crianças.
+253|Quando um jogo é voltado para crianças, seguimos a política Famílias do Google Play: ele usa só redes de anúncios certificadas para famílias, não mostra anúncios personalizados e não usa o ID de publicidade para análises. Em jogos não voltados para crianças, não coletamos intencionalmente dados pessoais de menores de 13 anos, ou abaixo da idade mínima do país delas. Se você é mãe, pai ou responsável e acredita que dados da criança foram coletados, desinstale o jogo no aparelho dela, redefina o ID de publicidade como descrito acima e escreva para nós se tiver dúvidas.
+254|Segurança
+255|Adotamos medidas razoáveis para proteger as informações que tratamos, mas nenhum método de transmissão ou armazenamento eletrônico é totalmente seguro.
+256|Mudanças nesta política
+257|Podemos atualizar esta política quando nossos jogos, serviços ou a lei mudarem. A versão mais recente está sempre nesta página, com a data da última atualização.
+258|Última atualização: 29 de novembro de 2026
+259|Para dúvidas ou pedidos sobre privacidade:<br>UNIGANKO, Carolina Nishiguti, Brasil<br><a href="mailto:contact@uniganko.com">contact@uniganko.com</a>
+260|Termos de Uso — UNIGANKO
+261|Termos de uso do site e dos jogos da UNIGANKO.
+262|Termos de Uso
+263|Estes Termos de Uso valem para www.uniganko.com e para os jogos da UNIGANKO, incluindo Cat Curator: Museu das 7 Diferenças. A UNIGANKO é um estúdio independente de jogos comandado por Carolina Nishiguti no Brasil. Nestes termos, “nós” significa a UNIGANKO. Ao usar nosso site ou jogar nossos jogos, você concorda com estes termos. Se não concordar, por favor, não os use.
+264|Quem pode jogar
+265|Cada jogo tem sua própria classificação etária e público, mostrados na página da loja. Alguns jogos podem conter linguagem adulta e não são adequados para crianças. Se você for menor de idade onde mora, sua mãe, seu pai ou responsável deve ler estes termos e a classificação do jogo com você.
+266|Uso dos nossos jogos
+267|Nossos jogos e nosso site são para uso pessoal e não comercial. Você não pode copiar, modificar, distribuir, vender, fazer engenharia reversa ou explorar de outra forma nossos jogos, recursos, código ou conteúdo sem nossa permissão, exceto quando a lei permitir. Por favor, não use nossos jogos para trapacear, prejudicar outras pessoas ou interferir no funcionamento deles.
+268|Contas
+269|Nossos jogos não exigem conta UNIGANKO. Alguns jogos, incluindo Cat Curator, conectam você ao Google Play Games automaticamente para as conquistas, segundo os termos do próprio Google. Suas conquistas ficam no seu perfil do Play Games. Seu progresso fica guardado só no seu aparelho e pode ser perdido se você desinstalar o jogo ou trocar de aparelho.
+270|Alguns jogos oferecem compras opcionais no app, como remover anúncios. As compras são processadas pelo Google Play ou pela loja onde você baixou o jogo, segundo as regras de pagamento e reembolso dela. Para pedir reembolso, use o processo de reembolso da loja. As compras ficam ligadas à sua conta da loja e são restauradas quando você reinstala o jogo com a mesma conta. As compras liberam recursos no jogo e não têm valor em dinheiro.
+271|Alguns jogos mostram anúncios de terceiros, como o Google AdMob, que mantêm os jogos gratuitos. Não controlamos o conteúdo de cada anúncio. Se você vir um anúncio impróprio, avise em <a href="mailto:contact@uniganko.com">contact@uniganko.com</a>.
+272|Certificados e compartilhamento
+273|Alguns jogos, como Cat Curator, permitem colocar seu nome num certificado e salvá-lo ou compartilhá-lo. O certificado é por diversão, não é uma qualificação oficial de nenhum tipo. Por favor, não o use para enganar ninguém, e só compartilhe onde você tiver direito. Você é responsável pelo nome que digita e pelo que compartilha.
+274|Disponibilidade e atualizações
+275|Podemos atualizar, mudar, suspender ou descontinuar partes dos nossos jogos ou do site, corrigir bugs e mudar recursos ou conteúdo quando necessário.
+276|Sem garantias
+277|Trabalhamos duro para que nossos jogos funcionem bem, mas não podemos garantir que estarão sempre livres de bugs, interrupções, erros ou problemas de compatibilidade.
+278|Limitação de responsabilidade
+279|Na medida permitida pela lei, a UNIGANKO não se responsabiliza por danos indiretos ou consequentes resultantes do uso, ou da impossibilidade de uso, dos nossos jogos ou do site.
+280|Nada nestes termos limita direitos seus que a lei não permite excluir, incluindo seus direitos como consumidor pelo Código de Defesa do Consumidor ou pelas leis de consumo do seu país.
+281|Propriedade intelectual
+282|Os jogos, personagens, artes, logos, gráficos, textos, músicas, efeitos sonoros e demais conteúdos originais da UNIGANKO pertencem à UNIGANKO ou são usados com permissão, e são protegidos pelas leis de propriedade intelectual. Imprensa e criadores podem usar materiais do nosso <a href="/press-kit/">press kit</a> para escrever sobre nossos jogos ou mostrá-los.
+283|Serviços de terceiros
+284|Nossos jogos e nosso site usam ou levam a serviços de terceiros, como Google Play, Google Play Games, Google AdMob e Google Firebase. Valem os termos e políticas de privacidade deles, e a UNIGANKO não se responsabiliza pelo conteúdo, disponibilidade ou práticas desses serviços.
+285|Privacidade
+286|Nossa <a href="/privacy-policy">Política de Privacidade</a> explica quais informações são coletadas e quais são suas escolhas.
+287|Lei aplicável
+288|Estes termos são regidos pelas leis do Brasil. Se você for consumidor, também pode contar com as leis obrigatórias de proteção ao consumidor do país onde mora, e pode entrar com uma ação nos tribunais locais quando a lei permitir.
+289|Mudanças nestes termos
+290|Podemos atualizar estes termos de tempos em tempos. A versão mais recente está sempre nesta página, com a data da última atualização.
+291|Para dúvidas sobre estes termos:<br>UNIGANKO, Carolina Nishiguti, Brasil<br><a href="mailto:contact@uniganko.com">contact@uniganko.com</a>
+292|Marfim
+293|Obsidiana
+294|rei
+295|dama
+296|torre
+297|bispo
+298|cavalo unicórnio
+299|peão
+300|peça
+301|{square}, mover {piece} para cá
+302|, captura
+303|, vazia
+304|, destino válido
+305|Xeque-mate. {side} vence.
+306|Xeque!
+307|Destinos e peças fora do tabuleiro visível
+308|Salvo neste aparelho.
+309|Não dá para salvar. Deixe esta página aberta para continuar.
+310|Sua posição cósmica foi restaurada.
+311|Sua partida foi restaurada.
+312|Não deu para restaurar a partida salva. Um tabuleiro novo está pronto.
+313|Empate por afogamento.
+314|Obsidiana joga quando você voltar.
+315|Obsidiana está pensando…
+316|Além do tabuleiro visível · Sua vez.
+317|Sua vez · Marfim.
+318|Empate por repetição.
+319|Empate: material insuficiente.
+320|Empate.
+321|Essa jogada não está disponível. Escolha uma casa destacada.
+322|Som desligado
+323|O som não começou. Desligue e ligue o som para tentar de novo.
+324|Pular entre seções
+325|Voltar ao topo
+326|Seção anterior
+327|Próxima seção
+328|{n} artigo encontrado
+329|{n} artigos encontrados
+330|Nenhum artigo encontrado. Tente outra busca.
+331|Idioma
+332|Escolha um idioma
+333|Esta página é uma tradução para sua conveniência. Se houver diferença em relação à <a href="{url}">versão em inglês</a>, vale a versão em inglês.
+334|<span>Um estúdio de uma pessoa só criando mundinhos que ninguém pediu,</span><br><span>mas que, com sorte, alguém vai amar.</span>
+335|Conhecer os jogos <span>↓</span>
+336|Conhecer o estúdio
+337|Última vitória humana
+338|agora mesmo
+339|Nenhum humano venceu Obsidiana ainda.
+340|Você venceu Obsidiana. Deixe um recado para o próximo humano.
+341|Até 30 caracteres
+342|Publicar
+343|Publicando…
+344|Publicado. Obsidiana não achou graça.
+345|Não deu para publicar. Tente de novo daqui a pouco.
+346|Seja gentil, e nada de links ou números.
+347|Alguém acabou de publicar. Tente de novo daqui a pouco.

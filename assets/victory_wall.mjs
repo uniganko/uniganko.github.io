@@ -25,6 +25,8 @@ const TEXT = {
   blocked: 'Keep it friendly, and no links or numbers.',
   too_soon: 'Someone just posted. Try again in a moment.'
 };
+// Translated pages provide window.uni_t (assets/i18n.js); English stays as the fallback.
+if (window.uni_t) for (const key in TEXT) TEXT[key] = window.uni_t(TEXT[key]);
 
 const mock = new URLSearchParams(location.search).has('mock');
 const wall = document.querySelector('#victory_wall');

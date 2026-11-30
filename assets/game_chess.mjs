@@ -2,6 +2,8 @@ import {Chess} from './chess_engine.mjs';
 import {play_wood_move} from './chess_audio.mjs';
 import {find_king_square, generate_cosmic_moves, is_square_attacked, is_visible_square, parse_square, square_name} from './chess_cosmic_moves.mjs';
 
+// Site translations live in /assets/i18n.js; English is the fallback.
+const t = (text, vars) => window.uni_t ? window.uni_t(text, vars) : text;
 const game = new Chess();
 const board = document.querySelector('#chess_board');
 const status = document.querySelector('#chess_status');
@@ -35,11 +37,11 @@ let cosmic_history = [];
 const squares = [];
 const cosmic_layer = document.createElement('div');
 cosmic_layer.className = 'cosmic_board_layer';
-cosmic_layer.setAttribute('aria-label', 'Destinations and pieces outside the visible board');
+cosmic_layer.setAttribute('aria-label', t('Destinations and pieces outside the visible board'));
 document.body.append(cosmic_layer);
 
 function cancel_opponent() { opponent_request++; opponent_worker?.terminate(); opponent_worker = null; clearTimeout(cosmic_opponent_timer); cosmic_opponent_timer = null; board.removeAttribute('aria-busy'); }
-function side_name(color) { return color === 'w' ? 'Ivory' : 'Obsidian'; }
+function side_name(color) { return color === 'w' ? t('Ivory') : t('Obsidian'); }
 function needs_promotion(piece, square) {
   const destination = parse_square(square);
   return piece?.type === 'p' && destination && (piece.color === 'w' ? destination.rank >= 8 : destination.rank <= 1);
@@ -59,8 +61,8 @@ function save_game() {
       ? {version: 2, pgn: game.pgn(), cosmic_mode: true, cosmic_turn, cosmic_pieces: [...cosmic_pieces].map(([square, piece]) => ({square, ...piece})), cosmic_history}
       : {version: 1, pgn: game.pgn()};
     localStorage.setItem('uniganko_cosmic_chess_v1', JSON.stringify(save));
-    notice.textContent = 'Saved on this device.';
-  } catch { notice.textContent = 'Saving is unavailable. Keep this page open to continue.'; }
+    notice.textContent = t('Saved on this device.');
+  } catch { notice.textContent = t('Saving is unavailable. Keep this page open to continue.'); }
 }
 try {
   const raw = localStorage.getItem('uniganko_cosmic_chess_v1');
@@ -77,10 +79,10 @@ try {
         const turn = Array.isArray(snapshot) ? 'w' : snapshot.turn === 'b' ? 'b' : 'w';
         return {pieces: pieces.filter(piece => parse_square(piece.square) && piece_shapes[piece.type] && ['w', 'b'].includes(piece.color)), turn};
       }) : [];
-      notice.textContent = 'Your cosmic position has been restored.';
-    } else notice.textContent = 'Your game has been restored.';
+      notice.textContent = t('Your cosmic position has been restored.');
+    } else notice.textContent = t('Your game has been restored.');
   }
-} catch { game.reset(); notice.textContent = 'Saved game could not be restored. A fresh board is ready.'; }
+} catch { game.reset(); notice.textContent = t('Saved game could not be restored. A fresh board is ready.'); }
 
 // Angry glowing eyes for any piece giving check (eye y, half spacing, x offset in the 48 box).
 const check_eye_spots = {p: [13.5, 4.2, 0], r: [17, 5, 0], b: [21, 4.4, 0], q: [25, 5, 0], k: [28, 5, 0], n: [17.6, 0, -6]};
@@ -191,7 +193,7 @@ function render_cosmic_layer() {
     button.style.top = `${point.y - 20}px`;
     button.style.width = '40px';
     button.style.height = '40px';
-    button.setAttribute('aria-label', `${move.to}, move ${piece_names[selected_piece()?.type] || 'piece'} here${move.captured ? ', capture' : ''}`);
+    button.setAttribute('aria-label', t('{square}, move {piece} here', {square: move.to, piece: t(piece_names[selected_piece()?.type] || 'piece')}) + (move.captured ? t(', capture') : ''));
     button.addEventListener('click', () => activate_square(move.to));
     cosmic_layer.append(button);
   }
@@ -209,7 +211,7 @@ function render_cosmic_layer() {
       button.style.width = `${cell}px`;
       button.style.height = `${cell}px`;
       button.innerHTML = position_piece_markup(piece, square);
-      button.setAttribute('aria-label', `${square}, ${side_name(piece.color)} ${piece_names[piece.type]}`);
+      button.setAttribute('aria-label', `${square}, ${side_name(piece.color)} ${t(piece_names[piece.type])}`);
       button.addEventListener('click', () => activate_square(square));
       cosmic_layer.append(button);
     }
@@ -228,7 +230,7 @@ function render_board() {
     const piece = cosmic_mode ? cosmic_pieces.get(square) : game.get(square);
     const possible = legal_moves.find(move => move.to === square);
     button.innerHTML = piece_markup(piece, square) + `<span class="chess_coordinate" aria-hidden="true">${square}</span>`;
-    button.setAttribute('aria-label', square + (piece ? `, ${side_name(piece.color)} ${piece_names[piece.type]}` : ', empty') + (possible ? ', legal destination' : ''));
+    button.setAttribute('aria-label', square + (piece ? `, ${side_name(piece.color)} ${t(piece_names[piece.type])}` : t(', empty')) + (possible ? t(', legal destination') : ''));
     button.setAttribute('aria-selected', String(selected_square === square));
     button.classList.toggle('legal_move', Boolean(possible));
     button.classList.toggle('legal_capture', Boolean(possible && piece));
@@ -240,23 +242,23 @@ function render_board() {
   const has_offboard_piece = cosmic_mode && [...cosmic_pieces.keys()].some(square => !is_visible_square(square));
   let message = cosmic_mode
     ? cosmic_state.outcome === 'checkmate'
-      ? `Checkmate. ${side_name(cosmic_turn === 'w' ? 'b' : 'w')} wins.`
+      ? t('Checkmate. {side} wins.', {side: side_name(cosmic_turn === 'w' ? 'b' : 'w')})
       : cosmic_state.outcome === 'stalemate'
-        ? 'Draw by stalemate.'
+        ? t('Draw by stalemate.')
         : cosmic_turn === 'b'
-          ? `${cosmic_state.in_check ? 'Check! ' : ''}${document.hidden ? 'Obsidian will move when you return.' : 'Obsidian is thinking…'}`
-          : `${cosmic_state.in_check ? 'Check! ' : ''}${has_offboard_piece ? 'Beyond the visible board · Your move.' : 'Your move · Ivory.'}`
-    : game.turn() === 'b' ? (document.hidden ? 'Obsidian will move when you return.' : 'Obsidian is thinking…') : 'Your move · Ivory.';
+          ? `${cosmic_state.in_check ? t('Check!') + ' ' : ''}${document.hidden ? t('Obsidian will move when you return.') : t('Obsidian is thinking…')}`
+          : `${cosmic_state.in_check ? t('Check!') + ' ' : ''}${has_offboard_piece ? t('Beyond the visible board · Your move.') : t('Your move · Ivory.')}`
+    : game.turn() === 'b' ? (document.hidden ? t('Obsidian will move when you return.') : t('Obsidian is thinking…')) : t('Your move · Ivory.');
   if (!cosmic_mode) {
-    if (game.isCheckmate()) message = 'Checkmate. ' + side_name(game.turn() === 'w' ? 'b' : 'w') + ' wins.';
-    else if (game.isStalemate()) message = 'Draw by stalemate.';
-    else if (game.isThreefoldRepetition()) message = 'Draw by repetition.';
-    else if (game.isInsufficientMaterial()) message = 'Draw: insufficient material.';
-    else if (game.isDraw()) message = 'Draw.';
-    else if (game.isCheck()) message += ' Check!';
+    if (game.isCheckmate()) message = t('Checkmate. {side} wins.', {side: side_name(game.turn() === 'w' ? 'b' : 'w')});
+    else if (game.isStalemate()) message = t('Draw by stalemate.');
+    else if (game.isThreefoldRepetition()) message = t('Draw by repetition.');
+    else if (game.isInsufficientMaterial()) message = t('Draw: insufficient material.');
+    else if (game.isDraw()) message = t('Draw.');
+    else if (game.isCheck()) message += ' ' + t('Check!');
   }
   status.textContent = message;
-  if (/Ivory wins/.test(message) !== human_win_sent) { human_win_sent = !human_win_sent; if (human_win_sent) document.dispatchEvent(new Event('cosmic:human_win')); }
+  if ((message === t('Checkmate. {side} wins.', {side: t('Ivory')})) !== human_win_sent) { human_win_sent = !human_win_sent; if (human_win_sent) document.dispatchEvent(new Event('cosmic:human_win')); }
   render_cosmic_layer();
 }
 function clear_selection() { selected_square = null; legal_moves = []; }
@@ -295,7 +297,7 @@ function complete_move(move, focus_player = true) {
     render_board();
     if (focus_player) squares.find(button => button.dataset.square === focus_square)?.focus({preventScroll: true});
     request_opponent();
-  } catch { status.textContent = 'That move is not available. Choose a highlighted square.'; }
+  } catch { status.textContent = t('That move is not available. Choose a highlighted square.'); }
 }
 function activate_square(square) {
   if (cosmic_mode) {

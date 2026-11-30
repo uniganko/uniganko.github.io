@@ -1,0 +1,324 @@
+0|Minicik bir bağımsız oyun stüdyosu. Cat Curator Android’de. Cosmic Chess de tam burada, nedense.
+1|UNIGANKO — Tahtanın ötesinde oynamak
+2|Minicik bir bağımsız oyun stüdyosu. Kimsenin istemediği ama umarım birinin seveceği küçük dünyalar.
+3|UNIGANKO, ana sayfa
+5|Ana menü
+6|Cosmic Chess oyna
+7|Destek ↗
+8|Tahtanın ötesinde<br>oynamak<span>.</span>
+9|Hakkımda, Carolina Nishiguti
+11|<span>Kimsenin istemediği küçük dünyalar,</span><br><span>ama umarım biri sever.</span>
+12|Tek kişilik bağımsız bir oyun stüdyosu. Aşağıdaki tahta oynanabilir.
+13|Şimdi oyna <span>↓</span>
+14|Oyunlara göz at
+15|Kozmik bir satranç tahtasının üzerinde yükselen beyaz tek boynuzlu at
+16|Bağımsız <b>oyunlar</b>
+17|Sıfır <b>hype</b>
+18|<b>Merakla</b> yapıldı
+19|01 / Şimdi oyna
+21|Sen Fildişi’ni oynuyorsun. Obsidyen’in kafası başka çalışıyor.
+22|Yeni oyun ↻
+23|Hamleyi geri al
+24|Ses açık
+25|Kozmik satranç tahtası, Fildişi’ne karşı Obsidyen
+26|02 / Oyunlar
+27|<span class="eyebrow">Son çıkan</span><span>Fırından yeni çıktı. Hatalarının çoğu ayıklandı.</span>
+28|Cat Curator’ı Google Play’den indir
+29|ŞİMDİ ÇIKTI
+30|Cat Curator: 7 Fark Müzesi
+32|7 Fark Müzesi · Android’de ücretsiz
+33|<strong>Sertifikalı Cat Curator olmak için gereken son derece şüpheli niteliklere sahip olduğunu kanıtla. Sanat diploması gerekmez. Kediler zaten diploma okuyamaz.</strong>
+34|Google Play’den edinin
+35|Telefonda Cat Curator: iki versiyonuyla kedi Mona Lisa
+36|Cat Curator galerisi: açılan tablolar ve bölüm yıldızları
+37|Cat Curator bölümü: iki versiyonuyla izlenimci bir gölet
+38|Cat Curator zafer ekranı: Pawtastic, yıldızlar ve sevinen küratör kedi
+39|Cat Curator başarımlar ekranı: altın çerçevede dokuz madalya
+40|Bu sayfada Cosmic Chess oyna
+41|SIRA SENDE. BOL ŞANS.
+43|Tarayıcında çalışır. İndirme yok.
+44|SIRADAKİ KÜÇÜK DÜNYA
+45|Adsız
+46|Yapım aşamasında. Muhtemelen.
+47|03 / Stüdyo
+48|<span>Minicik bir stüdyo.</span><br><span>İnatçı bir hayal gücü.</span>
+49|<strong>UNIGANKO: unicorn (tek boynuzlu at), universe (evren) ve Japoncada “inatçı” demek olan ganko. Tahtada kalmayı reddeden, at şeklinde bir fikir.</strong>
+50|04 / Hakkımda
+51|<span>Tek kişi.</span><br><span>Birkaç iş.</span>
+52|<strong>Ben Carolina Nishiguti, bu tek kişilik stüdyonun tek kişisi.</strong>
+53|Bahia’lı bir grafik tasarımcıyım, Brezilya’nın Salvador şehrinde yaşıyorum. Gündüzleri başkaları için tasarım yapıyorum. Kalan zamanda oyun yapıyorum: çizim, tasarım, kod, ses ve hatalar. Koda biraz yapay zekâ yardım ediyor. Hataların hepsi&nbsp;benim.
+54|Sebep oyunlar. Bazıları dünyalarını insanların ait olduğu yerler gibi hissettirdi ve bunu hiç tam atlatamadım. UNIGANKO, benim küçük dünyalar yapmam, her seferinde küçük bir&nbsp;oyunla.
+55|Kendi oynamak isteyeceğim küçük, biraz tuhaf oyunlar yapıyorum. Bazıları bitiyor bile.
+56|Cat Curator ilki. Diğerleri yapılıyor, yavaş yavaş, tek çalışan tarafından.
+57|Bir oyunla ilgili yardım mı lazım? <a href="support/" style="color:var(--link_text)">Desteğe git ↗</a>
+58|İnternette UNIGANKO
+66|Kullanım koşulları
+67|Gizlilik politikası
+68|Basın kiti
+69|Destek
+70|Emeği geçenler
+71|Hakkımda
+72|Terfi seç.
+73|Piyonunun gidecek yerleri var.
+74|Vezir
+75|Kale
+76|Fil
+77|Tek boynuzlu at
+78|Hakkımda — UNIGANKO
+79|Carolina Nishiguti, UNIGANKO’nun arkasındaki tek kişi.
+80|Ana sayfa ↗
+81|UNIGANKO / HAKKIMDA
+82|Hakkımda.
+83|Cat Curator ilki. <a href="https://play.google.com/store/apps/details?id=com.uniganko.catcurator">Android’de ↗</a>. Diğerleri yapılıyor, yavaş yavaş, tek&nbsp;çalışan tarafından.
+85|Emeği geçenler — UNIGANKO
+86|UNIGANKO ve Cosmic Chess için emeği geçenler.
+87|UNIGANKO / EMEĞİ GEÇENLER
+88|Cosmic Chess’in kuralları Jeff Hlywa’nın <a href="https://github.com/jhlywa/chess.js">chess.js</a> projesinden geliyor. Her geçerli hamle, her şah ve Obsidyen’in her sessiz aşağılaması o emeğin üzerinde çalışıyor. Tek boynuzlu at, galaksi ve kötü kararlar bana ait.
+89|Teşekkürler, Jeff. Cidden.
+90|chess.js lisansı
+91|Basın kiti — UNIGANKO
+92|UNIGANKO basın kiti: stüdyo bilgileri, Cat Curator açıklaması, ekran görüntüleri ve logolar.
+93|Oyunlar
+94|Ana sayfaya dön ↗
+95|UNIGANKO / BASIN KİTİ
+96|Basın kiti.
+97|UNIGANKO ve Cat Curator hakkında yazmak için ihtiyacın olan her şey: bilgiler, açıklamalar, ekran görüntüleri ve logolar. UNIGANKO oyunlarıyla ilgili haberlerde serbestçe kullanılabilir.
+98|Ekran görüntüleri &amp; logolar ↓
+100|Bilgi kartları
+101|Stüdyo
+102|UNIGANKO, Carolina Nishiguti’nin yönettiği tek kişilik bağımsız bir oyun stüdyosu. Kendi oynamak isteyeceği küçük, biraz tuhaf oyunlar yapıyor.
+103|Kurucu
+105|Kuruluş
+106|Slogan
+107|Tahtanın ötesinde oynamak
+108|Web sitesi
+110|Basın iletişimi
+111|Sosyal medya
+118|Oyun
+119|Özenle hazırlanmış 30 sahnede gizlenen farkları bularak sertifikalı Cat Curator ol. Her ayrıntıyı incele, neyin değiştiğini bul ve Cat Curator olmak için gereken son derece şüpheli niteliklere sahip olduğunu kanıtla.
+120|Tam adı
+121|Tür
+122|Bulmaca, farkı bul
+123|Platform
+125|Fiyat
+126|Ücretsiz, reklamları kaldırma isteğe bağlı
+127|İndir
+129|30 bölüm
+130|Rahatlatıcı gözlem oyunu
+131|Sevimli kediler, şüpheli ayrıntılar ve sıfır gerçek diploma
+132|Kendi hızında oyna
+133|Sanat diploması gerekmez. Kediler zaten diploma okuyamaz.
+134|01 / Ekran görüntüleri
+135|Cat Curator iş başında.
+136|Oyundan 1080 × 1920 çözünürlükte alındı. Tam boyutlu dosya için herhangi bir görsele tıkla.
+137|Kedi Mona Lisa: iki tablo arasındaki farkları bul
+138|Ekran görüntüsü 1 · <a href="/assets/press/img_cat_curator_screenshot_01.jpg" download>JPG indir ↓</a>
+139|Ördekler, koi balıkları ve kurbağalarla izlenimci bir gölet, birbirinden biraz farklı iki versiyonda
+140|Ekran görüntüsü 2 · <a href="/assets/press/img_cat_curator_screenshot_02.jpg" download>JPG indir ↓</a>
+141|Daire olup dans eden pembe hayvanlar, birbirinden biraz farklı iki versiyonda
+142|Ekran görüntüsü 3 · <a href="/assets/press/img_cat_curator_screenshot_03.jpg" download>JPG indir ↓</a>
+143|Şapkalı hayvanlarla izlenimci bir bahçe partisi, birbirinden biraz farklı iki versiyonda
+144|Ekran görüntüsü 4 · <a href="/assets/press/img_cat_curator_screenshot_04.jpg" download>JPG indir ↓</a>
+145|Oyun logosu ve bir bölümü gösteren telefonla Cat Curator tanıtım afişi
+146|02 / Ana görsel
+147|Tanıtım afişi.
+148|1080 × 1080 kare afiş, sosyal medya paylaşımları ve makaleler için hazır.
+149|PNG indir ↓
+150|03 / Logolar
+151|Logolar &amp; simgeler.
+152|Lütfen logoları olduğu gibi bırak: yeniden renklendirme, yeniden çizme ya da esnetme yok, etraflarında da biraz boşluk olsun.
+153|UNIGANKO logosu, beyaz
+154|Koyu arka planlar için. <a href="/assets/press/logo_uniganko_white.svg" download>SVG</a> · <a href="/assets/press/logo_uniganko_white.png" download>PNG</a>
+155|UNIGANKO logosu, siyah
+156|Açık arka planlar için. <a href="/assets/press/logo_uniganko_black.svg" download>SVG</a> · <a href="/assets/press/logo_uniganko_black.png" download>PNG</a>
+157|UNIGANKO G simgesi, beyaz
+158|UNIGANKO simgesi
+159|G işareti. <a href="/assets/press/icon_uniganko_white.svg" download>Beyaz SVG</a> · <a href="/assets/press/icon_uniganko_black.svg" download>Siyah SVG</a>
+160|Cat Curator logosu
+161|Şeffaf arka plan. <a href="/assets/press/logo_cat_curator.png" download>PNG</a>
+162|İletişim
+163|UNIGANKO hakkında mı yazıyorsun?
+164|Röportaj, inceleme talebi ya da bu sayfada olmayan her şey için <a href="mailto:contact@uniganko.com">contact@uniganko.com</a> adresine yaz. Tek kişilik bir stüdyo olduğu için her e-postayı oyunu yapan kişi okuyor.
+165|UNIGANKO’ya dön ↗
+166|Destek — UNIGANKO
+167|UNIGANKO oyunları için yardım. Cevapları bul ve işe yarar bir hata bildirimi hazırla.
+168|UNIGANKO / DESTEK
+169|Nasıl yardımcı olabilirim?
+170|Yardım makalelerinde ara
+171|“reklam”, “ilerleme” ya da “gizlilik” diye dene
+172|Yardım makaleleri
+173|Kısa cevaplar
+174|Cat Curator: nereden indirebilirim?
+175|Android’de, <a style="color:var(--link_text)" href="https://play.google.com/store/apps/details?id=com.uniganko.catcurator">Google Play ↗</a> üzerinden. Diğer platformlar şimdilik bir söylenti.
+176|Cat Curator: reklamları kaldırmak için ödeme yaptım. Nereye gitti?
+177|Hiçbir yere. Satın alma telefonuna değil, Google hesabına ait. Oyunu aynı Google hesabıyla aç, kendiliğinden geri gelir. Reklamlar ısrar ederse oyunu tamamen kapatıp yeniden aç.
+178|Cat Curator: ilerlemem kayboldu.
+179|İlerleme yalnızca cihazında duruyor. Oyunu kaldırmak, verilerini silmek ya da telefon değiştirmek seni en başa döndürür. Henüz bulut kaydı yok. Bunun karakter geliştirdiğinin farkındayım.
+180|Cat Curator: bir bölümde takıldım.
+181|Soru işaretli patiye dokun. Kısa bir reklamdan sonra kaçırdığın bir farkı gösterir. Reklamları kaldırdıysan reklam kısmını atlar.
+182|Gizlilik tercihlerimi nasıl değiştiririm?
+183|Avrupa Ekonomik Alanı’nda ve Birleşik Krallık’ta oyunun ayarlarını açıp Gizlilik seçenekleri’ne dokun. Her yerde reklam kimliğini sıfırlayabilir ya da Android ayarlarında Google &gt; Reklamlar altından reklam kişiselleştirmeyi kapatabilirsin.
+184|Verilerimi nasıl silerim?
+185|Kendin yapabilirsin, form doldurmadan. Oyunu kaldırmak ilerlemeni ve ayarlarını siler, gerisini <a style="color:var(--link_text)" href="/privacy-policy#deleting">gizlilik politikası</a> anlatıyor.
+186|Hata bildirimine neler yazmalıyım?
+187|Oyun ve sürümü, telefon modelin, Android sürümün, ne beklediğin, onun yerine ne olduğu ve tekrar nasıl olacağı. Ekran görüntüsü işe yarar. Şifreler ve kart numaraları yaramaz, lütfen asla gönderme.
+188|Gizlilik politikası ve koşullar nerede?
+189|Gizlilik politikası ↗
+190|Kullanım koşulları ↗
+191|Destekle iletişime geç
+192|İyi bir bildirim yap.
+193|Bir şey bozuldu ve cevaplar işe yaramadı. Anlaşılır. Aşağıdaki düğme soruların zaten yazılı olduğu bir e-posta açar, sen sadece boşlukları doldurursun.
+194|Oyun ve sürüm
+195|Telefon modeli ve Android sürümü
+196|Ne beklediğin ve ne olduğu
+197|Tekrar oluşturma adımları
+198|Varsa bir ekran görüntüsü
+199|Hata bildirimini e-postayla gönder
+200|Ya da <a style="color:var(--link_text)" href="mailto:contact@uniganko.com">contact@uniganko.com</a> adresine yaz. Genelde birkaç iş günü içinde cevap veririm. Genelde.
+201|Gizlilik Politikası — UNIGANKO
+202|UNIGANKO’nun oyunlarında ve sitesinde verileri nasıl işlediği: reklamlar, analiz, onay, hakların ve verilerini kendin nasıl silebileceğin.
+203|UNIGANKO / YASAL
+204|Gizlilik Politikası
+205|UNIGANKO gizliliğine saygı duyar. Bu politika, www.uniganko.com’u ziyaret ettiğinde ya da Cat Curator: 7 Fark Müzesi dahil UNIGANKO oyunlarını oynadığında hangi bilgilerin toplandığını, neden toplandığını ve bu konuda neler yapabileceğini açıklar.
+206|UNIGANKO, Brezilya’da Carolina Nishiguti tarafından yönetilen bağımsız bir oyun stüdyosudur. Burada açıklanan kişisel verilerin sorumlusu UNIGANKO’dur (bu politikada “biz” UNIGANKO anlamına gelir); Brezilya Genel Veri Koruma Kanunu (LGPD) ve geçerli olduğu durumlarda AB ve Birleşik Krallık Genel Veri Koruma Tüzüğü (GDPR) kapsamında.
+207|Kısaca
+208|Adını, e-postanı ya da bir UNIGANKO hesabı istemiyoruz. Bazı oyunlar, başarımlar için seni Google Play Oyunlar’a otomatik olarak bağlar.
+209|İlerlemen ve ayarların cihazında kalır. Yalnızca başarımlar Google Play Oyunlar profiline kaydedilir.
+210|Bazı oyunlar Google AdMob reklamları gösterir ve Firebase için Google Analytics kullanır. Google bunun için aşağıda açıklandığı gibi teknik veriler toplar.
+211|Avrupa Ekonomik Alanı’nda ve Birleşik Krallık’ta kişiselleştirilmiş reklamlar ve analiz yalnızca onay verirsen çalışır.
+212|Oyuncu verilerini kendi sunucularımızda tutmuyoruz. Aşağıda anlatıldığı gibi her şeyi kendin silebilir ya da sıfırlayabilirsin.
+213|Cihazında kalanlar
+214|Oyun ilerlemesi, yıldızlar, ayarlar, dil, ses tercihleri ve Cat Curator sertifikasına yazdığın ad yalnızca cihazında saklanır. Bunları almıyoruz. Oyunu kaldırmak hepsini siler. Kaydetmeyi seçtiğin sertifika görselleri sen silene kadar cihazının galerisinde kalır, paylaşmayı seçtiklerin ise yalnızca gönderdiğin yere gider.
+215|Sitemizde Cosmic Chess mevcut oyununu ve ses tercihini tarayıcının yerel depolamasına kaydeder. Bu veriler tarayıcından asla çıkmaz ve tarayıcı ayarlarından silebilirsin.
+216|Google Play Oyunlar
+217|Cat Curator dahil bazı UNIGANKO oyunları başarımlar için Google Play Oyunlar hizmetlerini kullanır. Oyun açıldığında, cihazındaki Google hesabıyla seni otomatik olarak Google Play Oyunlar’a bağlar. Play Oyunlar profilin yoksa ya da reddedersen oyun yine çalışır, yalnızca başarımlar senkronize edilmez.
+218|Play Oyunlar aracılığıyla oyun; Play Oyunlar oyuncu kimliğini, görünen adını ve avatarını alır. Başarımların Google hesabındaki Play Oyunlar profiline kaydedilir. Oyun ilerlemeni buluta kaydetmez ve e-posta adresini, kişilerini ya da diğer Google hesabı verilerini asla almayız.
+219|Bu verileri yalnızca oyunda başarımları göstermek ve açmak için kullanırız. Reklam için kullanmaz, satmaz ve kimseyle paylaşmayız. Google bu verileri Google Gizlilik Politikası’na ve hesabının Play Oyunlar ayarlarına göre işler; orada profilini ve başarımlarını görebilir, kimlerin görebileceğini değiştirebilir ya da Play Oyunlar verilerini silebilirsin.
+220|Reklamlar
+221|Cat Curator dahil bazı UNIGANKO oyunları Google AdMob tarafından sunulan reklamlar gösterir. Reklamları göstermek, ölçmek, sınırlamak ve dolandırıcılığı önlemek için Google; cihazının reklam kimliğini, cihaz ve uygulama bilgilerini, IP adresinden çıkarılan yaklaşık konumu, reklam etkileşimlerini ve tanılama verilerini toplayabilir.
+222|Avrupa Ekonomik Alanı’nda ve Birleşik Krallık’ta oyun açılışta Google’ın bir onay mesajını gösterir. Kişiselleştirilmiş reklamlar yalnızca onay verirsen gösterilir. Onay vermezsen, ücretsiz oyunu finanse eden kişiselleştirilmemiş reklamları yine görebilirsin. Seçimini daha sonra oyun ayarlarında Gizlilik seçenekleri altından değiştirebilirsin. Her yerde reklam kimliğini sıfırlayabilir ya da Android ayarlarından reklam kişiselleştirmeyi kapatabilirsin.
+223|İsteğe bağlı “reklamları kaldır” satın alımını yaparsan oyun reklam istemeyi bırakır.
+224|Analiz
+225|Cat Curator dahil bazı UNIGANKO oyunları, oyunun nasıl oynandığını anlamak için Firebase için Google Analytics kullanır; örneğin bir bölümün ne zaman başlatıldığı ya da tamamlandığı. Böylece sorunları düzeltip oyunu geliştirebiliriz. Buna oyun içi olaylar, bir uygulama örneği kimliği, cihaz modeli, işletim sistemi, uygulama sürümü ve yaklaşık ülke dahildir. Bu veriler adına ya da iletişim bilgilerine bağlı değildir ve reklam için kullanılmaz.
+226|Avrupa Ekonomik Alanı’nda ve Birleşik Krallık’ta analiz yalnızca oyun açılışında gösterilen onay mesajında kabul edersen çalışır ve seçimini daha sonra oyun ayarlarından değiştirebilirsin.
+227|Satın almalar
+228|Bazı oyunlar, reklamları kaldırma gibi isteğe bağlı uygulama içi satın almalar sunar. Satın almalar Google Play (ya da oyunu aldığın mağaza) tarafından işlenir. Yalnızca satın aldığın şeyi açmak için gereken satın alma onayını alırız. Kart bilgilerini asla görmez ve saklamayız. Satın alman mağaza hesabına bağlıdır, bu yüzden oyunu aynı hesapla yeniden yüklediğinde geri gelir.
+229|Bizimle iletişime geçtiğinde
+230|Bize e-posta gönderirsen e-posta adresini ve mesajını yalnızca cevap vermek ve yardımcı olmak için kullanırız. Yazışmayı yalnızca gerektiği kadar saklar, istediğinde sileriz.
+231|Sitemiz
+232|www.uniganko.com’da hesap, form, reklam ya da analiz yoktur ve çerez kullanılmaz. Site GitHub Pages’te barındırılır; GitHub güvenlik amacıyla IP adresini kaydedebilir. Yazı tipleri Google Fonts’tan yüklenir, yani tarayıcın bunları indirmek için Google’a bağlanır.
+233|Hukuki dayanaklar
+234|Kişiselleştirilmiş reklamlar ve onay gereken durumlarda analiz için onayına dayanırız. Oyunlarımızı ücretsiz tutan kişiselleştirilmemiş reklamları göstermek, oyunlarımızı güvenli ve çalışır tutmak ve mesajlarını yanıtlamak için meşru menfaatimize dayanırız. Kanun bilgi saklamamızı ya da açıklamamızı gerektirdiğinde yasal yükümlülüklere dayanırız.
+235|Verileri kimler alır
+236|Kişisel verilerini satmayız. Veriler yukarıda anılan hizmet sağlayıcılar tarafından işlenir: Google (AdMob, Firebase, Google Play, Google Play Oyunlar ve Google Fonts) ve GitHub. Bu şirketler verileri ABD’de ve diğer ülkelerde, kendi gizlilik politikalarında açıklandığı gibi standart sözleşme maddeleri gibi güvencelerle işleyebilir: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Gizlilik Bildirimi</a>.
+237|Verileri ne kadar saklarız
+238|Cihazında saklanan veriler sen silene ya da oyunu kaldırana kadar orada kalır. E-postalar yalnızca sana yardım etmek için gerektiği kadar saklanır. Google, reklam ve analiz verilerini kendi saklama kuralları çerçevesinde sınırlı bir süre tutar ve sonra otomatik olarak siler.
+239|Hakların
+240|LGPD ve GDPR kapsamında verilerinin işlenip işlenmediğini öğrenme, verilerine erişme, onları düzeltme ya da silme, bir kopyasını alma, kimlerle paylaşıldığını öğrenme, onayını geri çekme ve kullanımına itiraz etme hakların vardır. UNIGANKO’nun kendi hesapları olmadığı ve oyuncu verilerini kendi sunucularında tutmadığı için bu hakların çoğu, bir sonraki bölümde anlatıldığı gibi doğrudan cihazında kullanılır. Analiz ve reklam verileri adına bağlı değildir, bu yüzden onları kişiye göre arayamayız.
+241|Diğer gizlilik soruları için <a href="mailto:contact@uniganko.com">contact@uniganko.com</a> adresine yaz. Brezilya Ulusal Veri Koruma Kurumu’na (ANPD) ya da yaşadığın yerdeki veri koruma kurumuna şikâyette de bulunabilirsin.
+242|Verilerini silmek
+243|Verilerini istediğin zaman kendin silebilir ya da sıfırlayabilirsin:
+244|<strong>İlerleme ve ayarlar:</strong> oyunu kaldır ya da Android Ayarları &gt; Uygulamalar &gt; oyun &gt; Depolama &gt; Verileri temizle yolunu izle.
+245|<strong>Play Oyunlar ve başarımlar:</strong> oyunun erişimini kaldırmak ya da Play Oyunlar profilini ve başarımlarını silmek için Google Play Oyunlar uygulamasını ya da Google hesap ayarlarını aç.
+246|<strong>Analiz:</strong> oyunu kaldırmak uygulama örneği kimliğini siler, böylece yeni veriler eskilerle ilişkilendirilmez.
+247|<strong>Reklam kimliği:</strong> Android Ayarları &gt; Google &gt; Reklamlar (ya da Ayarlar &gt; Gizlilik &gt; Reklamlar) bölümünden reklam kimliğini sıfırla ya da sil ve reklam kişiselleştirmeyi kapat.
+248|<strong>Onay tercihleri:</strong> Avrupa Ekonomik Alanı’nda ve Birleşik Krallık’ta oyun ayarlarında Gizlilik seçenekleri altından değiştir.
+249|<strong>Google’ın sakladığı veriler:</strong> <a href="https://myaccount.google.com/data-and-privacy">Google Veri ve gizlilik</a> sayfasında incele ve sil.
+250|<strong>Bize gönderdiğin e-postalar:</strong> yazışmayı kendi tarafında sil ve aynı yazışmada bizden de silmemizi iste.
+251|Çocuklar
+252|Her UNIGANKO oyununun mağaza sayfasında belirtilen kendi hedef kitlesi ve yaş sınıflandırması vardır. Bazı oyunlarımız çocuklar için uygun olabilir. Diğerleri yetişkin dili içerebilir ve çocuklara yönelik değildir.
+253|Bir oyun çocuklara yönelikse Google Play Aileler politikasına uyarız: oyun yalnızca aileler için sertifikalı reklam ağlarını kullanır, kişiselleştirilmiş reklam göstermez ve reklam kimliğini analiz için kullanmaz. Çocuklara yönelik olmayan oyunlarda 13 yaşından ya da ülkelerindeki asgari yaştan küçük çocukların kişisel verilerini bilerek toplamayız. Ebeveyn ya da vasiysen ve çocuğunun verilerinin toplandığını düşünüyorsan oyunu çocuğun cihazından kaldır, reklam kimliğini yukarıda anlatıldığı gibi sıfırla ve sorun varsa bize yaz.
+254|Güvenlik
+255|İşlediğimiz bilgileri korumak için makul önlemler alırız, ancak hiçbir elektronik iletim ya da depolama yöntemi tamamen güvenli değildir.
+256|Bu politikadaki değişiklikler
+257|Oyunlarımız, hizmetlerimiz ya da kanun değiştiğinde bu politikayı güncelleyebiliriz. En güncel sürüm her zaman bu sayfada, son güncelleme tarihiyle birlikte yer alır.
+258|Son güncelleme: 29 Kasım 2026
+259|Gizlilik soruları ya da talepleri için:<br>UNIGANKO, Carolina Nishiguti, Brezilya<br><a href="mailto:contact@uniganko.com">contact@uniganko.com</a>
+260|Kullanım Koşulları — UNIGANKO
+261|UNIGANKO web sitesi ve oyunları için kullanım koşulları.
+262|Kullanım Koşulları
+263|Bu Kullanım Koşulları www.uniganko.com ve Cat Curator: 7 Fark Müzesi dahil UNIGANKO oyunları için geçerlidir. UNIGANKO, Brezilya’da Carolina Nishiguti tarafından yönetilen bağımsız bir oyun stüdyosudur. Bu koşullarda “biz” UNIGANKO anlamına gelir. Sitemizi kullanarak ya da oyunlarımızı oynayarak bu koşulları kabul etmiş olursun. Kabul etmiyorsan lütfen kullanma.
+264|Kimler oynayabilir
+265|Her oyunun mağaza sayfasında belirtilen kendi yaş sınıflandırması ve hedef kitlesi vardır. Bazı oyunlar yetişkin dili içerebilir ve çocuklar için uygun değildir. Yaşadığın yerde reşit değilsen bir ebeveyn ya da vasi bu koşulları ve oyunun sınıflandırmasını seninle birlikte gözden geçirmelidir.
+266|Oyunlarımızın kullanımı
+267|Oyunlarımız ve sitemiz kişisel ve ticari olmayan kullanım içindir. Kanunun izin verdiği durumlar dışında oyunlarımızı, varlıklarımızı, kodumuzu ya da içeriğimizi iznimiz olmadan kopyalayamaz, değiştiremez, dağıtamaz, satamaz, tersine mühendislik yapamaz ya da başka şekilde kullanamazsın. Lütfen oyunlarımızı hile yapmak, başkalarına zarar vermek ya da işleyişlerine müdahale etmek için kullanma.
+268|Hesaplar
+269|Oyunlarımız bir UNIGANKO hesabı gerektirmez. Cat Curator dahil bazı oyunlar, Google’ın kendi koşulları çerçevesinde, başarımlar için seni Google Play Oyunlar’a otomatik olarak bağlar. Başarımların Play Oyunlar profilinde tutulur. İlerlemen yalnızca cihazında saklanır ve oyunu kaldırırsan ya da cihaz değiştirirsen kaybolabilir.
+270|Bazı oyunlar, reklamları kaldırma gibi isteğe bağlı uygulama içi satın almalar sunar. Satın almalar Google Play ya da oyunu aldığın mağaza tarafından, onun ödeme ve iade kurallarına göre işlenir. İade istemek için mağazanın iade sürecini kullan. Satın almalar mağaza hesabına bağlıdır ve oyunu aynı hesapla yeniden yüklediğinde geri gelir. Satın almalar oyundaki özellikleri açar ve nakit değeri yoktur.
+271|Bazı oyunlar, oyunları ücretsiz tutan Google AdMob gibi üçüncü tarafların reklamlarını gösterir. Her reklamın içeriğini kontrol etmiyoruz. Uygunsuz bir reklam görürsen lütfen <a href="mailto:contact@uniganko.com">contact@uniganko.com</a> adresinden bize haber ver.
+272|Sertifikalar ve paylaşım
+273|Cat Curator gibi bazı oyunlar adını bir sertifikaya yazıp kaydetmene ya da paylaşmana izin verir. Sertifika eğlence içindir, hiçbir türde resmî bir yeterlilik değildir. Lütfen kimseyi yanıltmak için kullanma ve yalnızca hakkın olan yerlerde paylaş. Yazdığın addan ve paylaştıklarından sen sorumlusun.
+274|Erişilebilirlik ve güncellemeler
+275|Gerektiğinde oyunlarımızın ya da sitemizin bölümlerini güncelleyebilir, değiştirebilir, askıya alabilir ya da sonlandırabilir, hataları düzeltebilir, özellikleri ya da içeriği değiştirebiliriz.
+276|Garanti yok
+277|Oyunlarımızın iyi çalışması için çok çalışıyoruz, ancak her zaman hatalardan, kesintilerden, yanlışlıklardan ya da uyumluluk sorunlarından arınmış olacaklarını garanti edemeyiz.
+278|Sorumluluğun sınırlandırılması
+279|Kanunun izin verdiği ölçüde UNIGANKO, oyunlarımızın ya da sitemizin kullanımından ya da kullanılamamasından doğan dolaylı veya sonuç olarak ortaya çıkan zararlardan sorumlu değildir.
+280|Bu koşullardaki hiçbir şey, kanunla hariç tutulamayan haklarını sınırlamaz; Brezilya Tüketiciyi Koruma Kanunu (Código de Defesa do Consumidor) ya da ülkenin tüketici kanunları kapsamındaki tüketici hakların dahil.
+281|Fikrî mülkiyet
+282|UNIGANKO oyunları, karakterleri, çizimleri, logoları, grafikleri, metinleri, müzikleri, ses efektleri ve diğer özgün içerikleri UNIGANKO’ya aittir ya da izinle kullanılır ve fikrî mülkiyet kanunlarıyla korunur. Basın ve içerik üreticileri oyunlarımız hakkında yazmak ya da onları göstermek için <a href="/press-kit/">basın kitimizdeki</a> materyalleri kullanabilir.
+283|Üçüncü taraf hizmetleri
+284|Oyunlarımız ve sitemiz Google Play, Google Play Oyunlar, Google AdMob ve Google Firebase gibi üçüncü taraf hizmetlerini kullanır ya da onlara bağlantı verir. Onların kendi koşulları ve gizlilik politikaları geçerlidir ve UNIGANKO onların içeriğinden, erişilebilirliğinden ya da uygulamalarından sorumlu değildir.
+285|Gizlilik
+286|<a href="/privacy-policy">Gizlilik Politikamız</a> hangi bilgilerin toplandığını ve seçeneklerini açıklar.
+287|Uygulanacak hukuk
+288|Bu koşullar Brezilya hukukuna tabidir. Tüketiciysen yaşadığın ülkenin emredici tüketici koruma kanunlarına da dayanabilir ve kanunun izin verdiği durumlarda yerel mahkemelerinde dava açabilirsin.
+289|Bu koşullardaki değişiklikler
+290|Bu koşulları zaman zaman güncelleyebiliriz. En güncel sürüm her zaman bu sayfada, son güncelleme tarihiyle birlikte yer alır.
+291|Bu koşullarla ilgili sorular için:<br>UNIGANKO, Carolina Nishiguti, Brezilya<br><a href="mailto:contact@uniganko.com">contact@uniganko.com</a>
+292|Fildişi
+293|Obsidyen
+294|şah
+295|vezir
+296|kale
+297|fil
+298|tek boynuzlu at
+299|piyon
+300|taş
+301|{square}, {piece} buraya
+302|, alma
+303|, boş
+304|, geçerli hedef
+305|Şah mat. {side} kazandı.
+306|Şah!
+307|Görünen tahtanın dışındaki hedefler ve taşlar
+308|Bu cihaza kaydedildi.
+309|Kaydetme kullanılamıyor. Devam etmek için bu sayfayı açık tut.
+310|Kozmik konumun geri yüklendi.
+311|Oyunun geri yüklendi.
+312|Kayıtlı oyun geri yüklenemedi. Yeni bir tahta hazır.
+313|Pat ile berabere.
+314|Obsidyen sen dönünce oynayacak.
+315|Obsidyen düşünüyor…
+316|Görünen tahtanın ötesi · Sıra sende.
+317|Sıra sende · Fildişi.
+318|Tekrar ile berabere.
+319|Berabere: yetersiz taş.
+320|Berabere.
+321|Bu hamle mümkün değil. Vurgulanmış bir kare seç.
+322|Ses kapalı
+323|Ses başlatılamadı. Tekrar denemek için sesi kapatıp aç.
+324|Bölümler arasında geç
+325|Başa dön
+326|Önceki bölüm
+327|Sonraki bölüm
+328|{n} eşleşen makale
+329|{n} eşleşen makale
+330|Makale bulunamadı. Başka bir arama dene.
+331|Dil
+332|Dil seç
+333|Bu sayfa kolaylık olsun diye hazırlanmış bir çeviridir. <a href="{url}">İngilizce sürümden</a> farklı olursa İngilizce sürüm geçerlidir.
+334|<span>Kimsenin istemediği küçük dünyalar kuran tek kişilik bir stüdyo,</span><br><span>ama umarım biri sever.</span>
+335|Oyunlara göz at <span>↓</span>
+336|Stüdyoyu tanı
+337|Son insan zaferi
+338|az önce
+339|Henüz hiçbir insan Obsidyen’i yenemedi.
+340|Obsidyen’i yendin. Sonraki insana bir mesaj bırak.
+341|En fazla 30 karakter
+342|Gönder
+343|Gönderiliyor…
+344|Gönderildi. Obsidyen hiç eğlenmedi.
+345|Gönderilemedi. Birazdan tekrar dene.
+346|Nazik ol, bağlantı ya da sayı yok.
+347|Biri az önce gönderdi. Birazdan tekrar dene.

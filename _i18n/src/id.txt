@@ -1,0 +1,324 @@
+0|Studio game indie yang mungil. Cat Curator ada di Android. Cosmic Chess ada di sini, entah kenapa.
+1|UNIGANKO — Bermain melampaui papan
+2|Studio game indie yang mungil. Membangun dunia kecil yang tidak diminta siapa pun, tapi semoga ada yang menyukainya.
+3|UNIGANKO, beranda
+5|Navigasi utama
+6|Main Cosmic Chess
+7|Bantuan ↗
+8|Bermain melampaui<br>papan<span>.</span>
+9|Tentang saya, Carolina Nishiguti
+11|<span>Membangun dunia kecil yang tidak diminta siapa pun,</span><br><span>tapi semoga ada yang menyukainya.</span>
+12|Studio game indie satu orang. Papan di bawah bisa dimainkan.
+13|Main sekarang <span>↓</span>
+14|Lihat game-nya
+15|Kuda catur unicorn putih yang muncul di atas papan catur kosmik
+16|Game <b>indie</b>
+17|Nol <b>hype</b>
+18|Terbuat dari <b>rasa ingin tahu</b>
+19|01 / Main sekarang
+21|Kamu bermain sebagai Gading. Obsidian punya kemauan sendiri.
+22|Permainan baru ↻
+23|Batalkan giliran
+24|Suara aktif
+25|Papan catur kosmik, Gading melawan Obsidian
+26|02 / Game
+27|<span class="eyebrow">Rilis terbaru</span><span>Baru keluar dari oven. Sebagian besar bug sudah dibereskan.</span>
+28|Dapatkan Cat Curator di Google Play
+29|TERSEDIA SEKARANG
+30|Cat Curator: Museum 7 Perbedaan
+32|Museum 7 Perbedaan · Gratis di Android
+33|<strong>Buktikan kamu punya kualifikasi yang sangat meragukan untuk menjadi Cat Curator bersertifikat. Tidak perlu gelar seni. Lagi pula kucing tidak bisa membaca ijazah.</strong>
+34|Tersedia di Google Play
+35|Cat Curator di ponsel: Mona Lisa kucing dalam dua versi
+36|Galeri Cat Curator: lukisan yang sudah terbuka dan bintang tiap level
+37|Level Cat Curator: kolam impresionis dalam dua versi
+38|Layar kemenangan Cat Curator: Pawtastic, dengan bintang dan kucing kurator yang bersorak
+39|Layar pencapaian Cat Curator: sembilan medali dalam bingkai emas
+40|Main Cosmic Chess di halaman ini
+41|GILIRANMU. SEMOGA BERUNTUNG.
+43|Jalan di browser. Tanpa unduhan.
+44|DUNIA KECIL BERIKUTNYA
+45|Tanpa judul
+46|Sedang dikerjakan. Mungkin.
+47|03 / Studio
+48|<span>Studio mungil.</span><br><span>Imajinasi keras kepala.</span>
+49|<strong>UNIGANKO: unicorn, universe (alam semesta), dan ganko, bahasa Jepang untuk “keras kepala”. Satu ide berbentuk kuda catur yang menolak tetap di papan.</strong>
+50|04 / Tentang saya
+51|<span>Satu orang.</span><br><span>Banyak pekerjaan.</span>
+52|<strong>Saya Carolina Nishiguti, satu-satunya orang di studio satu orang ini.</strong>
+53|Saya desainer grafis dari Bahia, tinggal di Salvador, Brasil. Siang hari saya mendesain untuk orang lain. Sisa waktunya saya membuat game: seni, desain, kode, suara, dan bug. Kodenya dibantu sedikit oleh AI. Bug-nya semua&nbsp;milik&nbsp;saya.
+54|Game adalah alasannya. Beberapa game membuat dunianya terasa seperti tempat orang-orang merasa memiliki, dan saya tidak pernah benar-benar bisa melupakannya. UNIGANKO adalah saya yang membuat dunia-dunia kecil, satu game kecil setiap&nbsp;kalinya.
+55|Saya membuat game kecil yang agak aneh, yang saya sendiri ingin mainkan. Beberapa bahkan selesai.
+56|Cat Curator adalah yang pertama. Yang lain sedang dibuat, pelan-pelan, oleh satu-satunya karyawan.
+57|Butuh bantuan dengan game? <a href="support/" style="color:var(--link_text)">Ke halaman bantuan ↗</a>
+58|UNIGANKO di internet
+66|Ketentuan penggunaan
+67|Kebijakan privasi
+68|Press kit
+69|Bantuan
+70|Kredit
+71|Tentang saya
+72|Pilih promosi.
+73|Pionmu punya urusan.
+74|Ratu
+75|Benteng
+76|Gajah
+77|Kuda unicorn
+78|Tentang saya — UNIGANKO
+79|Carolina Nishiguti, satu-satunya orang di balik UNIGANKO.
+80|Beranda ↗
+81|UNIGANKO / TENTANG SAYA
+82|Tentang saya.
+83|Cat Curator adalah yang pertama. <a href="https://play.google.com/store/apps/details?id=com.uniganko.catcurator">Ada di Android ↗</a>. Yang lain sedang dibuat, pelan-pelan, oleh satu-satunya&nbsp;karyawan.
+85|Kredit — UNIGANKO
+86|Kredit untuk UNIGANKO dan Cosmic Chess.
+87|UNIGANKO / KREDIT
+88|Aturan di balik Cosmic Chess berasal dari <a href="https://github.com/jhlywa/chess.js">chess.js</a>, karya Jeff Hlywa. Setiap langkah sah, setiap skak, dan setiap penghinaan diam-diam dari Obsidian berjalan di atas karya itu. Unicorn, galaksi, dan keputusan buruknya milik saya.
+89|Terima kasih, Jeff. Serius.
+90|Lisensi chess.js
+91|Press kit — UNIGANKO
+92|Press kit UNIGANKO: fakta studio, deskripsi Cat Curator, tangkapan layar, dan logo.
+93|Game
+94|Kembali ke beranda ↗
+95|UNIGANKO / PRESS KIT
+96|Press kit.
+97|Semua yang kamu perlukan untuk menulis tentang UNIGANKO dan Cat Curator: fakta, deskripsi, tangkapan layar, dan logo. Bebas dipakai untuk liputan game UNIGANKO.
+98|Tangkapan layar &amp; logo ↓
+100|Lembar fakta
+101|Studio
+102|UNIGANKO adalah studio game indie satu orang yang dijalankan oleh Carolina Nishiguti. Ia membuat game kecil yang agak aneh, yang ia sendiri ingin mainkan.
+103|Pendiri
+105|Didirikan
+106|Slogan
+107|Bermain melampaui papan
+108|Situs web
+110|Kontak media
+111|Media sosial
+118|Game-nya
+119|Jadilah Cat Curator bersertifikat dengan menemukan perbedaan yang tersembunyi di 30 adegan yang dibuat dengan teliti. Periksa setiap detail, temukan apa yang berubah, dan buktikan kamu punya kualifikasi yang sangat meragukan untuk menjadi Cat Curator.
+120|Judul lengkap
+121|Genre
+122|Puzzle, cari perbedaan
+123|Platform
+125|Harga
+126|Gratis, dengan opsi hapus iklan
+127|Dapatkan
+129|30 level
+130|Permainan observasi yang santai
+131|Kucing lucu, detail mencurigakan, dan nol ijazah sungguhan
+132|Main sesuai temponya sendiri
+133|Tidak perlu gelar seni. Lagi pula kucing tidak bisa membaca ijazah.
+134|01 / Tangkapan layar
+135|Cat Curator beraksi.
+136|Diambil dari game pada 1080 × 1920. Klik gambar mana pun untuk file ukuran penuh.
+137|Mona Lisa kucing: temukan perbedaan antara dua lukisan
+138|Tangkapan layar 1 · <a href="/assets/press/img_cat_curator_screenshot_01.jpg" download>Unduh JPG ↓</a>
+139|Kolam impresionis dengan bebek, ikan koi, dan katak, dalam dua versi yang sedikit berbeda
+140|Tangkapan layar 2 · <a href="/assets/press/img_cat_curator_screenshot_02.jpg" download>Unduh JPG ↓</a>
+141|Hewan-hewan merah muda menari melingkar, dalam dua versi yang sedikit berbeda
+142|Tangkapan layar 3 · <a href="/assets/press/img_cat_curator_screenshot_03.jpg" download>Unduh JPG ↓</a>
+143|Pesta taman impresionis dengan hewan bertopi, dalam dua versi yang sedikit berbeda
+144|Tangkapan layar 4 · <a href="/assets/press/img_cat_curator_screenshot_04.jpg" download>Unduh JPG ↓</a>
+145|Banner promosi Cat Curator dengan logo game dan ponsel yang menampilkan sebuah level
+146|02 / Key art
+147|Banner promosi.
+148|Banner persegi 1080 × 1080, siap untuk media sosial dan artikel.
+149|Unduh PNG ↓
+150|03 / Logo
+151|Logo &amp; ikon.
+152|Mohon biarkan logo apa adanya: jangan diganti warnanya, digambar ulang, atau direntangkan, dan beri ruang di sekitarnya.
+153|Logo UNIGANKO, putih
+154|Untuk latar gelap. <a href="/assets/press/logo_uniganko_white.svg" download>SVG</a> · <a href="/assets/press/logo_uniganko_white.png" download>PNG</a>
+155|Logo UNIGANKO, hitam
+156|Untuk latar terang. <a href="/assets/press/logo_uniganko_black.svg" download>SVG</a> · <a href="/assets/press/logo_uniganko_black.png" download>PNG</a>
+157|Ikon G UNIGANKO, putih
+158|Ikon UNIGANKO
+159|Simbol G. <a href="/assets/press/icon_uniganko_white.svg" download>SVG putih</a> · <a href="/assets/press/icon_uniganko_black.svg" download>SVG hitam</a>
+160|Logo Cat Curator
+161|Latar transparan. <a href="/assets/press/logo_cat_curator.png" download>PNG</a>
+162|Kontak
+163|Menulis tentang UNIGANKO?
+164|Untuk wawancara, permintaan ulasan, atau apa pun yang tidak ada di halaman ini, kirim email ke <a href="mailto:contact@uniganko.com">contact@uniganko.com</a>. Ini studio satu orang, jadi setiap email dibaca oleh orang yang membuat game-nya.
+165|Kembali ke UNIGANKO ↗
+166|Bantuan — UNIGANKO
+167|Bantuan untuk game UNIGANKO. Temukan jawaban dan siapkan laporan bug yang berguna.
+168|UNIGANKO / BANTUAN
+169|Ada yang bisa saya bantu?
+170|Cari artikel bantuan
+171|Coba “iklan”, “progres”, atau “privasi”
+172|Artikel bantuan
+173|Jawaban singkat
+174|Cat Curator: di mana saya bisa mendapatkannya?
+175|Di Android, lewat <a style="color:var(--link_text)" href="https://play.google.com/store/apps/details?id=com.uniganko.catcurator">Google Play ↗</a>. Platform lain masih sebatas rumor.
+176|Cat Curator: saya sudah bayar untuk hapus iklan. Ke mana perginya?
+177|Tidak ke mana-mana. Pembelian itu milik akun Google kamu, bukan ponselmu. Buka game dengan akun Google yang sama dan pembelian akan pulih sendiri. Kalau iklan masih muncul, tutup game sepenuhnya lalu buka lagi.
+178|Cat Curator: progres saya hilang.
+179|Progres hanya tersimpan di perangkatmu. Menghapus game, menghapus datanya, atau ganti ponsel membuatmu mulai dari awal. Belum ada penyimpanan cloud. Saya sadar ini membentuk karakter.
+180|Cat Curator: saya terjebak di satu level.
+181|Ketuk kaki kucing dengan tanda tanya. Setelah iklan singkat, ia menunjuk perbedaan yang terlewat. Kalau kamu sudah menghapus iklan, bagian iklannya dilewati.
+182|Bagaimana cara mengubah pilihan privasi saya?
+183|Di Wilayah Ekonomi Eropa dan Inggris, buka pengaturan game lalu ketuk Opsi privasi. Di mana pun, kamu bisa mereset ID iklan atau menonaktifkan personalisasi iklan di pengaturan Android, di Google &gt; Iklan.
+184|Bagaimana cara menghapus data saya?
+185|Kamu bisa melakukannya sendiri, tanpa formulir. Menghapus game akan menghapus progres dan pengaturanmu, dan <a style="color:var(--link_text)" href="/privacy-policy#deleting">kebijakan privasi</a> menjelaskan sisanya.
+186|Apa yang perlu dimasukkan dalam laporan bug?
+187|Game dan versinya, model ponsel, versi Android, apa yang kamu harapkan, apa yang terjadi, dan cara membuatnya terjadi lagi. Tangkapan layar membantu. Kata sandi dan nomor kartu tidak, jadi jangan pernah mengirimnya.
+188|Di mana kebijakan privasi dan ketentuannya?
+189|Kebijakan privasi ↗
+190|Ketentuan penggunaan ↗
+191|Hubungi bantuan
+192|Buat laporan yang baik.
+193|Ada yang rusak dan jawabannya tidak membantu. Wajar. Tombol di bawah membuka email yang sudah berisi pertanyaannya, jadi kamu tinggal mengisi bagian yang kosong.
+194|Game dan versi
+195|Model ponsel dan versi Android
+196|Apa yang kamu harapkan dan apa yang terjadi
+197|Langkah untuk membuatnya terjadi lagi
+198|Tangkapan layar, kalau ada
+199|Kirim laporan bug lewat email
+200|Atau tulis ke <a style="color:var(--link_text)" href="mailto:contact@uniganko.com">contact@uniganko.com</a>. Biasanya saya membalas dalam beberapa hari kerja. Biasanya.
+201|Kebijakan Privasi — UNIGANKO
+202|Cara UNIGANKO menangani data di game dan situsnya: iklan, analitik, persetujuan, hakmu, dan cara menghapus datamu sendiri.
+203|UNIGANKO / HUKUM
+204|Kebijakan Privasi
+205|UNIGANKO menghormati privasimu. Kebijakan ini menjelaskan informasi apa yang dikumpulkan saat kamu mengunjungi www.uniganko.com atau memainkan game UNIGANKO, termasuk Cat Curator: Museum 7 Perbedaan, mengapa dikumpulkan, dan apa yang bisa kamu lakukan.
+206|UNIGANKO adalah studio game independen yang dijalankan oleh Carolina Nishiguti di Brasil. UNIGANKO adalah pengendali data pribadi yang dijelaskan di sini (dalam kebijakan ini, “kami” berarti UNIGANKO), berdasarkan Undang-Undang Umum Perlindungan Data Brasil (LGPD) dan, bila berlaku, Peraturan Umum Perlindungan Data UE dan Inggris (GDPR).
+207|Versi singkat
+208|Kami tidak meminta nama, email, atau akun UNIGANKO. Beberapa game otomatis memasukkanmu ke Google Play Game, untuk pencapaian.
+209|Progres dan pengaturanmu tetap di perangkatmu. Hanya pencapaian yang disimpan ke profil Google Play Game kamu.
+210|Beberapa game menampilkan iklan dari Google AdMob dan menggunakan Google Analytics for Firebase. Google mengumpulkan data teknis untuk itu, seperti dijelaskan di bawah.
+211|Di Wilayah Ekonomi Eropa dan Inggris, iklan yang dipersonalisasi dan analitik hanya berjalan jika kamu setuju.
+212|Kami tidak menyimpan data pemain di server sendiri. Kamu bisa menghapus atau mereset semuanya sendiri, seperti dijelaskan di bawah.
+213|Yang tetap ada di perangkatmu
+214|Progres game, bintang, pengaturan, bahasa, preferensi suara, dan nama yang kamu ketik di sertifikat Cat Curator hanya disimpan di perangkatmu. Kami tidak menerimanya. Menghapus game akan menghapusnya. Gambar sertifikat yang kamu simpan tetap di galeri perangkat sampai kamu menghapusnya, dan gambar yang kamu bagikan hanya pergi ke tempat yang kamu kirimi.
+215|Di situs kami, Cosmic Chess menyimpan permainanmu saat ini dan preferensi suara di penyimpanan lokal browser. Data ini tidak pernah keluar dari browsermu, dan kamu bisa menghapusnya di pengaturan browser.
+216|Google Play Game
+217|Beberapa game UNIGANKO, termasuk Cat Curator, menggunakan layanan Google Play Game untuk pencapaian. Saat dibuka, game otomatis memasukkanmu ke Google Play Game dengan akun Google di perangkatmu. Jika kamu tidak punya profil Play Game atau menolak, game tetap berjalan, tanpa pencapaian yang disinkronkan.
+218|Melalui Play Game, game menerima ID pemain, nama tampilan, dan avatar Play Game kamu. Pencapaianmu disimpan di profil Play Game dalam akun Google kamu. Game tidak menyimpan progresmu ke cloud, dan kami tidak pernah menerima alamat email, kontak, atau data akun Google lainnya.
+219|Kami menggunakan data ini hanya untuk menampilkan dan membuka pencapaian di game. Kami tidak menggunakannya untuk iklan, tidak menjualnya, dan tidak membagikannya kepada siapa pun. Google memprosesnya berdasarkan Kebijakan Privasi Google dan pengaturan Play Game di akunmu, tempat kamu bisa melihat profil dan pencapaian, mengatur siapa yang bisa melihatnya, atau menghapus data Play Game kamu.
+220|Iklan
+221|Beberapa game UNIGANKO, termasuk Cat Curator, menampilkan iklan dari Google AdMob. Untuk menampilkan, mengukur, dan membatasi iklan, serta mencegah penipuan, Google dapat mengumpulkan ID iklan perangkat, informasi perangkat dan aplikasi, perkiraan lokasi dari alamat IP, interaksi dengan iklan, dan data diagnostik.
+222|Di Wilayah Ekonomi Eropa dan Inggris, game menampilkan pesan persetujuan dari Google saat dimulai. Iklan yang dipersonalisasi hanya ditampilkan jika kamu setuju. Jika tidak, kamu mungkin tetap melihat iklan non-personal, yang mendanai game gratis ini. Kamu bisa mengubah pilihanmu nanti di pengaturan game, di Opsi privasi. Di mana pun, kamu bisa mereset ID iklan atau menonaktifkan personalisasi iklan di pengaturan Android.
+223|Jika kamu membeli opsi “hapus iklan”, game berhenti meminta iklan.
+224|Analitik
+225|Beberapa game UNIGANKO, termasuk Cat Curator, menggunakan Google Analytics for Firebase untuk memahami cara game dimainkan, misalnya kapan level dimulai atau diselesaikan, agar kami bisa memperbaiki masalah dan meningkatkannya. Ini mencakup peristiwa dalam game, ID instance aplikasi, model perangkat, sistem operasi, versi aplikasi, dan perkiraan negara. Data ini tidak terhubung dengan nama atau kontakmu, dan kami tidak menggunakannya untuk iklan.
+226|Di Wilayah Ekonomi Eropa dan Inggris, analitik hanya berjalan jika kamu setuju pada pesan persetujuan yang muncul saat game dimulai, dan kamu bisa mengubah pilihanmu nanti di pengaturan game.
+227|Pembelian
+228|Beberapa game menawarkan pembelian dalam aplikasi yang opsional, seperti menghapus iklan. Pembelian diproses oleh Google Play (atau toko tempat kamu mendapatkan game). Kami hanya menerima konfirmasi pembelian yang diperlukan untuk membuka apa yang kamu beli. Kami tidak pernah melihat atau menyimpan detail kartu pembayaranmu. Pembelianmu terhubung dengan akun toko, jadi akan dipulihkan saat kamu menginstal ulang game dengan akun yang sama.
+229|Saat kamu menghubungi kami
+230|Jika kamu mengirim email, kami menggunakan alamat email dan pesanmu hanya untuk membalas dan membantu. Kami menyimpan percakapan hanya selama diperlukan dan menghapusnya jika kamu memintanya.
+231|Situs kami
+232|www.uniganko.com tidak punya akun, formulir, iklan, atau analitik, dan tidak memasang cookie. Situs ini di-hosting oleh GitHub Pages, yang mungkin mencatat alamat IP-mu demi keamanan. Font-nya dimuat dari Google Fonts, jadi browsermu terhubung ke Google untuk mengunduhnya.
+233|Dasar hukum
+234|Kami mengandalkan persetujuanmu untuk iklan yang dipersonalisasi dan, bila persetujuan diwajibkan, untuk analitik. Kami mengandalkan kepentingan sah kami untuk menampilkan iklan non-personal yang membuat game kami tetap gratis, untuk menjaga game tetap aman dan berfungsi, dan untuk membalas pesanmu. Kami mengandalkan kewajiban hukum saat hukum mengharuskan kami menyimpan atau mengungkapkan informasi.
+235|Siapa yang menerima data
+236|Kami tidak menjual data pribadimu. Data diproses oleh penyedia layanan yang disebut di atas: Google (AdMob, Firebase, Google Play, Google Play Game, dan Google Fonts) dan GitHub. Perusahaan-perusahaan ini dapat memproses data di Amerika Serikat dan negara lain, dengan perlindungan seperti klausul kontrak standar, sebagaimana dijelaskan dalam kebijakan privasi mereka: <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a> dan <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Pernyataan Privasi GitHub</a>.
+237|Berapa lama kami menyimpan data
+238|Data di perangkatmu tetap ada sampai kamu menghapusnya atau menghapus game. Email disimpan hanya selama diperlukan untuk membantumu. Google menyimpan data iklan dan analitik untuk waktu terbatas sesuai aturan penyimpanannya sendiri, lalu menghapusnya secara otomatis.
+239|Hak-hakmu
+240|Berdasarkan LGPD dan GDPR, kamu berhak memastikan apakah datamu diproses, mengakses, memperbaiki, atau menghapusnya, menerima salinannya, mengetahui dengan siapa data dibagikan, menarik persetujuan, dan menolak penggunaannya. Karena UNIGANKO tidak punya akun sendiri dan tidak menyimpan data pemain di server sendiri, sebagian besar hak ini dijalankan langsung di perangkatmu, seperti dijelaskan di bagian berikutnya. Data analitik dan iklan tidak terhubung dengan namamu, jadi kami tidak bisa mencarinya per orang.
+241|Untuk pertanyaan privasi lainnya, tulis ke <a href="mailto:contact@uniganko.com">contact@uniganko.com</a>. Kamu juga bisa mengajukan keluhan ke Otoritas Perlindungan Data Nasional Brasil (ANPD) atau otoritas perlindungan data di tempat tinggalmu.
+242|Menghapus datamu
+243|Kamu bisa menghapus atau mereset datamu sendiri, kapan saja:
+244|<strong>Progres dan pengaturan:</strong> hapus game, atau buka Setelan Android &gt; Aplikasi &gt; game-nya &gt; Penyimpanan &gt; Hapus data.
+245|<strong>Play Game dan pencapaian:</strong> buka aplikasi Google Play Game atau pengaturan akun Google untuk mencabut akses game atau menghapus profil dan pencapaian Play Game kamu.
+246|<strong>Analitik:</strong> menghapus game akan menghapus ID instance aplikasinya, jadi data baru tidak lagi terhubung dengan data lama.
+247|<strong>ID iklan:</strong> di Setelan Android &gt; Google &gt; Iklan (atau Setelan &gt; Privasi &gt; Iklan), reset atau hapus ID iklanmu dan nonaktifkan personalisasi iklan.
+248|<strong>Pilihan persetujuan:</strong> di Wilayah Ekonomi Eropa dan Inggris, ubah di pengaturan game, di Opsi privasi.
+249|<strong>Data yang disimpan Google:</strong> tinjau dan hapus di <a href="https://myaccount.google.com/data-and-privacy">Data &amp; Privasi Google</a>.
+250|<strong>Email yang kamu kirim ke kami:</strong> hapus percakapan di sisimu, dan minta kami di utas yang sama untuk menghapus milik kami.
+251|Anak-anak
+252|Setiap game UNIGANKO punya target pemain dan rating usia sendiri, yang tercantum di halaman tokonya. Beberapa game kami mungkin cocok untuk anak-anak. Yang lain mungkin berisi bahasa dewasa dan tidak ditujukan untuk anak-anak.
+253|Jika sebuah game ditujukan untuk anak-anak, kami mengikuti kebijakan Keluarga Google Play: game hanya menggunakan jaringan iklan yang tersertifikasi untuk keluarga, tidak menampilkan iklan yang dipersonalisasi, dan tidak menggunakan ID iklan untuk analitik. Di game yang tidak ditujukan untuk anak-anak, kami tidak dengan sengaja mengumpulkan data pribadi anak di bawah 13 tahun, atau di bawah usia minimum di negara mereka. Jika kamu orang tua atau wali dan yakin data anakmu dikumpulkan, hapus game di perangkat anak, reset ID iklannya seperti dijelaskan di atas, dan hubungi kami jika ada pertanyaan.
+254|Keamanan
+255|Kami mengambil langkah yang wajar untuk melindungi informasi yang kami tangani, tetapi tidak ada metode transmisi atau penyimpanan elektronik yang sepenuhnya aman.
+256|Perubahan kebijakan ini
+257|Kami dapat memperbarui kebijakan ini saat game, layanan, atau hukum berubah. Versi terbaru selalu ada di halaman ini, dengan tanggal pembaruan terakhir.
+258|Terakhir diperbarui: 29 November 2026
+259|Untuk pertanyaan atau permintaan terkait privasi:<br>UNIGANKO, Carolina Nishiguti, Brasil<br><a href="mailto:contact@uniganko.com">contact@uniganko.com</a>
+260|Ketentuan Penggunaan — UNIGANKO
+261|Ketentuan penggunaan situs dan game UNIGANKO.
+262|Ketentuan Penggunaan
+263|Ketentuan Penggunaan ini berlaku untuk www.uniganko.com dan game UNIGANKO, termasuk Cat Curator: Museum 7 Perbedaan. UNIGANKO adalah studio game independen yang dijalankan oleh Carolina Nishiguti di Brasil. Dalam ketentuan ini, “kami” berarti UNIGANKO. Dengan menggunakan situs atau memainkan game kami, kamu menyetujui ketentuan ini. Jika tidak setuju, mohon jangan menggunakannya.
+264|Siapa yang boleh bermain
+265|Setiap game punya rating usia dan target pemain sendiri, yang tercantum di halaman tokonya. Beberapa game mungkin berisi bahasa dewasa dan tidak cocok untuk anak-anak. Jika kamu belum dewasa menurut hukum di tempat tinggalmu, orang tua atau wali sebaiknya meninjau ketentuan ini dan rating game bersamamu.
+266|Penggunaan game kami
+267|Game dan situs kami untuk penggunaan pribadi dan non-komersial. Kamu tidak boleh menyalin, memodifikasi, mendistribusikan, menjual, merekayasa balik, atau memanfaatkan game, aset, kode, atau konten kami tanpa izin, kecuali jika diizinkan hukum. Mohon jangan gunakan game kami untuk curang, merugikan orang lain, atau mengganggu cara kerjanya.
+268|Akun
+269|Game kami tidak memerlukan akun UNIGANKO. Beberapa game, termasuk Cat Curator, otomatis memasukkanmu ke Google Play Game untuk pencapaian, berdasarkan ketentuan Google. Pencapaianmu disimpan di profil Play Game. Progresmu hanya disimpan di perangkatmu dan bisa hilang jika kamu menghapus game atau ganti perangkat.
+270|Beberapa game menawarkan pembelian dalam aplikasi yang opsional, seperti menghapus iklan. Pembelian diproses oleh Google Play atau toko tempat kamu mendapatkan game, sesuai aturan pembayaran dan pengembalian dananya. Untuk meminta pengembalian dana, gunakan proses pengembalian dana toko. Pembelian terhubung dengan akun tokomu dan dipulihkan saat kamu menginstal ulang game dengan akun yang sama. Pembelian membuka fitur dalam game dan tidak punya nilai tunai.
+271|Beberapa game menampilkan iklan dari pihak ketiga, seperti Google AdMob, yang membuat game tetap gratis. Kami tidak mengendalikan isi setiap iklan. Jika kamu melihat iklan yang tidak pantas, beri tahu kami di <a href="mailto:contact@uniganko.com">contact@uniganko.com</a>.
+272|Sertifikat dan berbagi
+273|Beberapa game, seperti Cat Curator, memungkinkanmu menaruh nama di sertifikat lalu menyimpan atau membagikannya. Sertifikat ini untuk bersenang-senang, bukan kualifikasi resmi dalam bentuk apa pun. Mohon jangan gunakan untuk menyesatkan siapa pun, dan bagikan hanya di tempat yang kamu berhak. Kamu bertanggung jawab atas nama yang kamu ketik dan apa yang kamu bagikan.
+274|Ketersediaan dan pembaruan
+275|Kami dapat memperbarui, mengubah, menangguhkan, atau menghentikan bagian dari game atau situs kami, memperbaiki bug, dan mengubah fitur atau konten bila perlu.
+276|Tanpa jaminan
+277|Kami berusaha keras agar game kami berjalan dengan baik, tetapi kami tidak dapat menjamin game akan selalu bebas dari bug, gangguan, kesalahan, atau masalah kompatibilitas.
+278|Batasan tanggung jawab
+279|Sejauh diizinkan oleh hukum, UNIGANKO tidak bertanggung jawab atas kerugian tidak langsung atau konsekuensial akibat penggunaan, atau ketidakmampuan menggunakan, game atau situs kami.
+280|Tidak ada dalam ketentuan ini yang membatasi hak-hak yang tidak dapat dikecualikan oleh hukum, termasuk hakmu sebagai konsumen berdasarkan Kitab Perlindungan Konsumen Brasil (Código de Defesa do Consumidor) atau hukum konsumen di negaramu.
+281|Kekayaan intelektual
+282|Game, karakter, karya seni, logo, grafis, teks, musik, efek suara, dan konten orisinal lain milik UNIGANKO adalah milik UNIGANKO atau digunakan dengan izin, dan dilindungi oleh hukum kekayaan intelektual. Media dan kreator boleh menggunakan materi dari <a href="/press-kit/">press kit</a> kami untuk menulis tentang atau menampilkan game kami.
+283|Layanan pihak ketiga
+284|Game dan situs kami menggunakan atau menautkan ke layanan pihak ketiga, seperti Google Play, Google Play Game, Google AdMob, dan Google Firebase. Ketentuan dan kebijakan privasi mereka sendiri berlaku, dan UNIGANKO tidak bertanggung jawab atas konten, ketersediaan, atau praktik mereka.
+285|Privasi
+286|<a href="/privacy-policy">Kebijakan Privasi</a> kami menjelaskan informasi apa yang dikumpulkan dan pilihan yang kamu punya.
+287|Hukum yang berlaku
+288|Ketentuan ini diatur oleh hukum Brasil. Jika kamu konsumen, kamu juga bisa mengandalkan hukum perlindungan konsumen yang wajib di negara tempat tinggalmu, dan dapat mengajukan klaim ke pengadilan setempat jika hukum mengizinkan.
+289|Perubahan ketentuan ini
+290|Kami dapat memperbarui ketentuan ini dari waktu ke waktu. Versi terbaru selalu ada di halaman ini, dengan tanggal pembaruan terakhir.
+291|Untuk pertanyaan tentang ketentuan ini:<br>UNIGANKO, Carolina Nishiguti, Brasil<br><a href="mailto:contact@uniganko.com">contact@uniganko.com</a>
+292|Gading
+293|Obsidian
+294|raja
+295|ratu
+296|benteng
+297|gajah
+298|kuda unicorn
+299|pion
+300|bidak
+301|{square}, pindahkan {piece} ke sini
+302|, makan
+303|, kosong
+304|, tujuan sah
+305|Skakmat. {side} menang.
+306|Skak!
+307|Tujuan dan bidak di luar papan yang terlihat
+308|Tersimpan di perangkat ini.
+309|Tidak bisa menyimpan. Biarkan halaman ini terbuka untuk melanjutkan.
+310|Posisi kosmikmu sudah dipulihkan.
+311|Permainanmu sudah dipulihkan.
+312|Permainan tersimpan tidak bisa dipulihkan. Papan baru sudah siap.
+313|Remis karena pat.
+314|Obsidian akan melangkah saat kamu kembali.
+315|Obsidian sedang berpikir…
+316|Di luar papan yang terlihat · Giliranmu.
+317|Giliranmu · Gading.
+318|Remis karena pengulangan.
+319|Remis: bahan tidak cukup.
+320|Remis.
+321|Langkah itu tidak tersedia. Pilih petak yang disorot.
+322|Suara mati
+323|Suara tidak bisa dimulai. Matikan lalu nyalakan suara untuk mencoba lagi.
+324|Lompat antarbagian
+325|Kembali ke atas
+326|Bagian sebelumnya
+327|Bagian berikutnya
+328|{n} artikel cocok
+329|{n} artikel cocok
+330|Tidak ada artikel. Coba pencarian lain.
+331|Bahasa
+332|Pilih bahasa
+333|Halaman ini adalah terjemahan untuk kemudahanmu. Jika berbeda dari <a href="{url}">versi bahasa Inggris</a>, versi bahasa Inggris yang berlaku.
+334|<span>Studio satu orang yang membangun dunia kecil yang tidak diminta siapa pun,</span><br><span>tapi semoga ada yang menyukainya.</span>
+335|Lihat game-nya <span>↓</span>
+336|Kenali studionya
+337|Kemenangan manusia terakhir
+338|baru saja
+339|Belum ada manusia yang mengalahkan Obsidian.
+340|Kamu mengalahkan Obsidian. Tinggalkan pesan untuk manusia berikutnya.
+341|Maksimal 30 karakter
+342|Kirim
+343|Mengirim…
+344|Terkirim. Obsidian tidak senang.
+345|Gagal mengirim. Coba lagi sebentar lagi.
+346|Tetap ramah, dan tanpa tautan atau angka.
+347|Seseorang baru saja mengirim. Coba lagi sebentar lagi.
