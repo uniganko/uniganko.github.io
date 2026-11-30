@@ -29,3 +29,20 @@ html:not([lang="en"]) .hero_tagline{max-width:520px}
 @media(prefers-reduced-motion:reduce){.lang_switch.open .lang_options{animation:none}}
 .legal_note{font-size:13px;line-height:1.6;color:var(--muted);border-left:2px solid var(--lime);padding:4px 0 4px 14px;margin:0 0 28px}
 .legal_note a{color:var(--link_text);text-decoration:underline}
+/* Soft national colours on each option, so people find their language by intuition. Pastel, dark text, same shape as before. */
+.lang_option{--r:#F4B0B0;--w:#F6F4F0;--b:#AFC4F2;--g:#AEDFBC;--y:#F5E29C;--k:#BFC3CF;color:var(--obsidian,#070B13);text-shadow:0 0 4px rgba(255,255,255,.75);border-color:var(--cosmic_slate,#1C2142)}
+.lang_option:hover,.lang_option:focus-visible{color:var(--obsidian,#070B13);border-color:var(--lime);box-shadow:0 0 0 2px var(--lime);transform:translateY(-1px)}
+.lang_option[data-lang="en"]{background:linear-gradient(180deg,var(--b) 0 33%,var(--w) 33% 67%,var(--r) 67%)}
+.lang_option[data-lang="pt"]{background:radial-gradient(circle,var(--b) 0 30%,var(--y) 31% 52%,var(--g) 53%)}
+.lang_option[data-lang="es"]{background:linear-gradient(180deg,var(--r) 0 25%,var(--y) 25% 75%,var(--r) 75%)}
+.lang_option[data-lang="ja"]{background:radial-gradient(circle,var(--r) 0 34%,var(--w) 35%)}
+.lang_option[data-lang="ko"]{background:radial-gradient(circle,transparent 0 34%,var(--w) 35%),linear-gradient(180deg,var(--r) 50%,var(--b) 50%)}
+.lang_option[data-lang="zh-hans"],.lang_option[data-lang="zh-hant"]{background:radial-gradient(circle at 32% 32%,var(--y) 0 16%,var(--r) 17%)}
+.lang_option[data-lang="th"]{background:linear-gradient(180deg,var(--r) 0 17%,var(--w) 17% 33%,var(--b) 33% 67%,var(--w) 67% 83%,var(--r) 83%)}
+.lang_option[data-lang="de"]{background:linear-gradient(180deg,var(--k) 0 33%,var(--r) 33% 67%,var(--y) 67%)}
+.lang_option[data-lang="fr"]{background:linear-gradient(90deg,var(--b) 0 33%,var(--w) 33% 67%,var(--r) 67%)}
+.lang_option[data-lang="id"]{background:linear-gradient(180deg,var(--r) 50%,var(--w) 50%)}
+.lang_option[data-lang="it"]{background:linear-gradient(90deg,var(--g) 0 33%,var(--w) 33% 67%,var(--r) 67%)}
+.lang_option[data-lang="ru"]{background:linear-gradient(180deg,var(--w) 0 33%,var(--b) 33% 67%,var(--r) 67%)}
+.lang_option[data-lang="pl"]{background:linear-gradient(180deg,var(--w) 50%,var(--r) 50%)}
+.lang_option[data-lang="tr"]{background:radial-gradient(circle at 40% 50%,var(--w) 0 22%,var(--r) 23%)}
