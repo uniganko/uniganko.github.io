@@ -31,3 +31,9 @@
 .obsidian_piece{color:#141834;filter:drop-shadow(0 0 1px #8f9cf0) drop-shadow(0 0 1px #8f9cf0) drop-shadow(0 0 7px #6c7bd8aa)}
 .unicorn_piece.ivory_piece,.unicorn_piece.obsidian_piece{mask:none;-webkit-mask:none;background:url("img_uniganko_uni.svg") 24.651815350922224% center/auto 83.33333333333334% no-repeat}
 .unicorn_piece.obsidian_piece{filter:brightness(.1) sepia(1) hue-rotate(195deg) saturate(4) drop-shadow(0 0 1px #8f9cf0) drop-shadow(0 0 1px #8f9cf0) drop-shadow(0 0 7px #6c7bd8aa)}
+.chess_square,.cosmic_piece_target{position:relative}
+.check_eyes{position:absolute;left:5%;top:5%;width:90%;height:90%;pointer-events:none;overflow:visible;animation:check_glare 2.4s ease-in-out infinite}
+.obsidian_eyes{fill:#fff;filter:drop-shadow(0 0 .6px #fff) drop-shadow(0 0 2px #d9d3ff) drop-shadow(0 0 4px #a69bda)}
+.ivory_eyes{fill:#7154ac;filter:drop-shadow(0 0 1px #b1a4ff) drop-shadow(0 0 3px #a69bda)}
+@keyframes check_glare{0%,100%{opacity:.8}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.check_eyes{animation:none}}

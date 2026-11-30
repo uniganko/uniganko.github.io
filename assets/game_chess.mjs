@@ -82,8 +82,38 @@ try {
   }
 } catch { game.reset(); notice.textContent = 'Saved game could not be restored. A fresh board is ready.'; }
 
-function piece_markup(piece) {
+// Angry glowing eyes for any piece giving check (eye y, half spacing, x offset in the 48 box).
+const check_eye_spots = {p: [13.5, 4.2, 0], r: [17, 5, 0], b: [21, 4.4, 0], q: [25, 5, 0], k: [28, 5, 0], n: [17.6, 0, -6]};
+function check_eyes_markup(piece) {
+  const [y, s, dx] = check_eye_spots[piece.type];
+  const c = 24 + dx;
+  const k = 1.45;
+  const eye = (x, dir) => `<path d="M${x - dir * 2.4 * k} ${y - 1.2 * k}L${x + dir * 1.8 * k} ${y + .6 * k}Q${x + dir * .6 * k} ${y + 1.8 * k} ${x - dir * k} ${y + 1.2 * k}Q${x - dir * 2.1 * k} ${y + .4 * k} ${x - dir * 2.4 * k} ${y - 1.2 * k}Z"/>`;
+  const eyes = piece.type === 'n' ? eye(c, 1) : eye(c - s, 1) + eye(c + s, -1);
+  return `<svg class="check_eyes ${piece.color === 'w' ? 'ivory_eyes' : 'obsidian_eyes'}" viewBox="0 0 48 48" aria-hidden="true">${eyes}</svg>`;
+}
+function checking_squares() {
+  const pieces = current_position();
+  const turn = cosmic_mode ? cosmic_turn : game.turn();
+  const king_square = find_king_square(pieces, turn);
+  if (!king_square) return [];
+  const attacker = turn === 'w' ? 'b' : 'w';
+  const found = [];
+  for (const [square, piece] of pieces) {
+    if (piece.color !== attacker) continue;
+    // Test one attacker at a time: its teammates stay on the board as blockers but cannot attack.
+    const solo = new Map([...pieces].map(([sq, pc]) => [sq, pc.color === attacker && sq !== square ? {...pc, color: 'x'} : pc]));
+    if (is_square_attacked(king_square, attacker, solo)) found.push(square);
+  }
+  return found;
+}
+let check_attackers = [];
+function piece_markup(piece, square) {
   if (!piece) return '';
+  if (square && check_attackers.includes(square)) return base_piece_markup(piece) + check_eyes_markup(piece);
+  return base_piece_markup(piece);
+}
+function base_piece_markup(piece) {
   if (piece.type === 'n') return '<span class="chess_piece unicorn_piece ' + (piece.color === 'w' ? 'ivory_piece' : 'obsidian_piece') + '" aria-hidden="true"></span>';
   return `<span class="chess_piece ${piece.color === 'w' ? 'ivory_piece' : 'obsidian_piece'}" aria-hidden="true"><svg viewBox="0 0 48 48">${piece_shapes[piece.type]}</svg></span>`;
 }
@@ -138,7 +168,7 @@ function cosmic_position_state() {
   const has_legal_move = [...cosmic_pieces].some(([square, piece]) => piece.color === cosmic_turn && cosmic_moves_for(square).length > 0);
   return {in_check, has_legal_move, outcome: !has_legal_move ? in_check ? 'checkmate' : 'stalemate' : null};
 }
-function position_piece_markup(piece) { return piece_markup(piece); }
+function position_piece_markup(piece, square) { return piece_markup(piece, square); }
 function render_cosmic_layer() {
   cosmic_layer.replaceChildren();
   const board_rect = board.getBoundingClientRect();
@@ -176,7 +206,7 @@ function render_cosmic_layer() {
       button.style.top = `${point.y - cell / 2}px`;
       button.style.width = `${cell}px`;
       button.style.height = `${cell}px`;
-      button.innerHTML = position_piece_markup(piece);
+      button.innerHTML = position_piece_markup(piece, square);
       button.setAttribute('aria-label', `${square}, ${side_name(piece.color)} ${piece_names[piece.type]}`);
       button.addEventListener('click', () => activate_square(square));
       cosmic_layer.append(button);
@@ -186,6 +216,7 @@ function render_cosmic_layer() {
 function render_board() {
   const cosmic_state = cosmic_mode ? cosmic_position_state() : null;
   cosmic_check_king_square = cosmic_state?.in_check ? find_king_square(cosmic_pieces, cosmic_turn) : null;
+  check_attackers = checking_squares();
   const history = game.history({verbose: true});
   const last = history.at(-1);
   last_squares = last ? [last.from, last.to] : [];
@@ -193,7 +224,7 @@ function render_board() {
     const square = button.dataset.square;
     const piece = cosmic_mode ? cosmic_pieces.get(square) : game.get(square);
     const possible = legal_moves.find(move => move.to === square);
-    button.innerHTML = piece_markup(piece) + `<span class="chess_coordinate" aria-hidden="true">${square}</span>`;
+    button.innerHTML = piece_markup(piece, square) + `<span class="chess_coordinate" aria-hidden="true">${square}</span>`;
     button.setAttribute('aria-label', square + (piece ? `, ${side_name(piece.color)} ${piece_names[piece.type]}` : ', empty') + (possible ? ', legal destination' : ''));
     button.setAttribute('aria-selected', String(selected_square === square));
     button.classList.toggle('legal_move', Boolean(possible));
