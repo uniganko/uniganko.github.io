@@ -1,14 +1,14 @@
-/* Language button: lilac circle with the current code; the other languages open in a row to its left. */
+/* Language button: circle in the same colour as the "Explore the games" button (--lime) with the current code; the other languages open in a row to its left. */
 .lang_switch{position:relative;display:flex;align-items:center;flex:0 0 auto}
 .lang_current,.lang_option{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;padding:0;font:700 13px/1 "Space Mono",monospace;letter-spacing:.5px;text-transform:uppercase;border:2px solid var(--cosmic_slate,#1C2142)}
-.lang_current{background:var(--stellar_lilac,#B4A8F0);color:var(--obsidian,#070B13);box-shadow:0 0 18px color-mix(in srgb,var(--stellar_lilac,#B4A8F0) 25%,transparent)}
+.lang_current{background:var(--lime);color:var(--obsidian,#070B13);box-shadow:0 0 18px color-mix(in srgb,var(--lime) 25%,transparent)}
 .lang_current:hover{filter:brightness(1.08)}
-.lang_switch.open .lang_current{box-shadow:0 0 0 3px color-mix(in srgb,var(--stellar_lilac,#B4A8F0) 35%,transparent)}
+.lang_switch.open .lang_current{box-shadow:0 0 0 3px color-mix(in srgb,var(--lime) 35%,transparent)}
 .lang_options{position:absolute;right:calc(100% + 8px);top:50%;transform:translateY(-50%);display:none;flex-direction:row-reverse;gap:8px;z-index:30}
 .lang_switch.open .lang_options{display:flex;animation:lang_in .18s ease-out}
-.lang_option{background:var(--deep_space,#0D1124);color:var(--stellar_lilac,#B4A8F0);border-color:color-mix(in srgb,var(--stellar_lilac,#B4A8F0) 30%,var(--cosmic_slate,#1C2142));transition:border-color .15s,color .15s}
+.lang_option{background:var(--deep_space,#0D1124);color:var(--lime);border-color:color-mix(in srgb,var(--lime) 30%,var(--cosmic_slate,#1C2142));transition:border-color .15s,color .15s}
 .site_header nav:has(.lang_switch.open)>a,header nav:has(.lang_switch.open)>a{visibility:hidden}
-.lang_option:hover,.lang_option:focus-visible{color:var(--ivory,#fff);border-color:var(--stellar_lilac,#B4A8F0)}
+.lang_option:hover,.lang_option:focus-visible{color:var(--ivory,#fff);border-color:var(--lime)}
 .lang_option[lang^="zh"],.lang_switch[data-lang^="zh"] .lang_current{font-family:system-ui,sans-serif;font-size:16px}
 .lang_option[lang="th"],.lang_option[lang="ja"],.lang_option[lang="ko"]{font-family:"Space Mono",monospace}
 @keyframes lang_in{from{opacity:0;transform:translateY(-50%) translateX(10px)}}
@@ -27,5 +27,5 @@ html:not([lang="en"]) .hero_tagline span,html:not([lang="en"]) .studio_title spa
 html:not([lang="en"]) .hero_tagline br,html:not([lang="en"]) .studio_title br{display:none}
 html:not([lang="en"]) .hero_tagline{max-width:520px}
 @media(prefers-reduced-motion:reduce){.lang_switch.open .lang_options{animation:none}}
-.legal_note{font-size:13px;line-height:1.6;color:var(--muted);border-left:2px solid var(--stellar_lilac,#B4A8F0);padding:4px 0 4px 14px;margin:0 0 28px}
+.legal_note{font-size:13px;line-height:1.6;color:var(--muted);border-left:2px solid var(--lime);padding:4px 0 4px 14px;margin:0 0 28px}
 .legal_note a{color:var(--link_text);text-decoration:underline}

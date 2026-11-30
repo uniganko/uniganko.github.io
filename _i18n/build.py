@@ -48,7 +48,7 @@ JS_STRINGS = ['Ivory', 'Obsidian', 'king', 'queen', 'rook', 'bishop', 'unicorn k
 # Text the build itself adds.
 EXTRA = ['Language', 'Choose a language',
     'This page is a translation for your convenience. If it differs from the <a href="{url}">English version</a>, the English version prevails.']
-VERSION = '20261130'
+VERSION = '20261130b'
 MARK = re.compile(r'<!--i18n-->[\s\S]*?<!--/i18n-->')
 
 def page_url(folder, page):
