@@ -89,7 +89,9 @@ function check_eyes_markup(piece) {
   const c = 24 + dx;
   const k = 1.45;
   const eye = (x, dir) => `<path d="M${x - dir * 2.4 * k} ${y - 1.2 * k}L${x + dir * 1.8 * k} ${y + .6 * k}Q${x + dir * .6 * k} ${y + 1.8 * k} ${x - dir * k} ${y + 1.2 * k}Q${x - dir * 2.1 * k} ${y + .4 * k} ${x - dir * 2.4 * k} ${y - 1.2 * k}Z"/>`;
-  const eyes = piece.type === 'n' ? eye(c, -1) : eye(c - s, 1) + eye(c + s, -1);
+  // Unicorn faces left: a steep brow dropping toward the snout reads as angry, not worried.
+  const unicorn_eye = `<path d="M${c + 2.3 * k} ${y - 2.4 * k}L${c - 2.1 * k} ${y + 1.1 * k}Q${c - .4 * k} ${y + 2 * k} ${c + 1.2 * k} ${y + 1.1 * k}Q${c + 2.3 * k} ${y - .2 * k} ${c + 2.3 * k} ${y - 2.4 * k}Z"/>`;
+  const eyes = piece.type === 'n' ? unicorn_eye : eye(c - s, 1) + eye(c + s, -1);
   return `<svg class="check_eyes ${piece.color === 'w' ? 'ivory_eyes' : 'obsidian_eyes'}" viewBox="0 0 48 48" aria-hidden="true">${eyes}</svg>`;
 }
 function checking_squares() {
