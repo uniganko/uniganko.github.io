@@ -1,5 +1,5 @@
 (() => {
-  const targets = ['#play', '.hero', '#games', '#about', '#me', '.bottom']
+  const targets = ['.hero', '#play', '#games', '#about', '#me', '.bottom']
     .map((selector) => document.querySelector(selector))
     .filter(Boolean);
   if (targets.length < 2) return;
