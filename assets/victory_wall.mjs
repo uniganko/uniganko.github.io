@@ -23,7 +23,15 @@ const TEXT = {
   posted: 'Posted. Obsidian is not amused.',
   failed: 'Could not post. Try again in a moment.',
   blocked: 'Keep it friendly, and no links or numbers.',
-  too_soon: 'Someone just posted. Try again in a moment.'
+  too_soon: 'Someone just posted. Try again in a moment.',
+  share: 'Share your victory',
+  share_name: 'Your name on the card (optional)',
+  card_kicker: 'COSMIC CHESS',
+  card_title: 'Obsidian blinked first.',
+  card_moves: n => n === 1 ? '1 move' : n + ' moves',
+  card_footer: 'Your move. Good luck.',
+  card_code: 'Victory',
+  share_text: 'I beat Obsidian in Cosmic Chess. Your move.'
 };
 // Translated pages provide window.uni_t (assets/i18n.js); English stays as the fallback.
 if (window.uni_t) for (const key in TEXT) TEXT[key] = window.uni_t(TEXT[key]);
@@ -89,9 +97,21 @@ async function start() {
   const store = mock ? await mock_backend() : await backend();
   wall.hidden = false;
   wall.innerHTML = `<p class="victory_line"><span class="victory_label"></span> <span class="victory_when"></span></p><p class="victory_message" hidden></p>
-<form class="victory_form" hidden><label class="victory_prompt" for="victory_input"></label><div class="victory_row"><input id="victory_input" maxlength="${MAX_LENGTH}" autocomplete="off" spellcheck="false"><button class="primary" type="submit"></button></div><p class="victory_feedback" aria-live="polite"></p></form>`;
+<form class="victory_form" hidden><label class="victory_prompt" for="victory_input"></label><div class="victory_row"><input id="victory_input" maxlength="${MAX_LENGTH}" autocomplete="off" spellcheck="false"><button class="primary" type="submit"></button></div><p class="victory_feedback" aria-live="polite"></p></form>
+<div class="victory_share" hidden><input class="victory_name" maxlength="20" autocomplete="off" spellcheck="false"><button class="chess_secondary" type="button"></button></div>`;
   const label = wall.querySelector('.victory_label'), when = wall.querySelector('.victory_when'), quote = wall.querySelector('.victory_message');
   const form = wall.querySelector('form'), input = form.querySelector('input'), button = form.querySelector('button'), feedback = form.querySelector('.victory_feedback');
+  const share = wall.querySelector('.victory_share'), share_name = share.querySelector('input'), share_button = share.querySelector('button');
+  share_name.placeholder = TEXT.share_name; share_name.setAttribute('aria-label', TEXT.share_name); share_button.textContent = TEXT.share;
+  let last_win = null;
+  share_button.addEventListener('click', async () => {
+    if (!last_win) return;
+    const name = share_name.value.trim();
+    if (name && !is_allowed(name)) { feedback.textContent = TEXT.blocked; return; }
+    share_button.disabled = true;
+    try { await share_victory(last_win, name); } catch {}
+    share_button.disabled = false;
+  });
   form.querySelector('label').textContent = TEXT.you_won; input.placeholder = TEXT.placeholder; button.textContent = TEXT.post;
 
   async function refresh() {
@@ -103,8 +123,10 @@ async function start() {
     } else { label.textContent = TEXT.no_victory; when.textContent = ''; quote.hidden = true; }
   }
 
-  document.addEventListener('cosmic:human_win', () => { form.hidden = false; feedback.textContent = ''; input.value = ''; input.disabled = false; button.disabled = false; });
-  document.addEventListener('cosmic:new_game', () => { form.hidden = true; });
+  function on_win(detail) { last_win = detail || null; share.hidden = !last_win; form.hidden = false; feedback.textContent = ''; input.value = ''; input.disabled = false; button.disabled = false; }
+  document.addEventListener('cosmic:human_win', event => on_win(event.detail));
+  if (window.cosmic_last_win) on_win(window.cosmic_last_win);
+  document.addEventListener('cosmic:new_game', () => { form.hidden = true; share.hidden = true; last_win = null; });
   form.addEventListener('submit', async event => {
     event.preventDefault();
     const message = input.value.trim().slice(0, MAX_LENGTH);
@@ -117,3 +139,91 @@ async function start() {
   });
   await refresh();
 }
+
+// ---------- Victory card (an image the winner can share or save) ----------
+// The code on the card is decorative: without a server nothing can truly prove the win.
+function victory_code(win, name, date) {
+  let h = 2166136261;
+  for (const c of `${name}|${win.moves}|${date.toISOString().slice(0, 16)}|${win.pieces.map(p => p.square + p.piece.color + p.piece.type).join('')}`) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  const abc = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  let out = ''; h >>>= 0;
+  for (let i = 0; i < 8; i++) { out += abc[h % 32]; h = Math.floor(h / 32) || (h + 7919) * 31 % 4294967291; }
+  return out.slice(0, 4) + '-' + out.slice(4);
+}
+function load_image(src) { return new Promise((resolve, reject) => { const img = new Image(); img.onload = () => resolve(img); img.onerror = reject; img.src = src; }); }
+function svg_url(markup, fill) { return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="${fill}">${markup}</svg>`); }
+function tinted(img, w, h, color) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d');
+  x.drawImage(img, 0, 0, w, h); x.globalCompositeOperation = 'source-in'; x.fillStyle = color; x.fillRect(0, 0, w, h); return c;
+}
+
+// The Obsidian king, standing alone, eyes going dark with a little smoke. No fallen pieces on purpose.
+const KING_ART = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -22 76 70">
+<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="0" stdDeviation=".5" flood-color="#8f9cf0"/><feDropShadow dx="0" dy="0" stdDeviation="2.2" flood-color="#6c7bd8" flood-opacity=".8"/></filter>
+<filter id="e" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation=".7"/></filter><filter id="s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation=".9"/></filter></defs>
+<g filter="url(#s)" fill="none" stroke-linecap="round" opacity=".5">
+<path d="M19.5 27C17 22 21 19 18 14C15.5 9.5 19 5 17 -1C16 -5 18 -9 17 -14" stroke="#b9b4d8" stroke-width="1.6"/>
+<path d="M28.5 27C31 22 27 19 30 14C32.5 9.5 29 5 31 -1C32 -5 30 -9 31.5 -15" stroke="#b9b4d8" stroke-width="1.4"/>
+<path d="M18.5 22C15 18 17 14 14 10" stroke="#d8d4f0" stroke-width=".8" opacity=".6"/></g>
+<g fill="#141834" filter="url(#g)"><path d="M21 3h6v6h6v6h-6v7h-6v-7h-6V9h6Z"/><path d="M12 23c7-3 17-3 24 0-2 5-7 7-6 11l5 5.8H13L18 34c1-4-4-6-6-11Z"/><rect x="11.47" y="39.21" width="25.06" height="4.79"/></g>
+<g fill="#e9e6ff"><g filter="url(#e)" opacity=".35"><path d="M17.4 26.8L21.6 28.6Q20.4 29.8 18.8 29.2Q17.7 28.4 17.4 26.8Z"/><path d="M30.6 26.8L26.4 28.6Q27.6 29.8 29.2 29.2Q30.3 28.4 30.6 26.8Z"/></g>
+<g opacity=".28"><path d="M17.9 27.5L21 28.7Q20.1 29.4 18.9 29Q18.1 28.4 17.9 27.5Z"/><path d="M30.1 27.5L27 28.7Q27.9 29.4 29.1 29Q29.9 28.4 30.1 27.5Z"/></g></g></svg>`;
+
+async function draw_card(win, name, date) {
+  const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d');
+  try { await document.fonts.ready; } catch {}
+  const bg = x.createRadialGradient(W / 2, 520, 60, W / 2, 620, 900); bg.addColorStop(0, '#2a2160'); bg.addColorStop(.55, '#141236'); bg.addColorStop(1, '#0a0a14');
+  x.fillStyle = bg; x.fillRect(0, 0, W, H);
+  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  for (let i = 0; i < 140; i++) { x.fillStyle = `rgba(245,244,255,${.15 + rnd() * .5})`; x.beginPath(); x.arc(rnd() * W, rnd() * H, rnd() * 1.6 + .3, 0, 7); x.fill(); }
+  x.textAlign = 'center';
+  x.fillStyle = '#b1a4ff'; x.font = '700 26px "Space Mono", monospace'; x.fillText(TEXT.card_kicker.split('').join(' '), W / 2, 78);
+  try { const king = await load_image('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(KING_ART)); const kh = 250, kw = kh * 76 / 70; x.drawImage(king, (W - kw) / 2, 92, kw, kh); } catch {}
+  x.fillStyle = '#f5f4ff'; let title_size = 78; x.font = `700 ${title_size}px "Space Grotesk", sans-serif`;
+  while (x.measureText(TEXT.card_title).width > W - 120 && title_size > 40) { title_size -= 2; x.font = `700 ${title_size}px "Space Grotesk", sans-serif`; }
+  x.fillText(TEXT.card_title, W / 2, 425);
+  if (name) { x.fillStyle = '#c9c3ff'; x.font = '500 42px "Space Grotesk", sans-serif'; x.fillText(name, W / 2, 485); }
+  // board
+  const size = 560, cell = size / 8, bx = (W - size) / 2, by = name ? 525 : 480;
+  x.save(); x.shadowColor = '#6c5ce7aa'; x.shadowBlur = 50; x.fillStyle = '#16173a'; x.fillRect(bx, by, size, size); x.restore();
+  for (let r = 0; r < 8; r++) for (let f = 0; f < 8; f++) { x.fillStyle = (r + f) % 2 ? '#1c1e46' : '#2a2c62'; x.fillRect(bx + f * cell, by + r * cell, cell, cell); }
+  x.strokeStyle = '#8f9cf066'; x.lineWidth = 2; x.strokeRect(bx, by, size, size);
+  let uni = null; try { uni = await load_image('assets/img_uniganko_uni.svg'); } catch {}
+  for (const {square, piece} of win.pieces) {
+    const f = square.charCodeAt(0) - 97, r = 8 - Number(square.slice(1));
+    if (!(f >= 0 && f < 8 && r >= 0 && r < 8)) continue;
+    const px = bx + f * cell, py = by + r * cell, ivory = piece.color === 'w';
+    const color = ivory ? '#f4f2ff' : '#141834';
+    x.save(); x.shadowColor = ivory ? '#b4a8f0cc' : '#a9b4ff'; x.shadowBlur = ivory ? 14 : 9;
+    if (piece.type === 'n' && uni) {
+      const h = cell * .83, w = h * uni.width / uni.height;
+      x.drawImage(tinted(uni, Math.round(w * 2), Math.round(h * 2), color), px + (cell - w) * .2465, py + (cell - h) / 2, w, h);
+    } else if (win.shapes?.[piece.type]) {
+      const img = await load_image(svg_url(win.shapes[piece.type], color)); x.drawImage(img, px + cell * .08, py + cell * .08, cell * .84, cell * .84);
+    }
+    x.restore();
+  }
+  // footer
+  const fy = by + size + 70;
+  const locale = document.documentElement.lang || undefined;
+  x.fillStyle = '#f5f4ff'; x.font = '500 38px "Space Grotesk", sans-serif';
+  x.fillText(`${TEXT.card_moves(win.moves)} · ${date.toLocaleDateString(locale, {day: 'numeric', month: 'short', year: 'numeric'})}`, W / 2, fy);
+  x.fillStyle = '#a5a4bb'; x.font = '400 26px "Space Mono", monospace'; x.fillText(`${TEXT.card_code} ${victory_code(win, name, date)}`, W / 2, fy + 52);
+  x.fillStyle = '#b1a4ff'; x.font = '700 34px "Space Grotesk", sans-serif'; x.fillText('uniganko.com', W / 2, H - 70);
+  x.fillStyle = '#a5a4bb'; x.font = '400 22px "Space Mono", monospace'; x.fillText(TEXT.card_footer.toUpperCase(), W / 2, H - 30);
+  return c;
+}
+
+async function share_victory(win, name) {
+  const canvas = await draw_card(win, name, new Date());
+  const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+  const file = new File([blob], 'cosmic-chess-victory.png', {type: 'image/png'});
+  if (navigator.canShare?.({files: [file]})) {
+    try { await navigator.share({files: [file], text: TEXT.share_text + ' https://www.uniganko.com/#play'}); return; } catch (error) { if (error?.name === 'AbortError') return; }
+  }
+  const link = document.createElement('a'); link.href = URL.createObjectURL(blob); link.download = file.name;
+  document.body.appendChild(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(link.href), 4000);
+}
+// For local tests: window.__victory_card(detail, name) returns the card canvas.
+if (mock) window.__victory_card = draw_card;
