@@ -215,6 +215,7 @@ function render_cosmic_layer() {
     }
   }
 }
+let human_win_sent = false;
 function render_board() {
   const cosmic_state = cosmic_mode ? cosmic_position_state() : null;
   cosmic_check_king_square = cosmic_state?.in_check ? find_king_square(cosmic_pieces, cosmic_turn) : null;
@@ -255,6 +256,7 @@ function render_board() {
     else if (game.isCheck()) message += ' Check!';
   }
   status.textContent = message;
+  if (/Ivory wins/.test(message) !== human_win_sent) { human_win_sent = !human_win_sent; if (human_win_sent) document.dispatchEvent(new Event('cosmic:human_win')); }
   render_cosmic_layer();
 }
 function clear_selection() { selected_square = null; legal_moves = []; }
@@ -408,7 +410,7 @@ undo_button.addEventListener('click', () => {
   } else if (!cosmic_mode && game.history().length) { game.undo(); if (game.turn() === 'b' && game.history().length) game.undo(); }
   clear_selection(); save_game(); render_board();
 });
-document.querySelector('#btn_new_game').addEventListener('click', () => { cancel_opponent(); game.reset(); cosmic_mode = false; cosmic_turn = 'w'; cosmic_pieces.clear(); cosmic_history = []; clear_selection(); focus_square = 'a8'; save_game(); render_board(); });
+document.querySelector('#btn_new_game').addEventListener('click', () => { cancel_opponent(); game.reset(); cosmic_mode = false; cosmic_turn = 'w'; cosmic_pieces.clear(); cosmic_history = []; clear_selection(); focus_square = 'a8'; save_game(); render_board(); document.dispatchEvent(new Event('cosmic:new_game')); });
 document.addEventListener('visibilitychange', () => { if (document.hidden) { cancel_opponent(); render_board(); } else request_opponent(); });
 window.addEventListener('pagehide', cancel_opponent);
 window.addEventListener('pageshow', request_opponent);
