@@ -29,9 +29,9 @@ html:not([lang="en"]) .hero_tagline{max-width:520px}
 @media(prefers-reduced-motion:reduce){.lang_switch.open .lang_options{animation:none}}
 .legal_note{font-size:13px;line-height:1.6;color:var(--muted);border-left:2px solid var(--lime);padding:4px 0 4px 14px;margin:0 0 28px}
 .legal_note a{color:var(--link_text);text-decoration:underline}
-/* Soft national colours on each option, so people find their language by intuition. Pastel, dark text, same shape as before. */
-.lang_option{--r:#F4B0B0;--w:#F6F4F0;--b:#AFC4F2;--g:#AEDFBC;--y:#F5E29C;--k:#BFC3CF;color:var(--obsidian,#070B13);text-shadow:0 0 4px rgba(255,255,255,.75);border-color:var(--cosmic_slate,#1C2142)}
-.lang_option:hover,.lang_option:focus-visible{color:var(--obsidian,#070B13);border-color:var(--lime);box-shadow:0 0 0 2px var(--lime);transform:translateY(-1px)}
+/* Soft national colours on each option, so people find their language by intuition. Flag colours blended into the site's dark blue, light text, same shape as before. */
+.lang_option{--r:color-mix(in srgb,#E86A6A 42%,var(--deep_space,#0D1124));--w:color-mix(in srgb,#F4F2EE 26%,var(--deep_space,#0D1124));--b:color-mix(in srgb,#6E92E6 48%,var(--deep_space,#0D1124));--g:color-mix(in srgb,#5CC07C 40%,var(--deep_space,#0D1124));--y:color-mix(in srgb,#E6C24C 40%,var(--deep_space,#0D1124));--k:color-mix(in srgb,#9AA0B4 14%,var(--deep_space,#0D1124));color:var(--ivory,#fff);text-shadow:0 1px 3px rgba(5,7,16,.9);border-color:var(--cosmic_slate,#1C2142)}
+.lang_option:hover,.lang_option:focus-visible{color:var(--ivory,#fff);border-color:var(--lime);box-shadow:0 0 0 2px var(--lime);transform:translateY(-1px)}
 .lang_option[data-lang="en"]{background:linear-gradient(180deg,var(--b) 0 33%,var(--w) 33% 67%,var(--r) 67%)}
 .lang_option[data-lang="pt"]{background:radial-gradient(circle,var(--b) 0 30%,var(--y) 31% 52%,var(--g) 53%)}
 .lang_option[data-lang="es"]{background:linear-gradient(180deg,var(--r) 0 25%,var(--y) 25% 75%,var(--r) 75%)}
