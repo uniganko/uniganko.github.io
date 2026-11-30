@@ -346,5 +346,14 @@
 "Posted. Obsidian is not amused.": "남겼어요. 옵시디언은 언짢은 눈치예요.",
 "Could not post. Try again in a moment.": "남기지 못했어요. 잠시 후 다시 시도하세요.",
 "Keep it friendly, and no links or numbers.": "친절하게, 링크나 숫자는 빼고요.",
-"Someone just posted. Try again in a moment.": "방금 누가 남겼어요. 잠시 후 다시 시도하세요."
+"Someone just posted. Try again in a moment.": "방금 누가 남겼어요. 잠시 후 다시 시도하세요.",
+"Share your victory": "승리 공유하기",
+"Winner’s name (optional)": "승자 이름 (선택)",
+"Obsidian blinked first.": "옵시디언이 먼저 눈을 깜박였다.",
+"{n} move": "{n}수",
+"{n} moves": "{n}수",
+"Your move. Good luck.": "당신 차례. 행운을 빌어요.",
+"Victory": "승리",
+"I beat Obsidian in Cosmic Chess. Your move.": "Cosmic Chess에서 옵시디언을 이겼어요. 이제 당신 차례.",
+"Today is {date}.": "오늘은 {date}."
 }

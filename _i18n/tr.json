@@ -346,5 +346,14 @@
 "Posted. Obsidian is not amused.": "Gönderildi. Obsidyen hiç eğlenmedi.",
 "Could not post. Try again in a moment.": "Gönderilemedi. Birazdan tekrar dene.",
 "Keep it friendly, and no links or numbers.": "Nazik ol, bağlantı ya da sayı yok.",
-"Someone just posted. Try again in a moment.": "Biri az önce gönderdi. Birazdan tekrar dene."
+"Someone just posted. Try again in a moment.": "Biri az önce gönderdi. Birazdan tekrar dene.",
+"Share your victory": "Zaferini paylaş",
+"Winner’s name (optional)": "Kazananın adı (isteğe bağlı)",
+"Obsidian blinked first.": "Obsidyen önce göz kırptı.",
+"{n} move": "{n} hamle",
+"{n} moves": "{n} hamle",
+"Your move. Good luck.": "Sıra sende. Bol şans.",
+"Victory": "Zafer",
+"I beat Obsidian in Cosmic Chess. Your move.": "Cosmic Chess’te Obsidyen’i yendim. Sıra sende.",
+"Today is {date}.": "Bugün {date}."
 }

@@ -346,5 +346,14 @@
 "Posted. Obsidian is not amused.": "Pubblicato. Ossidiana non è divertita.",
 "Could not post. Try again in a moment.": "Impossibile pubblicare. Riprova tra un attimo.",
 "Keep it friendly, and no links or numbers.": "Sii gentile, e niente link o numeri.",
-"Someone just posted. Try again in a moment.": "Qualcuno ha appena pubblicato. Riprova tra un attimo."
+"Someone just posted. Try again in a moment.": "Qualcuno ha appena pubblicato. Riprova tra un attimo.",
+"Share your victory": "Condividi la tua vittoria",
+"Winner’s name (optional)": "Nome del vincitore (facoltativo)",
+"Obsidian blinked first.": "Ossidiana ha battuto ciglio per prima.",
+"{n} move": "{n} mossa",
+"{n} moves": "{n} mosse",
+"Your move. Good luck.": "Tocca a te. Buona fortuna.",
+"Victory": "Vittoria",
+"I beat Obsidian in Cosmic Chess. Your move.": "Ho battuto Ossidiana a Cosmic Chess. Tocca a te.",
+"Today is {date}.": "Oggi è il {date}."
 }

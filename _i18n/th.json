@@ -346,5 +346,14 @@
 "Posted. Obsidian is not amused.": "โพสต์แล้ว ออบซิเดียนไม่ขำด้วย",
 "Could not post. Try again in a moment.": "โพสต์ไม่สำเร็จ ลองใหม่อีกครั้งในอีกสักครู่",
 "Keep it friendly, and no links or numbers.": "สุภาพหน่อย และห้ามใส่ลิงก์หรือตัวเลข",
-"Someone just posted. Try again in a moment.": "มีคนเพิ่งโพสต์ ลองใหม่อีกครั้งในอีกสักครู่"
+"Someone just posted. Try again in a moment.": "มีคนเพิ่งโพสต์ ลองใหม่อีกครั้งในอีกสักครู่",
+"Share your victory": "แชร์ชัยชนะของคุณ",
+"Winner’s name (optional)": "ชื่อผู้ชนะ (ไม่บังคับ)",
+"Obsidian blinked first.": "ออบซิเดียนกะพริบตาก่อน",
+"{n} move": "{n} ตา",
+"{n} moves": "{n} ตา",
+"Your move. Good luck.": "ตาคุณแล้ว ขอให้โชคดี",
+"Victory": "ชัยชนะ",
+"I beat Obsidian in Cosmic Chess. Your move.": "ฉันชนะออบซิเดียนใน Cosmic Chess ตาคุณแล้ว",
+"Today is {date}.": "วันนี้คือ {date}"
 }

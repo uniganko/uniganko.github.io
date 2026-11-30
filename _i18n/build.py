@@ -44,7 +44,8 @@ JS_STRINGS = ['Ivory', 'Obsidian', 'king', 'queen', 'rook', 'bishop', 'unicorn k
     '{n} matching article', '{n} matching articles', 'No articles found. Try another search.',
     'Last human victory', 'just now', 'No human has beaten Obsidian yet.', 'You beat Obsidian. Leave a message for the next human.',
     'Up to 30 characters', 'Post', 'Posting…', 'Posted. Obsidian is not amused.', 'Could not post. Try again in a moment.',
-    'Keep it friendly, and no links or numbers.', 'Someone just posted. Try again in a moment.']
+    'Keep it friendly, and no links or numbers.', 'Someone just posted. Try again in a moment.',
+    'Share your victory', 'Winner’s name (optional)', 'Obsidian blinked first.', '{n} move', '{n} moves', 'Your move. Good luck.', 'Victory', 'I beat Obsidian in Cosmic Chess. Your move.', 'Today is {date}.']
 # Text the build itself adds.
 EXTRA = ['Language', 'Choose a language',
     'This page is a translation for your convenience. If it differs from the <a href="{url}">English version</a>, the English version prevails.']

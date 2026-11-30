@@ -346,5 +346,14 @@
 "Posted. Obsidian is not amused.": "已发布。黑曜方并不觉得好笑。",
 "Could not post. Try again in a moment.": "发布失败。请稍后再试。",
 "Keep it friendly, and no links or numbers.": "友善一点，不要链接或数字。",
-"Someone just posted. Try again in a moment.": "刚有人发布了。请稍后再试。"
+"Someone just posted. Try again in a moment.": "刚有人发布了。请稍后再试。",
+"Share your victory": "分享你的胜利",
+"Winner’s name (optional)": "胜者名字（可选）",
+"Obsidian blinked first.": "黑曜方先眨眼了。",
+"{n} move": "{n} 步",
+"{n} moves": "{n} 步",
+"Your move. Good luck.": "轮到你了。祝好运。",
+"Victory": "胜利",
+"I beat Obsidian in Cosmic Chess. Your move.": "我在 Cosmic Chess 里赢了黑曜方。轮到你了。",
+"Today is {date}.": "今天是{date}。"
 }

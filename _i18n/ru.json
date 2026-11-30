@@ -346,5 +346,14 @@
 "Posted. Obsidian is not amused.": "Отправлено. Обсидиану не смешно.",
 "Could not post. Try again in a moment.": "Не удалось отправить. Попробуйте чуть позже.",
 "Keep it friendly, and no links or numbers.": "Будьте вежливы, и без ссылок и цифр.",
-"Someone just posted. Try again in a moment.": "Кто-то только что отправил сообщение. Попробуйте чуть позже."
+"Someone just posted. Try again in a moment.": "Кто-то только что отправил сообщение. Попробуйте чуть позже.",
+"Share your victory": "Поделиться победой",
+"Winner’s name (optional)": "Имя победителя (необязательно)",
+"Obsidian blinked first.": "Обсидиан моргнул первым.",
+"{n} move": "{n} ход",
+"{n} moves": "{n} ходов",
+"Your move. Good luck.": "Ваш ход. Удачи.",
+"Victory": "Победа",
+"I beat Obsidian in Cosmic Chess. Your move.": "Я победил Обсидиан в Cosmic Chess. Ваш ход.",
+"Today is {date}.": "Сегодня {date}."
 }

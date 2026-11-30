@@ -346,5 +346,14 @@
 "Posted. Obsidian is not amused.": "投稿しました。オブシディアンは面白くなさそうです。",
 "Could not post. Try again in a moment.": "投稿できませんでした。少し待ってからもう一度どうぞ。",
 "Keep it friendly, and no links or numbers.": "やさしい言葉で。リンクや数字はなしで。",
-"Someone just posted. Try again in a moment.": "ちょうど誰かが投稿しました。少し待ってからもう一度どうぞ。"
+"Someone just posted. Try again in a moment.": "ちょうど誰かが投稿しました。少し待ってからもう一度どうぞ。",
+"Share your victory": "勝利をシェア",
+"Winner’s name (optional)": "勝者の名前（任意）",
+"Obsidian blinked first.": "オブシディアンが先にまばたきした。",
+"{n} move": "{n}手",
+"{n} moves": "{n}手",
+"Your move. Good luck.": "あなたの番。健闘を祈る。",
+"Victory": "勝利",
+"I beat Obsidian in Cosmic Chess. Your move.": "Cosmic Chessでオブシディアンに勝った。次はあなたの番。",
+"Today is {date}.": "今日は{date}。"
 }
