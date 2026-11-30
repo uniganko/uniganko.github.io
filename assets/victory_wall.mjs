@@ -7,6 +7,7 @@ const MAX_LENGTH = 30;
 // Every visible string lives here so the site translation can replace them.
 const TEXT = {
   last_victory: 'Last human victory',
+  just_now: 'just now',
   no_victory: 'No human has beaten Obsidian yet.',
   you_won: 'You beat Obsidian. Leave a message for the next human.',
   placeholder: 'Up to 30 characters',
@@ -52,7 +53,7 @@ function time_ago(date) {
   const units = [['year', 31536000], ['month', 2592000], ['week', 604800], ['day', 86400], ['hour', 3600], ['minute', 60]];
   const format = new Intl.RelativeTimeFormat(document.documentElement.lang || 'en', {numeric: 'auto'});
   for (const [unit, size] of units) if (Math.abs(seconds) >= size) return format.format(Math.round(seconds / size), unit);
-  return format.format(0, 'minute');
+  return TEXT.just_now;
 }
 
 async function backend() {
