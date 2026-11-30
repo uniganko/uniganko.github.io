@@ -28,7 +28,7 @@ const TEXT = {
 
 const mock = new URLSearchParams(location.search).has('mock');
 const wall = document.querySelector('#victory_wall');
-if (wall && (FIREBASE_CONFIG || mock)) start();
+if (wall && (FIREBASE_CONFIG || mock)) start().catch(() => { wall.hidden = true; });
 
 // Strong insults and slurs in the site's languages. Mild words (bosta, damn, crap...) are allowed on purpose.
 const BLOCKED = [
