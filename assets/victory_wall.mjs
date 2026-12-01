@@ -80,18 +80,22 @@ async function mock_backend() {
     const key = 'cosmic_wall_mock';
     return {
       async read() { try { const d = JSON.parse(localStorage.getItem(key)); return d ? {message: d.message, at: new Date(d.at)} : {message: 'Obsidian blinked first.', at: new Date(Date.now() - 3 * 86400000)}; } catch { return {message: 'Obsidian blinked first.', at: new Date(Date.now() - 3 * 86400000)}; } },
-      async write(message) { try { localStorage.setItem(key, JSON.stringify({message, at: Date.now()})); } catch {} }
+      async record() { try { localStorage.setItem(key, JSON.stringify({message: '', at: Date.now()})); } catch {} },
+      async write(message) { try { const d = JSON.parse(localStorage.getItem(key)) || {}; localStorage.setItem(key, JSON.stringify({message, at: d.at || Date.now()})); } catch {} }
     };
   }
 }
 async function backend() {
   const base = 'https://www.gstatic.com/firebasejs/10.14.1/';
   const {initializeApp} = await import(base + 'firebase-app.js');
-  const {getFirestore, doc, getDoc, setDoc, serverTimestamp} = await import(base + 'firebase-firestore.js');
+  const {getFirestore, doc, getDoc, setDoc, updateDoc, serverTimestamp} = await import(base + 'firebase-firestore.js');
   const ref = doc(getFirestore(initializeApp(FIREBASE_CONFIG)), 'wall', 'latest');
+  let recorded = false;
   return {
     async read() { const snap = await getDoc(ref); if (!snap.exists()) return null; const d = snap.data(); return {message: d.message, at: d.at.toDate()}; },
-    async write(message) { await setDoc(ref, {message, at: serverTimestamp()}); }
+    // A win is recorded as soon as it happens (empty message); the winner's message is added to that same record.
+    async record() { await setDoc(ref, {message: '', at: serverTimestamp()}); recorded = true; },
+    async write(message) { if (recorded) await updateDoc(ref, {message}); else await setDoc(ref, {message, at: serverTimestamp()}); }
   };
 }
 
@@ -126,7 +130,13 @@ async function start() {
     } else { label.textContent = TEXT.no_victory; when.textContent = ''; quote.hidden = true; }
   }
 
-  function on_win(detail) { last_win = detail || null; share.hidden = !last_win; form.hidden = false; feedback.textContent = ''; input.value = ''; input.disabled = false; button.disabled = false; }
+  // Record each win once, even if the winner never writes a message (a restored finished game is not a new win).
+  async function record_win(detail) {
+    const id = detail ? detail.moves + ':' + detail.pieces.map(p => p.square + p.piece.color + p.piece.type).join('') : '';
+    try { if (localStorage.getItem('cosmic_win_recorded') === id) return; localStorage.setItem('cosmic_win_recorded', id); } catch {}
+    try { await store.record(); await refresh(); } catch {}
+  }
+  function on_win(detail) { record_win(detail); last_win = detail || null; share.hidden = !last_win; form.hidden = false; feedback.textContent = ''; input.value = ''; input.disabled = false; button.disabled = false; }
   document.addEventListener('cosmic:human_win', event => on_win(event.detail));
   if (window.cosmic_last_win) on_win(window.cosmic_last_win);
   document.addEventListener('cosmic:new_game', () => { form.hidden = true; share.hidden = true; last_win = null; });
