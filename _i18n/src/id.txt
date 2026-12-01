@@ -46,10 +46,10 @@
 50|04 / Tentang saya
 51|<span>Satu orang.</span><br><span>Banyak pekerjaan.</span>
 52|<strong>Saya Carolina Nishiguti, satu-satunya orang di studio satu orang ini.</strong>
-53|Saya desainer grafis dari Bahia, tinggal di Salvador, Brasil. Siang hari saya mendesain untuk orang lain. Sisa waktunya saya membuat game: seni, desain, kode, suara, dan bug. Kodenya dibantu sedikit oleh AI. Bug-nya semua&nbsp;milik&nbsp;saya.
+53|Desainer grafis dari Bahia, tinggal di Salvador, Brasil. Siang hari saya mendesain untuk orang lain. Sisa waktunya saya membuat game: seni, desain, kode, suara, dan bug. Kodenya dibantu sedikit oleh AI. Bug-nya semua&nbsp;milik&nbsp;saya.
 54|Game adalah alasannya. Beberapa game membuat dunianya terasa seperti tempat orang-orang merasa memiliki, dan saya tidak pernah benar-benar bisa melupakannya. UNIGANKO adalah saya yang membuat dunia-dunia kecil, satu game kecil setiap&nbsp;kalinya.
 55|Saya membuat game kecil yang agak aneh, yang saya sendiri ingin mainkan. Beberapa bahkan selesai.
-56|Cat Curator adalah yang pertama. Yang lain sedang dibuat, pelan-pelan, oleh satu-satunya karyawan.
+56|Cat Curator adalah yang pertama. Game lain sedang datang, pelan-pelan, dibuat oleh satu-satunya karyawan. Sementara itu, coba taklukkan Obsidian.
 57|Butuh bantuan dengan game? <a href="support/" style="color:var(--link_text)">Ke halaman bantuan ↗</a>
 58|UNIGANKO di internet
 66|Ketentuan penggunaan

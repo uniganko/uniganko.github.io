@@ -46,10 +46,10 @@
 50|04 / À propos de moi
 51|<span>Une personne.</span><br><span>Plusieurs métiers.</span>
 52|<strong>Je suis Carolina Nishiguti, l’unique personne de ce studio d’une seule personne.</strong>
-53|Je suis graphiste, originaire de Bahia, et je vis à Salvador, au Brésil. Le jour, je fais du design pour les autres. Le reste du temps, je fais des jeux : art, design, code, son et bugs. Le code reçoit un peu d’aide de l’IA. Les bugs sont tous&nbsp;à&nbsp;moi.
+53|Graphiste originaire de Bahia, installée à Salvador, au Brésil. Le jour, je fais du design pour les autres. Le reste du temps, je fais des jeux : art, design, code, son et bugs. Le code reçoit un peu d’aide de l’IA. Les bugs sont tous&nbsp;à&nbsp;moi.
 54|Les jeux sont la raison. Certains ont fait de leurs mondes des endroits où l’on se sentait chez soi, et je ne m’en suis jamais vraiment remise. UNIGANKO, c’est moi qui fabrique de petits mondes, un petit jeu à la&nbsp;fois.
 55|Je fais de petits jeux un peu bizarres auxquels j’aimerais vraiment jouer. Certains sont même terminés.
-56|Cat Curator est le premier. D’autres arrivent, lentement, fabriqués par l’unique employée.
+56|Cat Curator est le premier. D’autres jeux arrivent, lentement, fabriqués par l’unique employée. En attendant, essayez de briser Obsidienne.
 57|Besoin d’aide avec un jeu ? <a href="support/" style="color:var(--link_text)">Aller au support ↗</a>
 58|UNIGANKO sur le web
 66|Conditions d’utilisation

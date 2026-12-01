@@ -49,7 +49,7 @@
 53|Bahia’lı bir grafik tasarımcıyım, Brezilya’nın Salvador şehrinde yaşıyorum. Gündüzleri başkaları için tasarım yapıyorum. Kalan zamanda oyun yapıyorum: çizim, tasarım, kod, ses ve hatalar. Koda biraz yapay zekâ yardım ediyor. Hataların hepsi&nbsp;benim.
 54|Sebep oyunlar. Bazıları dünyalarını insanların ait olduğu yerler gibi hissettirdi ve bunu hiç tam atlatamadım. UNIGANKO, benim küçük dünyalar yapmam, her seferinde küçük bir&nbsp;oyunla.
 55|Kendi oynamak isteyeceğim küçük, biraz tuhaf oyunlar yapıyorum. Bazıları bitiyor bile.
-56|Cat Curator ilki. Diğerleri yapılıyor, yavaş yavaş, tek çalışan tarafından.
+56|Cat Curator ilki. Yeni oyunlar geliyor, yavaş yavaş, tek çalışan tarafından yapılıyor. Bu arada Obsidyen’i kırmayı dene.
 57|Bir oyunla ilgili yardım mı lazım? <a href="support/" style="color:var(--link_text)">Desteğe git ↗</a>
 58|İnternette UNIGANKO
 66|Kullanım koşulları
