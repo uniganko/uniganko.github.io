@@ -1,4 +1,4 @@
-// Cosmic Chess victory wall: "Last human victory" + the winner's short message.
+// Cosmic Chess victory wall: "Last human to beat Obsidian" + the winner's short message.
 // Backend: Firebase Firestore (doc wall/latest). Until FIREBASE_CONFIG is filled, add ?mock to the URL to test with local data.
 
 const FIREBASE_CONFIG = {
@@ -13,7 +13,8 @@ const MAX_LENGTH = 30;
 
 // Every visible string lives here so the site translation can replace them.
 const TEXT = {
-  last_victory: 'Last human victory',
+  last_victory: 'Last human to beat Obsidian',
+  left_message: 'They left a message:',
   just_now: 'just now',
   no_victory: 'No human has beaten Obsidian yet.',
   you_won: 'You beat Obsidian. Leave a message for the next human.',
@@ -102,10 +103,10 @@ async function backend() {
 async function start() {
   const store = mock ? await mock_backend() : await backend();
   wall.hidden = false;
-  wall.innerHTML = `<p class="victory_line"><span class="victory_label"></span> <span class="victory_when"></span></p><p class="victory_message" hidden></p><p class="victory_today"></p>
+  wall.innerHTML = `<p class="victory_line"><span class="victory_label"></span> <span class="victory_when"></span></p><p class="victory_line victory_note" hidden></p><p class="victory_message" hidden></p><p class="victory_today"></p>
 <form class="victory_form" hidden><label class="victory_prompt" for="victory_input"></label><div class="victory_row"><input id="victory_input" maxlength="${MAX_LENGTH}" autocomplete="off" spellcheck="false"><button class="primary" type="submit"></button></div><p class="victory_feedback" aria-live="polite"></p></form>
 <div class="victory_share" hidden><input class="victory_name" maxlength="20" autocomplete="off" spellcheck="false"><button class="chess_secondary" type="button"></button></div>`;
-  const today = wall.querySelector('.victory_today'), label = wall.querySelector('.victory_label'), when = wall.querySelector('.victory_when'), quote = wall.querySelector('.victory_message');
+  const today = wall.querySelector('.victory_today'), label = wall.querySelector('.victory_label'), when = wall.querySelector('.victory_when'), quote = wall.querySelector('.victory_message'), note = wall.querySelector('.victory_note');
   const form = wall.querySelector('form'), input = form.querySelector('input'), button = form.querySelector('button'), feedback = form.querySelector('.victory_feedback');
   const share = wall.querySelector('.victory_share'), share_name = share.querySelector('input'), share_button = share.querySelector('button');
   share_name.placeholder = TEXT.share_name; share_name.setAttribute('aria-label', TEXT.share_name); share_button.textContent = TEXT.share;
@@ -126,8 +127,8 @@ async function start() {
     try { latest = await store.read(); } catch {}
     if (latest) {
       label.textContent = TEXT.last_victory + ':'; when.textContent = time_ago(latest.at);
-      quote.hidden = !latest.message; quote.textContent = latest.message ? `“${latest.message}”` : '';
-    } else { label.textContent = TEXT.no_victory; when.textContent = ''; quote.hidden = true; }
+      note.hidden = quote.hidden = !latest.message; note.textContent = TEXT.left_message; quote.textContent = latest.message ? `“${latest.message}”` : '';
+    } else { label.textContent = TEXT.no_victory; when.textContent = ''; note.hidden = quote.hidden = true; }
   }
 
   // Record each win once, even if the winner never writes a message (a restored finished game is not a new win).
