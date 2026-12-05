@@ -80,9 +80,9 @@ async function mock_backend() {
   {
     const key = 'cosmic_wall_mock';
     return {
-      async read() { try { const d = JSON.parse(localStorage.getItem(key)); return d ? {message: d.message, at: new Date(d.at)} : {message: 'Obsidian blinked first.', at: new Date(Date.now() - 3 * 86400000)}; } catch { return {message: 'Obsidian blinked first.', at: new Date(Date.now() - 3 * 86400000)}; } },
+      async read() { try { const d = JSON.parse(localStorage.getItem(key)); return d ? {message: d.message, name: d.name || '', at: new Date(d.at)} : {message: 'Obsidian blinked first.', at: new Date(Date.now() - 3 * 86400000)}; } catch { return {message: 'Obsidian blinked first.', at: new Date(Date.now() - 3 * 86400000)}; } },
       async record() { try { localStorage.setItem(key, JSON.stringify({message: '', at: Date.now()})); } catch {} },
-      async write(message) { try { const d = JSON.parse(localStorage.getItem(key)) || {}; localStorage.setItem(key, JSON.stringify({message, at: d.at || Date.now()})); } catch {} }
+      async write(fields) { try { const d = JSON.parse(localStorage.getItem(key)) || {}; localStorage.setItem(key, JSON.stringify({...d, ...fields, at: d.at || Date.now()})); } catch {} }
     };
   }
 }
@@ -93,29 +93,30 @@ async function backend() {
   const ref = doc(getFirestore(initializeApp(FIREBASE_CONFIG)), 'wall', 'latest');
   let recorded = false;
   return {
-    async read() { const snap = await getDoc(ref); if (!snap.exists()) return null; const d = snap.data(); return {message: d.message, at: d.at.toDate()}; },
+    async read() { const snap = await getDoc(ref); if (!snap.exists()) return null; const d = snap.data(); return {message: d.message, name: typeof d.name === 'string' ? d.name : '', at: d.at.toDate()}; },
     // A win is recorded as soon as it happens (empty message); the winner's message is added to that same record.
     async record() { await setDoc(ref, {message: '', at: serverTimestamp()}); recorded = true; },
-    async write(message) { if (recorded) await updateDoc(ref, {message}); else await setDoc(ref, {message, at: serverTimestamp()}); }
+    async write(fields) { if (recorded) await updateDoc(ref, fields); else await setDoc(ref, {message: '', ...fields, at: serverTimestamp()}); }
   };
 }
 
 async function start() {
   const store = mock ? await mock_backend() : await backend();
   wall.hidden = false;
-  wall.innerHTML = `<p class="victory_line"><span class="victory_label"></span> <span class="victory_when"></span></p><p class="victory_line victory_note" hidden></p><p class="victory_message" hidden></p><p class="victory_today"></p>
-<form class="victory_form" hidden><label class="victory_prompt" for="victory_input"></label><div class="victory_row"><input id="victory_input" maxlength="${MAX_LENGTH}" autocomplete="off" spellcheck="false"><button class="primary" type="submit"></button></div><p class="victory_feedback" aria-live="polite"></p></form>
-<div class="victory_share" hidden><input class="victory_name" maxlength="20" autocomplete="off" spellcheck="false"><button class="chess_secondary" type="button"></button></div>`;
-  const today = wall.querySelector('.victory_today'), label = wall.querySelector('.victory_label'), when = wall.querySelector('.victory_when'), quote = wall.querySelector('.victory_message'), note = wall.querySelector('.victory_note');
-  const form = wall.querySelector('form'), input = form.querySelector('input'), button = form.querySelector('button'), feedback = form.querySelector('.victory_feedback');
-  const share = wall.querySelector('.victory_share'), share_name = share.querySelector('input'), share_button = share.querySelector('button');
+  wall.innerHTML = `<p class="victory_line"><span class="victory_label"></span> <strong class="victory_winner" hidden></strong> <span class="victory_when"></span></p><p class="victory_line victory_note" hidden></p><p class="victory_message" hidden></p><p class="victory_today"></p>
+<form class="victory_form" hidden><label class="victory_prompt" for="victory_input"></label><input class="victory_name" maxlength="20" autocomplete="off" spellcheck="false"><div class="victory_row"><input id="victory_input" maxlength="${MAX_LENGTH}" autocomplete="off" spellcheck="false"><button class="primary" type="submit"></button></div><p class="victory_feedback" aria-live="polite"></p></form>
+<div class="victory_share" hidden><button class="chess_secondary" type="button"></button></div>`;
+  const today = wall.querySelector('.victory_today'), label = wall.querySelector('.victory_label'), when = wall.querySelector('.victory_when'), winner = wall.querySelector('.victory_winner'), quote = wall.querySelector('.victory_message'), note = wall.querySelector('.victory_note');
+  const form = wall.querySelector('form'), input = form.querySelector('#victory_input'), button = form.querySelector('button'), feedback = form.querySelector('.victory_feedback');
+  const share = wall.querySelector('.victory_share'), share_name = form.querySelector('.victory_name'), share_button = share.querySelector('button');
   share_name.placeholder = TEXT.share_name; share_name.setAttribute('aria-label', TEXT.share_name); share_button.textContent = TEXT.share;
-  let last_win = null;
+  let last_win = null, sent_name = '';
   share_button.addEventListener('click', async () => {
     if (!last_win) return;
     const name = share_name.value.trim();
     if (name && !is_allowed(name)) { feedback.textContent = TEXT.blocked; return; }
     share_button.disabled = true;
+    if (name && name !== sent_name) { try { await store.write({name}); sent_name = name; await refresh(); } catch {} }
     try { await share_victory(last_win, name); } catch {}
     share_button.disabled = false;
   });
@@ -127,8 +128,9 @@ async function start() {
     try { latest = await store.read(); } catch {}
     if (latest) {
       label.textContent = TEXT.last_victory + ':'; when.textContent = time_ago(latest.at);
+      winner.hidden = !latest.name; winner.textContent = latest.name ? latest.name + ' ·' : '';
       note.hidden = quote.hidden = !latest.message; note.textContent = TEXT.left_message; quote.textContent = latest.message ? `“${latest.message}”` : '';
-    } else { label.textContent = TEXT.no_victory; when.textContent = ''; note.hidden = quote.hidden = true; }
+    } else { label.textContent = TEXT.no_victory; when.textContent = ''; winner.hidden = true; note.hidden = quote.hidden = true; }
   }
 
   // Record each win once, even if the winner never writes a message (a restored finished game is not a new win).
@@ -137,17 +139,24 @@ async function start() {
     try { if (localStorage.getItem('cosmic_win_recorded') === id) return; localStorage.setItem('cosmic_win_recorded', id); } catch {}
     try { await store.record(); await refresh(); } catch {}
   }
-  function on_win(detail) { record_win(detail); last_win = detail || null; share.hidden = !last_win; form.hidden = false; feedback.textContent = ''; input.value = ''; input.disabled = false; button.disabled = false; }
+  function on_win(detail) { record_win(detail); last_win = detail || null; share.hidden = !last_win; form.hidden = false; feedback.textContent = ''; input.value = ''; sent_name = ''; share_name.disabled = false; input.disabled = false; button.disabled = false; }
   document.addEventListener('cosmic:human_win', event => on_win(event.detail));
   if (window.cosmic_last_win) on_win(window.cosmic_last_win);
   document.addEventListener('cosmic:new_game', () => { form.hidden = true; share.hidden = true; last_win = null; });
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    const message = input.value.trim().slice(0, MAX_LENGTH);
-    if (!message) return;
-    if (!is_allowed(message)) { feedback.textContent = TEXT.blocked; return; }
+    const message = input.value.trim().slice(0, MAX_LENGTH), name = share_name.value.trim().slice(0, 20);
+    if (!message && !name) return;
+    if ((message && !is_allowed(message)) || (name && !is_allowed(name))) { feedback.textContent = TEXT.blocked; return; }
     button.disabled = true; button.textContent = TEXT.posting;
-    try { await store.write(message); feedback.textContent = TEXT.posted; input.disabled = true; await refresh(); }
+    const fields = {}; if (message) fields.message = message; if (name) fields.name = name;
+    try {
+      // If the database refuses the name field, the message still goes up without it.
+      try { await store.write(fields); }
+      catch (error) { if (!name || !message) throw error; delete fields.name; await store.write(fields); }
+      if (fields.name) sent_name = name;
+      feedback.textContent = TEXT.posted; input.disabled = true; share_name.disabled = !!fields.name; await refresh();
+    }
     catch (error) { feedback.textContent = String(error?.code).includes('permission') ? TEXT.too_soon : TEXT.failed; button.disabled = false; }
     button.textContent = TEXT.post;
   });
