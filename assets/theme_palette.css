@@ -49,12 +49,35 @@ body{background:radial-gradient(ellipse 60% 40% at 85% 12%,#414e9d33,transparent
 .knight_shadow{top:64%;width:34%;height:8%;background:radial-gradient(closest-side,#02030acc,#02030a80 55%,color-mix(in srgb,var(--stellar_lilac) 22%,transparent) 80%,transparent);filter:blur(3px)}
 html{background:#070B13}body{min-height:100vh}.support_panel a.primary{color:var(--obsidian);margin-top:6px}
 /* Section navigation arrows */
-.section_nav{position:fixed;right:20px;bottom:20px;z-index:50;display:flex;flex-direction:column;gap:8px;transition:opacity .25s}
-.section_nav.is_empty{display:none}
-.section_nav button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid color-mix(in srgb,#6C7BD8 55%,transparent);background:color-mix(in srgb,#0D1124 82%,transparent);color:#D9D4FF;font-size:18px;line-height:1;cursor:pointer;backdrop-filter:blur(6px);box-shadow:0 0 18px #414e9d33}
-.section_nav button:hover{background:color-mix(in srgb,#2E3878 85%,transparent);border-color:#B4A8F0}
-.section_nav button:focus-visible{outline:3px solid var(--stellar_lilac);outline-offset:3px}
-.section_nav button[hidden]{display:none}
-@media(hover:none){.section_nav{opacity:0;pointer-events:none;right:10px;bottom:14px}.section_nav.is_visible{opacity:.92;pointer-events:auto}.section_nav button{width:40px;height:40px}}
-@media(prefers-reduced-motion:reduce){.section_nav{transition:none}}
+
+
+
+
+
+
+@media(hover:none){}
+@media(prefers-reduced-motion:reduce){}
 .license_text{white-space:pre-wrap;font:12px/1.6 "Space Mono",monospace;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;overflow-x:auto}
+/* Every header: page links and the language button sit on one centre line. */
+header nav{align-items:center}
+/* Home: the header follows the page, so every section is one tap away from anywhere (replaces the old section arrows). */
+html:has(.site_header){scroll-padding-top:92px}
+body header.site_header{position:sticky;top:0;z-index:40;transition:height .2s,padding .2s}
+.site_header.stuck{height:72px;background:color-mix(in srgb,var(--obsidian,#070B13) 97%,transparent);box-shadow:0 0 0 100vmax color-mix(in srgb,var(--obsidian,#070B13) 97%,transparent);clip-path:inset(0 -100vmax)}
+.site_header nav{gap:26px}
+.nav_section{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+@media(max-width:1100px){.site_header nav{gap:16px;font-size:13px}.site_header .nav_cta{padding:9px 12px}}
+@media(max-width:800px){
+  html:has(.site_header){scroll-padding-top:76px}
+  .site_header{height:auto;flex-wrap:wrap;padding:16px 0 8px;gap:8px}
+  .site_header nav{width:100%;justify-content:flex-start;flex-wrap:wrap;gap:4px 18px}
+  .site_header.stuck nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .site_header nav::-webkit-scrollbar{display:none}
+  .site_header .nav_play{flex:none}
+  .site_header.stuck{height:auto;padding:8px 0}
+  .site_header.stuck .brand,.site_header.stuck .nav_cta{display:none}
+  .site_header.stuck nav{width:calc(100% - 54px);gap:14px}
+  .site_header.stuck .lang_switch{top:8px}
+  .site_header.stuck .nav_play{font-size:0;gap:0;padding:0;width:44px;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){.site_header{transition:none}}

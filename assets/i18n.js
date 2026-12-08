@@ -47,9 +47,9 @@
       set_open(open);
       if (open) options[0]?.focus({preventScroll: true});
     });
-    options.forEach((option) => option.addEventListener('click', (event) => {
+    // Changing language opens the new page at its top: no section anchor is carried over.
+    options.forEach((option) => option.addEventListener('click', () => {
       try { localStorage.setItem(KEY, option.dataset.lang); } catch {}
-      if (location.hash) { event.preventDefault(); location.href = option.getAttribute('href') + location.hash; }
     }));
     document.addEventListener('click', (event) => { if (!box.contains(event.target)) set_open(false); });
     document.addEventListener('keydown', (event) => {
