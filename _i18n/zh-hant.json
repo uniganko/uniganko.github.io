@@ -182,7 +182,6 @@
 "Cat Curator: I’m stuck on a level.": "Cat Curator：我卡關了。",
 "Tap the paw with the question mark. After a short ad, it points at a difference you missed. If you removed ads, it skips the ad part.": "點一下帶問號的貓爪。看完一段短廣告後，它會指出你漏掉的一處不同。如果你去除了廣告，就會跳過廣告部分。",
 "How do I change my privacy choices?": "怎麼更改隱私選項？",
-"In the European Economic Area and the United Kingdom, open the game’s settings and tap Privacy options. Anywhere, you can reset your advertising ID or turn off ad personalization in your Android settings, under Google &gt; Ads.": "在歐洲經濟區和英國，開啟遊戲設定並點按“隱私選項”。在任何地區，你都可以在 Android 設定的 Google &gt; 廣告 中重置廣告 ID 或關閉廣告個性化。",
 "How do I delete my data?": "怎麼刪除我的資料？",
 "You can do it yourself, no forms involved. Uninstalling the game deletes your progress and settings, and the <a style=\"color:var(--link_text)\" href=\"/privacy-policy#deleting\">privacy policy</a> lists the rest.": "你可以自己動手，無需填表。解除安裝遊戲會刪除你的進度和設定，其餘內容見<a style=\"color:var(--link_text)\" href=\"/privacy-policy#deleting\">隱私政策</a>。",
 "What should I include in a bug report?": "錯誤報告裡該寫什麼？",
@@ -207,7 +206,6 @@
 "UNIGANKO respects your privacy. This policy explains what information is collected when you visit www.uniganko.com or play UNIGANKO games, including Cat Curator: Museum of 7 Differences, why it is collected, and what you can do about it.": "UNIGANKO 尊重你的隱私。本政策說明你訪問 www.uniganko.com 或遊玩 UNIGANKO 遊戲（包括 Cat Curator：七處不同美術館）時會收集哪些資訊、為什麼收集，以及你可以怎麼做。",
 "UNIGANKO is an independent game studio run by Carolina Nishiguti in Brazil. UNIGANKO is the controller of the personal data described here (in this policy, “we” and “us” mean UNIGANKO), under the Brazilian General Data Protection Law (LGPD) and, where it applies, the EU and UK General Data Protection Regulation (GDPR).": "UNIGANKO 是由卡羅琳娜·西口在巴西經營的獨立遊戲工作室。根據巴西《通用資料保護法》（LGPD）以及在適用時的歐盟和英國《通用資料保護條例》（GDPR），UNIGANKO 是本文所述個人資料的控制者（本政策中的“我們”指 UNIGANKO）。",
 "The Short Version": "簡要說明",
-"We do not ask for your name, email or a UNIGANKO account. Some games sign you in to Google Play Games automatically, for achievements.": "我們不會索取你的姓名、電子郵件或 UNIGANKO 帳號。部分遊戲會為成就功能自動登入 Google Play 遊戲。",
 "Your progress and settings stay on your device. Only achievements are saved to your Google Play Games profile.": "你的進度和設定儲存在你的裝置上。只有成就會儲存到你的 Google Play 遊戲個人資料中。",
 "Some games show ads from Google AdMob and use Google Analytics for Firebase. Google collects technical data for that, as explained below.": "部分遊戲會展示 Google AdMob 廣告並使用 Google Analytics for Firebase。Google 會為此收集技術資料，詳見下文。",
 "In the European Economic Area and the United Kingdom, personalized ads and analytics only run if you agree.": "在歐洲經濟區和英國，個性化廣告和分析只有在你同意後才會執行。",
@@ -246,7 +244,6 @@
 "<strong>Progress and settings:</strong> uninstall the game, or go to Android Settings &gt; Apps &gt; the game &gt; Storage &gt; Clear data.": "<strong>進度和設定：</strong>解除安裝遊戲，或前往 Android 設定 &gt; 應用 &gt; 該遊戲 &gt; 儲存 &gt; 清除資料。",
 "<strong>Play Games and achievements:</strong> open the Google Play Games app or your Google account settings to remove the game’s access or delete your Play Games profile and achievements.": "<strong>Play 遊戲和成就：</strong>開啟 Google Play 遊戲應用或 Google 帳號設定，移除遊戲的訪問許可權，或刪除你的 Play 遊戲個人資料和成就。",
 "<strong>Analytics:</strong> uninstalling the game removes its app instance ID, so new data is no longer connected to the old data.": "<strong>分析：</strong>解除安裝遊戲會移除其應用例項 ID，新資料將不再與舊資料關聯。",
-"<strong>Advertising ID:</strong> in Android Settings &gt; Google &gt; Ads (or Settings &gt; Privacy &gt; Ads), reset or delete your advertising ID and opt out of ad personalization.": "<strong>廣告 ID：</strong>在 Android 設定 &gt; Google &gt; 廣告（或 設定 &gt; 隱私 &gt; 廣告）中，重置或刪除你的廣告 ID，並關閉廣告個性化。",
 "<strong>Consent choices:</strong> in the European Economic Area and the United Kingdom, change them in the game’s settings, under Privacy options.": "<strong>同意選擇：</strong>在歐洲經濟區和英國，可在遊戲設定的“隱私選項”中更改。",
 "<strong>Data kept by Google:</strong> review and delete it at <a href=\"https://myaccount.google.com/data-and-privacy\">Google Data &amp; Privacy</a>.": "<strong>Google 儲存的資料：</strong>在 <a href=\"https://myaccount.google.com/data-and-privacy\">Google 資料和隱私</a>中檢視並刪除。",
 "<strong>Emails you sent us:</strong> delete the conversation on your side, and ask us in the same thread to delete ours.": "<strong>你發給我們的郵件：</strong>在你這邊刪除對話，並在同一郵件執行緒中請我們刪除我們這邊的。",
@@ -356,5 +353,10 @@
 "Your move. Good luck.": "輪到你了。祝好運。",
 "Victory": "勝利",
 "I beat Obsidian in Cosmic Chess. Your move.": "我在 Cosmic Chess 裡贏了黑曜方。輪到你了。",
-"Today is {date}.": "今天是{date}。"
+"Today is {date}.": "今天是{date}。",
+"In the European Economic Area and the United Kingdom, open the game’s settings and tap Privacy options. Anywhere, you can reset your advertising ID or turn off ad personalization in your Android settings. The menu name depends on the phone: look for Ads, under Privacy or Google.": "在歐洲經濟區和英國，開啟遊戲設定並點按“隱私選項”。在任何地區，你都可以在 Android 設定中重置廣告 ID 或關閉廣告個性化。選單名稱因手機而異：請在“隱私”或“Google”中尋找“廣告”。",
+"<strong>Advertising ID:</strong> in your Android settings, look for Ads (under Privacy or Google, depending on the phone), then reset or delete your advertising ID and opt out of ad personalization.": "<strong>廣告 ID：</strong>在 Android 設定中尋找“廣告”（因手機而異，位於“隱私”或“Google”中），然後重置或刪除你的廣告 ID，並關閉廣告個性化。",
+"We do not require your name, email or a UNIGANKO account. Some games sign you in to Google Play Games automatically, for achievements.": "我們不強制要求你的姓名、電子郵件或 UNIGANKO 帳號。部分遊戲會為成就功能自動登入 Google Play 遊戲。",
+"The only exception is the Cosmic Chess victory wall. When you beat Obsidian, the site saves the date and time of the win in Google Firebase (Cloud Firestore) and, only if you choose to write them, a short message of up to 30 characters and a winner’s name of up to 20 characters. Both are shown publicly on the site. Only the latest win is kept: each new win replaces the previous one. Use a nickname if you prefer, and please do not write other personal information.": "唯一的例外是 Cosmic Chess 的勝利牆。當你戰勝黑曜方時，網站會在 Google Firebase（Cloud Firestore）中儲存獲勝的日期和時間；只有在你選擇填寫時，才會儲存最多 30 個字元的簡短留言和最多 20 個字元的名字。兩者都會在網站上公開顯示。只保留最新的一次勝利：每次新的勝利都會取代上一次。你可以使用暱稱，請不要填寫其他個人資訊。",
+"Last updated: December 10, 2026": "最後更新：2026 年 12 月 10 日"
 }

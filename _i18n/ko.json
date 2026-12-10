@@ -182,7 +182,6 @@
 "Cat Curator: I’m stuck on a level.": "Cat Curator: 스테이지에서 막혔어요.",
 "Tap the paw with the question mark. After a short ad, it points at a difference you missed. If you removed ads, it skips the ad part.": "물음표가 있는 발바닥을 탭하세요. 짧은 광고가 끝나면 놓친 차이를 가리켜 줘요. 광고를 제거했다면 광고 부분은 건너뛰어요.",
 "How do I change my privacy choices?": "개인정보 설정은 어떻게 바꾸나요?",
-"In the European Economic Area and the United Kingdom, open the game’s settings and tap Privacy options. Anywhere, you can reset your advertising ID or turn off ad personalization in your Android settings, under Google &gt; Ads.": "유럽 경제 지역과 영국에서는 게임 설정을 열고 개인정보 보호 옵션을 탭하세요. 어디서든 Android 설정의 Google &gt; 광고에서 광고 ID를 재설정하거나 광고 맞춤설정을 끌 수 있어요.",
 "How do I delete my data?": "내 데이터는 어떻게 삭제하나요?",
 "You can do it yourself, no forms involved. Uninstalling the game deletes your progress and settings, and the <a style=\"color:var(--link_text)\" href=\"/privacy-policy#deleting\">privacy policy</a> lists the rest.": "양식 없이 직접 할 수 있어요. 게임을 삭제하면 진행 상황과 설정이 지워지고, 나머지는 <a style=\"color:var(--link_text)\" href=\"/privacy-policy#deleting\">개인정보처리방침</a>에 나와 있어요.",
 "What should I include in a bug report?": "버그 리포트에는 무엇을 적나요?",
@@ -207,7 +206,6 @@
 "UNIGANKO respects your privacy. This policy explains what information is collected when you visit www.uniganko.com or play UNIGANKO games, including Cat Curator: Museum of 7 Differences, why it is collected, and what you can do about it.": "UNIGANKO는 이용자의 개인정보를 존중합니다. 이 방침은 www.uniganko.com을 방문하거나 Cat Curator: 일곱 가지 차이의 미술관을 포함한 UNIGANKO 게임을 할 때 어떤 정보가 수집되는지, 왜 수집되는지, 이용자가 무엇을 할 수 있는지 설명합니다.",
 "UNIGANKO is an independent game studio run by Carolina Nishiguti in Brazil. UNIGANKO is the controller of the personal data described here (in this policy, “we” and “us” mean UNIGANKO), under the Brazilian General Data Protection Law (LGPD) and, where it applies, the EU and UK General Data Protection Regulation (GDPR).": "UNIGANKO는 브라질에서 카롤리나 니시구치가 운영하는 독립 게임 스튜디오입니다. UNIGANKO는 브라질 개인정보보호법(LGPD) 및 해당되는 경우 EU·영국 일반 개인정보 보호법(GDPR)에 따라 여기에 설명된 개인정보의 처리자입니다(이 방침에서 ‘우리’는 UNIGANKO를 뜻합니다).",
 "The Short Version": "요약",
-"We do not ask for your name, email or a UNIGANKO account. Some games sign you in to Google Play Games automatically, for achievements.": "이름, 이메일, UNIGANKO 계정을 요구하지 않습니다. 일부 게임은 업적을 위해 Google Play 게임즈에 자동으로 로그인합니다.",
 "Your progress and settings stay on your device. Only achievements are saved to your Google Play Games profile.": "진행 상황과 설정은 기기에 남습니다. Google Play 게임즈 프로필에는 업적만 저장됩니다.",
 "Some games show ads from Google AdMob and use Google Analytics for Firebase. Google collects technical data for that, as explained below.": "일부 게임은 Google AdMob 광고를 표시하고 Firebase용 Google 애널리틱스를 사용합니다. 이를 위해 Google이 기술 데이터를 수집하며, 자세한 내용은 아래와 같습니다.",
 "In the European Economic Area and the United Kingdom, personalized ads and analytics only run if you agree.": "유럽 경제 지역과 영국에서는 맞춤 광고와 분석이 이용자가 동의한 경우에만 작동합니다.",
@@ -246,7 +244,6 @@
 "<strong>Progress and settings:</strong> uninstall the game, or go to Android Settings &gt; Apps &gt; the game &gt; Storage &gt; Clear data.": "<strong>진행 상황과 설정:</strong> 게임을 삭제하거나 Android 설정 &gt; 애플리케이션 &gt; 해당 게임 &gt; 저장공간 &gt; 데이터 삭제로 이동하세요.",
 "<strong>Play Games and achievements:</strong> open the Google Play Games app or your Google account settings to remove the game’s access or delete your Play Games profile and achievements.": "<strong>Play 게임즈와 업적:</strong> Google Play 게임즈 앱이나 Google 계정 설정을 열어 게임의 접근 권한을 삭제하거나 Play 게임즈 프로필과 업적을 삭제하세요.",
 "<strong>Analytics:</strong> uninstalling the game removes its app instance ID, so new data is no longer connected to the old data.": "<strong>분석:</strong> 게임을 삭제하면 앱 인스턴스 ID가 제거되어 새 데이터가 이전 데이터와 연결되지 않습니다.",
-"<strong>Advertising ID:</strong> in Android Settings &gt; Google &gt; Ads (or Settings &gt; Privacy &gt; Ads), reset or delete your advertising ID and opt out of ad personalization.": "<strong>광고 ID:</strong> Android 설정 &gt; Google &gt; 광고(또는 설정 &gt; 개인정보 보호 &gt; 광고)에서 광고 ID를 재설정하거나 삭제하고 광고 맞춤설정을 끄세요.",
 "<strong>Consent choices:</strong> in the European Economic Area and the United Kingdom, change them in the game’s settings, under Privacy options.": "<strong>동의 선택:</strong> 유럽 경제 지역과 영국에서는 게임 설정의 개인정보 보호 옵션에서 바꾸세요.",
 "<strong>Data kept by Google:</strong> review and delete it at <a href=\"https://myaccount.google.com/data-and-privacy\">Google Data &amp; Privacy</a>.": "<strong>Google이 보관하는 데이터:</strong> <a href=\"https://myaccount.google.com/data-and-privacy\">Google 데이터 및 개인 정보 보호</a>에서 확인하고 삭제하세요.",
 "<strong>Emails you sent us:</strong> delete the conversation on your side, and ask us in the same thread to delete ours.": "<strong>보내 주신 이메일:</strong> 본인 쪽 대화를 삭제하고, 같은 스레드에서 우리 쪽 대화 삭제를 요청하세요.",
@@ -356,5 +353,10 @@
 "Your move. Good luck.": "당신 차례. 행운을 빌어요.",
 "Victory": "승리",
 "I beat Obsidian in Cosmic Chess. Your move.": "Cosmic Chess에서 옵시디언을 이겼어요. 이제 당신 차례.",
-"Today is {date}.": "오늘은 {date}."
+"Today is {date}.": "오늘은 {date}.",
+"In the European Economic Area and the United Kingdom, open the game’s settings and tap Privacy options. Anywhere, you can reset your advertising ID or turn off ad personalization in your Android settings. The menu name depends on the phone: look for Ads, under Privacy or Google.": "유럽 경제 지역과 영국에서는 게임 설정을 열고 개인정보 보호 옵션을 탭하세요. 어디서든 Android 설정에서 광고 ID를 재설정하거나 광고 맞춤설정을 끌 수 있어요. 메뉴 이름은 휴대폰마다 달라요. 개인정보 보호 또는 Google 안에서 광고를 찾아보세요.",
+"<strong>Advertising ID:</strong> in your Android settings, look for Ads (under Privacy or Google, depending on the phone), then reset or delete your advertising ID and opt out of ad personalization.": "<strong>광고 ID:</strong> Android 설정에서 광고를 찾은 다음(휴대폰에 따라 개인정보 보호 또는 Google 안에 있어요) 광고 ID를 재설정하거나 삭제하고 광고 맞춤설정을 끄세요.",
+"We do not require your name, email or a UNIGANKO account. Some games sign you in to Google Play Games automatically, for achievements.": "이름, 이메일, UNIGANKO 계정은 필수가 아닙니다. 일부 게임은 업적을 위해 Google Play 게임즈에 자동으로 로그인합니다.",
+"The only exception is the Cosmic Chess victory wall. When you beat Obsidian, the site saves the date and time of the win in Google Firebase (Cloud Firestore) and, only if you choose to write them, a short message of up to 30 characters and a winner’s name of up to 20 characters. Both are shown publicly on the site. Only the latest win is kept: each new win replaces the previous one. Use a nickname if you prefer, and please do not write other personal information.": "유일한 예외는 Cosmic Chess 승리의 벽입니다. 옵시디언을 이기면 사이트는 승리한 날짜와 시간을 Google Firebase(Cloud Firestore)에 저장하며, 직접 입력한 경우에만 최대 30자의 짧은 메시지와 최대 20자의 이름도 저장합니다. 둘 다 사이트에 공개됩니다. 가장 최근의 승리만 보관되며, 새 승리가 이전 기록을 대체합니다. 원하면 닉네임을 사용하고, 그 밖의 개인정보는 적지 마세요.",
+"Last updated: December 10, 2026": "최종 업데이트: 2026년 12월 10일"
 }
