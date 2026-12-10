@@ -81,3 +81,4 @@ body header.site_header{position:sticky;top:0;z-index:40;transition:height .2s,p
   .site_header.stuck .nav_play{font-size:0;gap:0;padding:0;width:44px;justify-content:center}
 }
 @media(prefers-reduced-motion:reduce){.site_header{transition:none}}
+.nav_play{display:inline-flex;align-items:center;gap:9px;background:var(--lime);color:var(--obsidian,#070B13);font-weight:700;padding:10px 16px;border-radius:5px;min-height:44px}.nav_play:hover{color:var(--obsidian,#070B13);filter:brightness(1.1)}.nav_play svg{width:20px;height:20px;fill:var(--obsidian,#070B13)}@media(max-width:800px){.nav_play{padding:9px 12px;font-size:13px}}
