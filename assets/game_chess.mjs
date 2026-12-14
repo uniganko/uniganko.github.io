@@ -1,5 +1,5 @@
 import {Chess} from './chess_engine.mjs';
-import {play_wood_move} from './chess_audio.mjs';
+import {play_check, play_wood_move} from './chess_audio.mjs?v=20261214a';
 import {find_king_square, generate_cosmic_moves, is_square_attacked, is_visible_square, parse_square, square_name} from './chess_cosmic_moves.mjs';
 
 // Site translations live in /assets/i18n.js; English is the fallback.
@@ -32,6 +32,8 @@ let cosmic_mode = false;
 let cosmic_turn = 'w';
 let cosmic_opponent_timer = null;
 let cosmic_check_king_square = null;
+// Move sound for the side that just moved, then the check riser if that move gives check. Call after render_board().
+function play_move_sounds(color) { play_wood_move(color === 'b'); if (cosmic_mode ? cosmic_check_king_square : game.isCheck()) play_check(); }
 let cosmic_pieces = new Map();
 let cosmic_history = [];
 const squares = [];
@@ -286,21 +288,22 @@ function perform_cosmic_move(from, to, promotion = 'q') {
   if (needs_promotion(piece, to)) piece.type = promotion;
   cosmic_pieces.set(to, piece);
   cosmic_turn = piece.color === 'w' ? 'b' : 'w';
-  play_wood_move();
   focus_square = is_visible_square(to) ? to : focus_square;
   clear_selection();
   save_game();
   render_board();
+  play_move_sounds(piece.color);
   if (cosmic_turn === 'b') request_cosmic_opponent();
 }
 function complete_move(move, focus_player = true) {
   try {
+    const mover = game.turn();
     game.move(move);
-    play_wood_move();
     focus_square = move.to;
     clear_selection();
     save_game();
     render_board();
+    play_move_sounds(mover);
     if (focus_player) squares.find(button => button.dataset.square === focus_square)?.focus({preventScroll: true});
     request_opponent();
   } catch { status.textContent = t('That move is not available. Choose a highlighted square.'); }
@@ -353,7 +356,7 @@ function request_opponent() {
       if (event.data.request_id !== opponent_request || event.data.fen !== game.fen() || game.turn() !== 'b' || cosmic_mode) return;
       const result = event.data; cancel_opponent();
       if (result.error || !result.move) { opponent_fallback(); return; }
-      try { game.move(result.move); play_wood_move(); clear_selection(); save_game(); render_board(); } catch { opponent_fallback(); }
+      try { game.move(result.move); clear_selection(); save_game(); render_board(); play_move_sounds('b'); } catch { opponent_fallback(); }
     });
     opponent_worker.addEventListener('error', () => { if (request_id !== opponent_request) return; cancel_opponent(); opponent_fallback(); });
     opponent_worker.postMessage({request_id, fen});
