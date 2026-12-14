@@ -11,15 +11,15 @@ const notice = document.querySelector('#chess_notice');
 const undo_button = document.querySelector('#btn_undo');
 const promotion_dialog = document.querySelector('#promotion_dialog');
 const piece_names = {k: 'king', q: 'queen', r: 'rook', b: 'bishop', n: 'unicorn knight', p: 'pawn'};
-// Match the official unicorn base at its displayed 40/166.48 scale.
-const piece_base = "<rect x=\"11.467563671311868\" y=\"39.21143680922634\" width=\"25.064872657376263\" height=\"4.788563190773667\"/>";
+// Same chamfered base as the unicorn (img_uniganko_chess.svg) at its displayed 40/170.89 scale.
+const piece_base = "<path d=\"M16.92 38.07H31.08L35.53 41.41V44H12.47V41.41Z\"/>";
 const piece_shapes = {
   "n": "unicorn",
-  "p": "<g transform=\"translate(0 0)\"><circle cx=\"24\" cy=\"13\" r=\"7\"/><path d=\"M20 20h8c-1 8 0 13 5 19.8H15c5-6.211 6-11.211 5-19.8Z\"/></g>" + piece_base,
-  "r": "<g transform=\"translate(0 0)\"><path d=\"M10 6h7v7h4V6h6v7h4V6h7v15l-7 5c-1 5 0 8 4 13.8H13C17 34 18 31 17 26l-7-5Z\"/></g>" + piece_base,
-  "b": "<g transform=\"translate(0 0)\"><path d=\"M24 3c-5 6-12 11-12 18 0 5 4 8 9 9-1 4-3 7-7 9.8h20C30 37 28 34 27 30c5-1 9-4 9-9 0-4-2-7-5-10l-9 11-3-3 9-11Z\"/></g>" + piece_base,
-  "q": "<g transform=\"translate(0 0)\"><circle cx=\"7\" cy=\"12\" r=\"3\"/><circle cx=\"24\" cy=\"6\" r=\"3\"/><circle cx=\"41\" cy=\"12\" r=\"3\"/><path d=\"m6 15 9 7 9-12 9 12 9-7-9 15c-2 4-2 6 1 9.8H14C17 36 17 34 15 30Z\"/></g>" + piece_base,
-  "k": "<g transform=\"translate(0 0)\"><path d=\"M21 3h6v6h6v6h-6v7h-6v-7h-6V9h6Z\"/><path d=\"M12 23c7-3 17-3 24 0-2 5-7 7-6 11l5 5.8H13L18 34c1-4-4-6-6-11Z\"/></g>" + piece_base
+  "p": "<g transform=\"translate(0 0)\"><circle cx=\"24\" cy=\"13\" r=\"7\"/><path d=\"M20 20h8c-1 8 0 13 3 18.3H17c3-5.3 4-10.3 3-18.3Z\"/></g>" + piece_base,
+  "r": "<g transform=\"translate(0 0)\"><path d=\"M10 6h7v7h4V6h6v7h4V6h7v15l-7 5c-1 5 0 8 0.1 12.3H16.9C18 34 18 31 17 26l-7-5Z\"/></g>" + piece_base,
+  "b": "<g transform=\"translate(0 0)\"><path d=\"M24 3c-5 6-12 11-12 18 0 5 4 8 9 9-1 4-2 6.5-4.1 8.3h14.2C29 36 28 33.5 27 30c5-1 9-4 9-9 0-4-2-7-5-10l-9 11-3-3 9-11Z\"/></g>" + piece_base,
+  "q": "<g transform=\"translate(0 0)\"><circle cx=\"7\" cy=\"12\" r=\"3\"/><circle cx=\"24\" cy=\"6\" r=\"3\"/><circle cx=\"41\" cy=\"12\" r=\"3\"/><path d=\"m6 15 9 7 9-12 9 12 9-7-9 15c-2 3-2.5 5.5-1.9 8.3H16.9C17.5 35.5 17 33 15 30Z\"/></g>" + piece_base,
+  "k": "<g transform=\"translate(0 0)\"><path d=\"M21 3h6v6h6v6h-6v7h-6v-7h-6V9h6Z\"/><path d=\"M12 23c7-3 17-3 24 0-2 5-7 7-6 11l1.1 4.3H16.9L18 34c1-4-4-6-6-11Z\"/></g>" + piece_base
 };
 let selected_square = null;
 let legal_moves = [];
@@ -87,7 +87,7 @@ try {
 } catch { game.reset(); notice.textContent = t('Saved game could not be restored. A fresh board is ready.'); }
 
 // Angry glowing eyes for any piece giving check (eye y, half spacing, x offset in the 48 box).
-const check_eye_spots = {p: [13.5, 4.2, 0], r: [17, 5, 0], b: [21, 4.4, 0], q: [25, 5, 0], k: [28, 5, 0], n: [17.6, 0, -6]};
+const check_eye_spots = {p: [13.5, 4.2, 0], r: [17, 5, 0], b: [21, 4.4, 0], q: [25, 5, 0], k: [28, 5, 0], n: [14.5, 0, -4.5]};
 function check_eyes_markup(piece) {
   const [y, s, dx] = check_eye_spots[piece.type];
   const c = 24 + dx;

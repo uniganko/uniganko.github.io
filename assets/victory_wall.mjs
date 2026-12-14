@@ -221,7 +221,7 @@ async function draw_card(win, name, date) {
   x.save(); x.shadowColor = '#6c7bd899'; x.shadowBlur = 50; x.fillStyle = '#141a38'; x.fillRect(bx, by, size, size); x.restore();
   for (let r = 0; r < 8; r++) for (let f = 0; f < 8; f++) { x.fillStyle = (r + f) % 2 ? '#141a38' : '#20284f'; x.fillRect(bx + f * cell, by + r * cell, cell, cell); }
   x.strokeStyle = '#6c7bd866'; x.lineWidth = 2; x.strokeRect(bx, by, size, size);
-  let uni = null; try { uni = await load_image('assets/img_uniganko_uni.svg'); } catch {}
+  let uni = null; try { uni = await load_image('assets/img_uniganko_chess.svg'); } catch {}
   for (const {square, piece} of win.pieces) {
     const f = square.charCodeAt(0) - 97, r = 8 - Number(square.slice(1));
     if (!(f >= 0 && f < 8 && r >= 0 && r < 8)) continue;
@@ -230,7 +230,7 @@ async function draw_card(win, name, date) {
     x.save(); x.shadowColor = ivory ? '#b4a8f0cc' : '#a9b4ff'; x.shadowBlur = ivory ? 14 : 9;
     if (piece.type === 'n' && uni) {
       const h = cell * .83, w = h * uni.width / uni.height;
-      x.drawImage(tinted(uni, Math.round(w * 2), Math.round(h * 2), color), px + (cell - w) * .2465, py + (cell - h) / 2, w, h);
+      x.drawImage(tinted(uni, Math.round(w * 2), Math.round(h * 2), color), px + (cell - w) * .526, py + (cell - h) / 2, w, h);
     } else if (win.shapes?.[piece.type]) {
       const img = await load_image(svg_url(win.shapes[piece.type], color)); x.drawImage(img, px + cell * .08, py + cell * .08, cell * .84, cell * .84);
     }
