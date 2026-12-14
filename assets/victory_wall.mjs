@@ -211,7 +211,7 @@ async function draw_card(win, name, date) {
   x.textAlign = 'center';
   x.fillStyle = '#b1a4ff'; x.font = '700 26px "Space Mono", monospace'; x.fillText(TEXT.card_kicker.split('').join(' '), W / 2, 78);
   try { const king = await load_image('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(king_art())); const kh = 300, kw = kh * 88 / 92; x.drawImage(king, (W - kw) / 2, 70, kw, kh); } catch {}
-  const fit = (text, size, weight, min) => { x.font = `${weight} ${size}px "Space Grotesk", sans-serif`; while (x.measureText(text).width > W - 120 && size > min) { size -= 2; x.font = `${weight} ${size}px "Space Grotesk", sans-serif`; } };
+  const fit = (text, size, weight, min) => { x.font = `${weight} ${size}px "Oxanium", sans-serif`; while (x.measureText(text).width > W - 120 && size > min) { size -= 2; x.font = `${weight} ${size}px "Oxanium", sans-serif`; } };
   if (name) {
     x.fillStyle = '#f5f4ff'; fit(name, 84, 700, 40); x.fillText(name, W / 2, 432);
     x.fillStyle = '#b1a4ff'; fit(TEXT.card_title, 40, 500, 26); x.fillText(TEXT.card_title, W / 2, 488);
@@ -239,10 +239,10 @@ async function draw_card(win, name, date) {
   // footer
   const fy = by + size + 70;
   const locale = document.documentElement.lang || undefined;
-  x.fillStyle = '#f5f4ff'; x.font = '500 38px "Space Grotesk", sans-serif';
+  x.fillStyle = '#f5f4ff'; x.font = '500 38px "Oxanium", sans-serif';
   x.fillText(`${(win.moves === 1 ? TEXT.move_one : TEXT.move_many).replace('{n}', win.moves)} · ${date.toLocaleDateString(locale, {day: 'numeric', month: 'short', year: 'numeric'})}`, W / 2, fy);
   x.fillStyle = '#a5a4bb'; x.font = '400 26px "Space Mono", monospace'; x.fillText(`${TEXT.card_code} ${victory_code(win, name, date)}`, W / 2, fy + 52);
-  x.fillStyle = '#b1a4ff'; x.font = '700 34px "Space Grotesk", sans-serif'; x.fillText('uniganko.com', W / 2, H - 70);
+  x.fillStyle = '#b1a4ff'; x.font = '700 34px "Oxanium", sans-serif'; x.fillText('uniganko.com', W / 2, H - 70);
   x.fillStyle = '#a5a4bb'; x.font = '400 22px "Space Mono", monospace'; x.fillText(TEXT.card_footer.toUpperCase(), W / 2, H - 30);
   return c;
 }
